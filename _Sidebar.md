@@ -1,1 +1,3 @@
-[Home](https://github.com/bounswe/bounswe2018group9/wiki)
+# [Home](https://github.com/bounswe/bounswe2018group9/wiki)
+# Meetings
+* [Meeting #1 (06.02.2018)](https://github.com/bounswe/bounswe2018group9/wiki/Meeting-%231)
