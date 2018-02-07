@@ -38,7 +38,7 @@
     * Code review
     * Folder scaffolding
     * Workflow of Git
-* Issue & documentation formatting and Wiki require further research. Karma commit message styling is adopted. Additional items listed are too early to decide given that project contents are not settled.
+* Issue & documentation formatting and Wiki require further research. Karma commit message styling is adopted. Its too early to decide on the additional items listed given that project contents are not settled.
 * Collaboration and communication for repository search & git learning are stressed. Documentation on repositories selected and git learning materials will be accumulated on wiki page.
 
 ## Actions
@@ -60,4 +60,3 @@
 * [How We Organize GitHub Issues - A Styleguide For Tagging](https://robinpowered.com/blog/best-practice-system-for-organizing-and-tagging-github-issues/)
 * [Sane GitHub Labels – Dave Lunny – Medium](https://medium.com/@dave_lunny/sane-github-labels-c5d2e6004b63)
 * [Karma - Git Commit Msg](http://karma-runner.github.io/2.0/dev/git-commit-msg.html)
-
