@@ -45,7 +45,7 @@
 
 | Who | What | Deadline |
 | :-: | :--: | :------: |
-| Everyone | Weekly meetings on Monday 17:00 | - |
+| Everyone | Weekly face-to-face meetings on Monday 17:00 | - |
 | Kemal Tulum | Setup Slack communication channel | 11 February 2018 - 23:59 |
 | Galip Ümit Yolcu & Hamdi Özgür Akaoğlu  | Setup README.md | 11 February 2018 - 23:59 |
 | Oğuz Kaan Yüksel | Setup labels | 11 February 2018 - 23:59 |
