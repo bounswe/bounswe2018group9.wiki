@@ -8,4 +8,6 @@ I am from Isparta.I graduated from Turkish Naval Military High School which is l
 
 # **_Contact_**
 [Linkedin](https://www.linkedin.com/in/yusuf-kalayci-497614158/)
+
 [Kariyer.net](http://www.kariyer.net/WebSite/Kariyerim/cv/showcv.aspx?refnumber=7tK93hVW1JkaV69j%2Fripaw%3D%3D!e!)
+
