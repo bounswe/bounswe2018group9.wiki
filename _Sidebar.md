@@ -4,6 +4,9 @@
 # Homeworks
 * [Researching Repositories](https://github.com/bounswe/bounswe2018group9/wiki/Repository-Research-Page)
 
+# [Resources](https://github.com/bounswe/bounswe2018group9/wiki/Resources)
+* [Learn Git](https://github.com/bounswe/bounswe2018group9/wiki/Learn-Git)
+
 # Authors
 * [Didem Öngü](https://github.com/bounswe/bounswe2018group9/wiki/Didem-Öngü)
 * [Hamdi Özgür Akaoğlu](https://github.com/bounswe/bounswe2018group9/wiki/Hamdi-Özgür-Akaoğlu)
