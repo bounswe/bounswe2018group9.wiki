@@ -9,6 +9,7 @@ Add a "New Page", name it with your name and add its link here
 * [Kemal Tulum](https://github.com/bounswe/bounswe2018group9/wiki/Kemal-Tulum)
 * [Nazmican Çalık](https://github.com/bounswe/bounswe2018group9/wiki/Nazmican-Çalık)
 * [Serkan Özel](https://github.com/bounswe/bounswe2018group9/wiki/Serkan-Özel)
+* [Oğuz Kaan Yüksel](https://github.com/bounswe/bounswe2018group9/wiki/Oğuz-Kaan-Yüksel)
 
 ### Meetings
 * [Meeting #1 (06.02.2018)](https://github.com/bounswe/bounswe2018group9/wiki/Meeting-%231)
