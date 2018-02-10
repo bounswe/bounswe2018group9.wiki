@@ -6,3 +6,5 @@ Welcome to our project wiki. This page is not ready yet since we haven't started
 
 ### [Meetings](https://github.com/bounswe/bounswe2018group9/wiki/Meetings)
 As a group we adopt the phrase _"Bir elin nesi var, iki elin sesi var"_ which means _"Two heads are better than one"_. Since we have **10 heads**, we have to organize our workflow and information sharing. Thus, we regularly schedule meetings. You can checkout our [Habits](https://github.com/bounswe/bounswe2018group9/wiki/Meetings#habits), [Style](https://github.com/bounswe/bounswe2018group9/wiki/Meetings#style) and [Archive](https://github.com/bounswe/bounswe2018group9/wiki/Meetings#archive) of our meetings.
+
+### [Authors](https://github.com/bounswe/bounswe2018group9/wiki/Authors)
