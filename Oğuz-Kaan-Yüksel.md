@@ -31,6 +31,6 @@
 * Enjoys different perspectives and ideas
 * Good researcher & fast learner 
 
-### Contact
+#### Contact
 - [GitHub](https://github.com/okyksl)
 - [Linkedin](https://www.linkedin.com/in/oğuz-kaan-yüksel-99154a14b/)
