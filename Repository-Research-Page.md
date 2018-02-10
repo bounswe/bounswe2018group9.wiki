@@ -24,7 +24,9 @@ This page includes our favorite repositories and information about which aspect 
 
 ## Oğuz Kaan Yüksel
 
-### [Typescript](https://github.com/Microsoft/TypeScript)
+### [Typescript](https://github.com/Microsoft/TypeScript) - TypeScript is a typed superset of JavaScript that compiles to plain JavaScript.
+
+
 
 * Impressive complexity with tons of issues, commits and contributors. Management of such repository in size itself is huge achievement.
 * Detailed and throughout discussion in the issue section really shapes the product for perfection. Both developers and users of the **Typescript** participates on this in-depth discussion and this community brainstorming _**carve outs**_ the **Typescript**'s design.
