@@ -1,8 +1,8 @@
 ## Details
 
 * Location: Place
-* Date: Day Month Year
-* Time: HH::MM - HH::MM
+* Date: 12 February 2018
+* Time: 15::00 - HH::MM
 
 ### Attendees
 
