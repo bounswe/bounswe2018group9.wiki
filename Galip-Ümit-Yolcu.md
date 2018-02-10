@@ -9,6 +9,7 @@
 * Poetry
 * Philosophy of science, mathematics and mind
 * Rap and Hard Rock music
+* Both making and playing video games
 
 ## Skills
 * Excellent command on Visual Basic, C and C++
