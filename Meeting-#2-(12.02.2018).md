@@ -11,8 +11,10 @@
 
 ## Agenda
 
-* Goal 1
-* Goal 2
+* Discuss the git workflow, specifically:
+  * Git commit semantics & styling
+  * Master branch protection & Code review
+
 
 ## Discussion
 
