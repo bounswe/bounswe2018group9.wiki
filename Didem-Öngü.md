@@ -1,5 +1,5 @@
 ## Didem Öngü
-
+ ![](https://lh3.googleusercontent.com/VDvAIuc0sku30DOLuna3h-wzFXKXRsKOFyhZQ1INgwv54xcxJq6YpmTn2J61cPEgyD3E5hJmx9T3)
 ### About Me
 
  - I'm a junior in Computer Engineering at Boğaziçi University.
