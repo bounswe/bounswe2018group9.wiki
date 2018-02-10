@@ -32,7 +32,7 @@
 * Weekly face-to-face meetings will be held on Monday 15:00. Timeslot is picked according to everyone's availability.
 * Trello won't be beneficial addition on top of Github's issue system. Slack will be beneficial for organized communication & document sharing.
 * According to Github's official document on README.md and our repository needs, README.md should include sections such as Project Name, Description, Contributing, Credits.
-* According to guides online and our favorite repositories, <Label Header>:<Label Name> format for labels (tags) chosen with a base set of labels. Additional labels might be added according to our projects' needs.
+* According to guides online and our favorite repositories, `<Label Header>:<Label Name>` format for labels (tags) chosen with a base set of labels. Additional labels might be added according to our projects' needs.
 * Consideration of consistency and coherence among repository opened questions related with:
     * Issue, documentation, commit formats
     * Wiki design
