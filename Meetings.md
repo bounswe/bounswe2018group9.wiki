@@ -1,16 +1,17 @@
-### Meeting Habits
+### Habits
 
 Our team constantly communicates and shares information to achieve effective and involved decisions. To organize this flow of information we regularly have meetings. Even though, there may be occasional additional face-to-face (full group or some members) or online meetings, the regular meeting schedule is:
 
 * `Face-to-face on Monday 15:00 at Boğaziçi University`
 
-### Meeting Style
+### Style
 
 * Every meeting has a specific **agenda** section which is specified beforehand.
 * The discussions and ideas developed at the meeting forms the **discussion** section of the meeting.
 * At the end of the each meeting, we decide on actions we should take upon the meeting and this actions forms the **actions** section of the meeting
 * Every meeting we use some set of resources, which we note in the **resource** section of the meeting.
 
-If you like our meeting style, you can download our `Meeting Template` from our repository or checkout the meetings we had below.
+If you like our meeting style, **you can download** our `Meeting Template` from our repository or **checkout the meetings** we had below.
 
+### Archive
 * [Meeting #1 (06.02.2018)](https://github.com/bounswe/bounswe2018group9/wiki/Meeting-%231-(06.02.2018))
