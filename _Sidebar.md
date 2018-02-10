@@ -1,11 +1,9 @@
 # [Home](https://github.com/bounswe/bounswe2018group9/wiki)
 
 # [Contribution Guide](https://github.com/bounswe/bounswe2018group9/wiki/Contribution-Guide)
-* [Commits](https://github.com/bounswe/bounswe2018group9/wiki/Commits)
 * [Issues](https://github.com/bounswe/bounswe2018group9/wiki/Issues)
+* [Commits](https://github.com/bounswe/bounswe2018group9/wiki/Commits)
 * [Workflow](https://github.com/bounswe/bounswe2018group9/wiki/Workflow)
-
-
 
 # [Resources](https://github.com/bounswe/bounswe2018group9/wiki/Resources)
 * [Learn Git](https://github.com/bounswe/bounswe2018group9/wiki/Learn-Git)
