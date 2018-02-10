@@ -111,7 +111,7 @@ Our Help article on searching Issues can show you other ways to search: using cr
 # **Overviews & Reports**
 Outside of the Issues section, there are two other pages that help summarize what’s going on with Issues across your repository and across all of your repositories.
 
-The Issue Dashboard
+# **The Issue Dashboard**
 If you’re looking for a broader listing of all of your issues across many projects, the Issues Dashboard can be a great tool. The dashboard works very similar to the issues section, but collects issues differently:
 
 All issues in repositories you own and collaborate on
@@ -119,15 +119,15 @@ Issues assigned to you
 Issues you’ve created
 If you use organizations, each one has its own Issues dashboard that separates out Issues within the organization.
 
-Pulse
+# **Pulse**
 Underneath each repository is a section called Pulse — Pulse is a snapshot of everything that’s happened in the repository in the past week (or day, or past 3 months, etc).
 
-Screenshot of the Pulse feature
+![ıssue 13](https://guides.github.com/features/issues/pulse.png)
 
 It’s a great way to catch up with repositories when you’ve been away and don’t want the granularity notifications offer when watching a repository.
 
 
-Other Uses for Issues
+# **Other Uses for Issues**
 Issues are great for tracking all kinds of things — and GitHub is a great place to easily share and collaborate on your issues. Here’s some of our favorites:
 
 Bug tracker for your house including such gems as the door being hung incorrectly
@@ -136,5 +136,5 @@ Bug tracker for your open source projects
 
 Request for recipes (maybe you have a good gluten-free pizza dough recipe?)
 
-Fin
+# **Fin**
 Now congratulate yourself — that was a lot to read! Issue management is one of the most powerful tools at any developer’s disposal. I guess all that’s left is to actually fix the bugs now.
