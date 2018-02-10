@@ -66,10 +66,10 @@ There are some courses that can be freely taken. Links of some of the courses ar
 # Resources
 * [Atlassian Git Course](https://www.atlassian.com/git/tutorials/learn-git-with-bitbucket-cloud)
 * [Codecademy Git Course](https://www.codecademy.com/learn/learn-git)
-* [GitHub Guide] (https://guides.github.com)
+* [GitHub Guide](https://guides.github.com)
 * [Brian Yu - CS50 Seminar](https://www.youtube.com/watch?v=MJUJ4wbFm_A)
 * [The playlist of Daniel Shiffman](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6ZF9C0YMKuns9sLDzK6zoiV)
-* [Slides on Git] (https://www.slideshare.net/HubSpot/git-101-git-and-github-for-beginners)
+* [Slides on Git](https://www.slideshare.net/HubSpot/git-101-git-and-github-for-beginners)
 * [An Intro to Git and GitHub](https://product.hubspot.com/blog/git-and-github-tutorial-for-beginners)
 
 # References
