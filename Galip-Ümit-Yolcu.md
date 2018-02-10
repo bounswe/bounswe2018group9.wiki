@@ -12,7 +12,7 @@
 
 ## Skills
 * Excellent command on Visual Basic, C and C++
-* Experience on Python, Java, Android Studio, PHP, HTML, JavaScript, LISP, Base SAS, Prolog and Smalltalk programming 
+* Experience on Python, Java, Android Studio, PHP, HTML, JavaScript, Angular, MongoDb, LISP, Base SAS, Prolog and Smalltalk programming 
 
 ## Contact Information
 [GitHub](https://github.com/gumityolcu)
