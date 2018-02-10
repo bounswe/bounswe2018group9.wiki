@@ -1,6 +1,12 @@
 # [Home](https://github.com/bounswe/bounswe2018group9/wiki)
 # Meetings
 * [Meeting #1 (06.02.2018)](https://github.com/bounswe/bounswe2018group9/wiki/Meeting-%231)
+
+# [Contribution Guide](https://github.com/bounswe/bounswe2018group9/wiki/Contribution-Guide)
+* [Commits](https://github.com/bounswe/bounswe2018group9/wiki/Commits)
+* [Issues](https://github.com/bounswe/bounswe2018group9/wiki/Issues)
+* [Workflow](https://github.com/bounswe/bounswe2018group9/wiki/Workflow)
+
 # Homeworks
 * [Researching Repositories](https://github.com/bounswe/bounswe2018group9/wiki/Repository-Research-Page)
 
