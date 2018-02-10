@@ -2,7 +2,16 @@
 * Computer Engineering & Mathematics, Boğaziçi University (Class of 2020)
 
 #### Interests
-* Loves CS & Math
+* Loves Computer Science
+  * Cognitive Science (Follows futurist on the field)
+* In awe of Mathematics
+  * Specially, Abstract Algebra - Group Theory
+* Positive sciences
+  * Loves Physics (and its history!)
+  * Follows Biology (specifically evolution of the brain)
+* Enjoys Philosophy and Social Sciences
+  * Consideration of social and philosophical matters with positive science
+ 
 
 ### Skills
 
