@@ -1,0 +1,1 @@
+I am a junior computer enginneer currently studying at Bogazici University.
