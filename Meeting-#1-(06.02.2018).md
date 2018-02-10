@@ -16,6 +16,8 @@
 * Galip Ümit Yolcu
 * Oğuz Kaan Yüksel
 
+![](https://lh3.googleusercontent.com/OYX85z6K2ALA9D2xF5VVlFnM-Hb0hmdX98vyrFVApcllWm_CAWB5rpfOWvZ6LUnjx0zUwG6pKKxb)
+
 ## Agenda
 
 * Connect with team and meet
