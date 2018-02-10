@@ -12,6 +12,7 @@
 
 # [Meetings](https://github.com/bounswe/bounswe2018group9/wiki/Meetings)
 * [Meeting #1 (06.02.2018)](https://github.com/bounswe/bounswe2018group9/wiki/Meeting-%231-(06.02.2018))
+* [Meeting #2 (12.02.2018)](https://github.com/bounswe/bounswe2018group9/wiki/Meeting-%232-(12.02.2018))
 
 # [Authors](https://github.com/bounswe/bounswe2018group9/wiki/Authors)
 * [Gökhan Tekel](https://github.com/bounswe/bounswe2018group9/wiki/Gökhan-Tekel)
