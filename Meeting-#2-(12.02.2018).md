@@ -2,7 +2,7 @@
 
 * Location: Place
 * Date: 12 February 2018
-* Time: 15::00 - HH::MM
+* Time: 15:00 - HH:MM
 
 ### Attendees
 
