@@ -8,7 +8,7 @@
 
 # [Resources](https://github.com/bounswe/bounswe2018group9/wiki/Resources)
 * [Learn Git](https://github.com/bounswe/bounswe2018group9/wiki/Learn-Git)
-* [Favourite Repositories](https://github.com/bounswe/bounswe2018group9/wiki/Repository-Research-Page)
+* [Our Favourite Repositories](https://github.com/bounswe/bounswe2018group9/wiki/Repository-Research-Page)
 
 # [Meetings](https://github.com/bounswe/bounswe2018group9/wiki/Meetings)
 * [Meeting #1 (06.02.2018)](https://github.com/bounswe/bounswe2018group9/wiki/Meeting-%231-(06.02.2018))
