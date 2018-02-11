@@ -51,9 +51,16 @@ _picked by :[Yusuf Kalaycı](https://github.com/byklyci)_
 * About the tags; they are simple but can be much better.
 * Readme part is good because they edit with the useful pages url in there.
 
-##[Ark-Client](https://github.com/ArkEcosystem/ark-client)
--#### ARK CLIENT is CLI client for ARK blockchain.You can connect to devnet, mainnet or your custom private/public ARK-derived blockchain.
--_picked by: [Yusuf Kalaycı](https://github.com/byklyci)_
+## [Ark-Client](https://github.com/ArkEcosystem/ark-client)
+#### ARK CLIENT is CLI client for ARK blockchain.You can connect to devnet, mainnet or your custom private/public ARK-derived blockchain.
+_picked by: [Yusuf Kalaycı](https://github.com/byklyci)_
+* Commit and Readme style is wonderful.
+* Especially, Readme part they add picture, installation and usage about the arkecosystem. This was a so beneficial.
+* They also tell about the features:
+  connection to network or a node,get stats of a network,create or get status of an account,create vanity accounts (multi-cpu supported),send amount in USD, EUR or other FIAT currency at the market price (ARK only),register a delegate,vote for a delegate,sign and verify message using your address.
+* Also, they have MIT License and copyright notification.
+* They used basic tags actually about their desire.
+
 
 ## [DroidKaigi](https://github.com/DroidKaigi/conference-app-2018/) 
 #### Droidkaigi is a conference app project.
