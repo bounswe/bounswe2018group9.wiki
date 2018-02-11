@@ -50,3 +50,9 @@ _picked by: [Galip Ümit Yolcu](https://github.com/gumityolcu)_
 _picked by: [Galip Ümit Yolcu](https://github.com/gumityolcu)_
 * The README file has a lot of external resources (videos, texts)
 * Good Wiki page that explains well how to use and contribute
+## [Godot](https://github.com/godotengine/godot)
+#### Godot Engine is a feature-packed, cross-platform game engine to create 2D and 3D games from a unified interface.
+_picked by : [İlyas Demirkıran](https://github.com/dkilyas)_
+* Its README file gives the intuition about the engine, and it has the necessary guidance for their web sites, tutorials etc.
+* This project is growing one, so there are too many issues to be solved. And it has good amount of contributors.
+* The labeling for issues is straightforward and great. 
