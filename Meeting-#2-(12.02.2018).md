@@ -17,6 +17,7 @@
   * Clean branch histories
   * Master branch protection & code review
 * Organize contribution guideline project
+* A quick live demo on GitHub, two people can change the code simultaneously in a way creating a conflict. Then, we can try to resolve the conflict, which is a good practice
 
 ## Discussion
 
