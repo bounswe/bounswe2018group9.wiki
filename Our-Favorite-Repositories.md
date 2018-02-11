@@ -51,11 +51,6 @@ _picked by :[Yusuf Kalaycı](https://github.com/byklyci)_
 * About the tags; they are simple but can be much better.
 * Readme part is good because they edit with the useful pages url in there.
 
-##[Ark-Client](https://github.com/ArkEcosystem/ark-client)
-#### ARK CLIENT is CLI client for ARK blockchain.You can connect to devnet, mainnet or your custom private/public ARK-derived blockchain.
-_picked by: [Yusuf Kalaycı](https://github.com/byklyci)_
-
-
 ## [DroidKaigi](https://github.com/DroidKaigi/conference-app-2018/) 
 #### Droidkaigi is a conference app project.
 _picked by: [Serkan Özel](https://github.com/serkan-ozel-2015400123)_ 
@@ -95,3 +90,10 @@ _picked by: [Galip Ümit Yolcu](https://github.com/gumityolcu)_
 _picked by: [Oğuz Kaan Yüksel](https://github.com/bounswe/bounswe2018group9/wiki/Oğuz-Kaan-Yüksel)_
 * Impressive complexity with tons of issues, commits and contributors. Management of such repository in size itself is huge achievement. 
 * Detailed and throughout discussion in the issue section really shapes the product for perfection. Both developers and users of the **Typescript** participates on this in-depth discussion and this community brainstorming _**carve outs**_ the **Typescript**'s design.
+
+## [Ionic](https://github.com/ionic-team/ionic)
+#### Build amazing native and progressive web apps with open web technologies. One app running on everything 🎉 https://ionicframework.com/
+_picked by: [Oğuz Kaan Yüksel](https://github.com/bounswe/bounswe2018group9/wiki/Oğuz-Kaan-Yüksel)_
+* Ionic depends a lot of other packages, including other packages developed by Ionic Team. Modularity of the product is excellent.
+* Great commit and issue styles!
+* Incredible documentation and support of the product (including the website they built)
