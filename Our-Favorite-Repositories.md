@@ -45,3 +45,8 @@ _picked by: [Galip Ümit Yolcu](https://github.com/gumityolcu)_
 * Good README file, explaining the project generally and not diving into the details.
 * Good Wiki page that dives into the details in a clear and systematic manner. 
 * Good issue labeling system where each issue has labels of type Status:... and Type:.....
+## [overtone](https://github.com/overtone/overtone)
+#### Overtone is an Open Source toolkit for designing synthesizers and collaborating with music
+_picked by: [Galip Ümit Yolcu](https://github.com/gumityolcu)_
+* The README file has a lot of external resources (videos, texts)
+* Good Wiki page that explains well how to use and contribute
