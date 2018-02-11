@@ -13,7 +13,7 @@
 
 * Discuss the git workflow, specifically:
   * Git commit semantics & styling
-  * Master branch protection & Code review
+  * Master branch protection & code review
 
 
 ## Discussion
