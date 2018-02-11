@@ -10,6 +10,6 @@
 
 ## [Typescript](https://github.com/Microsoft/TypeScript)
 #### TypeScript is a typed superset of JavaScript that compiles to plain JavaScript. 
-_picked by: [@okyksl](https://github.com/okyksl)_
+_picked by: [Oğuz Kaan Yüksel](https://github.com/bounswe/bounswe2018group9/wiki/Oğuz-Kaan-Yüksel)_
 * Impressive complexity with tons of issues, commits and contributors. Management of such repository in size itself is huge achievement. 
 * Detailed and throughout discussion in the issue section really shapes the product for perfection. Both developers and users of the **Typescript** participates on this in-depth discussion and this community brainstorming _**carve outs**_ the **Typescript**'s design.
