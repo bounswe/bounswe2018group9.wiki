@@ -50,12 +50,19 @@ _picked by: [Galip Ümit Yolcu](https://github.com/gumityolcu)_
 _picked by: [Galip Ümit Yolcu](https://github.com/gumityolcu)_
 * The README file has a lot of external resources (videos, texts)
 * Good Wiki page that explains well how to use and contribute
+
 ## [Godot](https://github.com/godotengine/godot)
 #### Godot Engine is a feature-packed, cross-platform game engine to create 2D and 3D games from a unified interface.
 _picked by : [İlyas Demirkıran](https://github.com/dkilyas)_
 * Its README file gives the intuition about the engine, and it has the necessary guidance for their web sites, tutorials etc.
 * This project is growing one, so there are too many issues to be solved. And it has good amount of contributors.
-* The labeling for issues is straightforward and great. 
+* The labeling for issues is straightforward and great.
+
+## [Flutter](https://github.com/flutter/flutter)
+#### A new mobile app SDK to help developers and designers build modern mobile apps for iOS and Android. Flutter is an alpha, open-source project.
+_picked by : [İlyas Demirkıran](https://github.com/dkilyas)_
+* Readme part is well-organised. The images and gifs on readme made an additional good-looking side for it.
+* Wiki page is good, it tells how to contribute and has some tips about usage. 
 
 ## [Storybook](https://github.com/storybooks/storybook)
 #### Storybook is a development environment for UI components. You can browse various libraries, states of componenets and also test the components with it.
