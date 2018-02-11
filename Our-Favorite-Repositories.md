@@ -25,9 +25,10 @@ _picked by: [Oğuz Kaan Yüksel](https://github.com/bounswe/bounswe2018group9/wi
 ## [Angular](https://github.com/angular/angular) 
 #### Angular is a very good framework developing robust webapps, it saves you lots of trouble and gives you power.
 _picked by: [Nazmican Çalık](https://github.com/nazmicancalik)_ 
-* Why I liked the repo is about it's being pretty well structured. For example: Its issues section is so organized and maintained very good. Also their commit style is very good too. 
+* Why I liked the repo is about it's being pretty well structured. For example: Its issues section is so organized and maintained very good so that it is easy to work on such a big project even with too many people. Also their commit style is very good too. Since lots of people have contributed to the repository, it is already a huge work.
 ## [PixiJS](https://github.com/pixijs/pixi.js) 
 #### PixiJS is a simple 2D WebGL renderer. 
 _picked by: [Nazmican Çalık](https://github.com/nazmicancalik)_
-* The things done with this tool is pretty awesome, here are some examples: [PracticalVr](https://experience.practicalvr.com/), [Inculerate](https://inculerate.com/).
-* The repository has 261 contributors, no wonder why its used extensively.  
+* PixiJS makes webgl usage easy and reachable for everyone, The things done with this tool is pretty awesome, 
+ here are some examples: [PracticalVr](https://experience.practicalvr.com/), [Inculerate](https://inculerate.com/).
+* I like the way they designed the readme file and documentations so that, the only thing you have to do to get the know WebGL, is to check this repository. It has 261 contributors which makes it a very big platform, no wonder why it's used extensively.
