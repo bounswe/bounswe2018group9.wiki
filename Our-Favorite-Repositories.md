@@ -49,6 +49,7 @@ _picked by :[Yusuf Kalaycı](https://github.com/byklyci)_
 * It is very clean to understand about its documentation.
 * I recognize it was originally clone of stackoverflow- List of Freely Available Programming Books.So I leraned what is clone.
 * About the tags; they are simple but can be much better.
+* Readme part is good because they edit with the useful pages url in there.
 
 ## [DroidKaigi](https://github.com/DroidKaigi/conference-app-2018/) 
 #### Droidkaigi is a conference app project.
