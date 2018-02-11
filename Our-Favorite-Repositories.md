@@ -20,13 +20,27 @@ _picked by : [Hamdi Özgür Akaoğlu](https://github.com/akaogluozgur)_
 #### Angular is a very good framework developing robust webapps, it saves you lots of trouble and gives you power.
 _picked by: [Nazmican Çalık](https://github.com/nazmicancalik)_ 
 * Why I liked the repo is about it's being pretty well structured. For example: Its issues section is so organized and maintained very good so that it is easy to work on such a big project even with too many people. Since lots of people have contributed to the repository, it is already a huge work.
-* Their commit style is very good too, it is easy to grasp the context of the commit only by looking at the message. 
+* Their commit style is very good too, it is easy to grasp the context of the commit only by looking at the message.
+
 ## [PixiJS](https://github.com/pixijs/pixi.js) 
 #### PixiJS is a simple 2D WebGL renderer. 
 _picked by: [Nazmican Çalık](https://github.com/nazmicancalik)_
 * PixiJS makes webgl usage easy and reachable for everyone, The things done with this tool is pretty awesome, 
  here are some examples: [PracticalVr](https://experience.practicalvr.com/), [Inculerate](https://inculerate.com/).
 * I like the way they designed the readme file and documentations so that, the only thing you have to do to get the know WebGL, is to check this repository. It has 261 contributors which makes it a very big platform, no wonder why it's used extensively.
+
+## [Godot](https://github.com/godotengine/godot)
+#### Godot Engine is a feature-packed, cross-platform game engine to create 2D and 3D games from a unified interface.
+_picked by : [İlyas Demirkıran](https://github.com/dkilyas)_
+* Its README file gives the intuition about the engine, and it has the necessary guidance for their web sites, tutorials etc.
+* This project is growing one, so there are too many issues to be solved. And it has good amount of contributors.
+* The labeling for issues is straightforward and great.
+
+## [Flutter](https://github.com/flutter/flutter)
+#### A new mobile app SDK to help developers and designers build modern mobile apps for iOS and Android. Flutter is an alpha, open-source project.
+_picked by : [İlyas Demirkıran](https://github.com/dkilyas)_
+* Readme part is well-organised. The images and gifs on readme made an additional good-looking side for it.
+* Wiki page is good, it tells how to contribute and has some tips about usage. 
 
 ## [DroidKaigi](https://github.com/DroidKaigi/conference-app-2018/) 
 #### Droidkaigi is a conference app project.
@@ -65,25 +79,3 @@ _picked by: [Galip Ümit Yolcu](https://github.com/gumityolcu)_
 _picked by: [Galip Ümit Yolcu](https://github.com/gumityolcu)_
 * The README file has a lot of external resources (videos, texts)
 * Good Wiki page that explains well how to use and contribute
-
-## [Godot](https://github.com/godotengine/godot)
-#### Godot Engine is a feature-packed, cross-platform game engine to create 2D and 3D games from a unified interface.
-_picked by : [İlyas Demirkıran](https://github.com/dkilyas)_
-* Its README file gives the intuition about the engine, and it has the necessary guidance for their web sites, tutorials etc.
-* This project is growing one, so there are too many issues to be solved. And it has good amount of contributors.
-* The labeling for issues is straightforward and great.
-
-## [Flutter](https://github.com/flutter/flutter)
-#### A new mobile app SDK to help developers and designers build modern mobile apps for iOS and Android. Flutter is an alpha, open-source project.
-_picked by : [İlyas Demirkıran](https://github.com/dkilyas)_
-* Readme part is well-organised. The images and gifs on readme made an additional good-looking side for it.
-* Wiki page is good, it tells how to contribute and has some tips about usage. 
-
-## [EbookFoundation](https://github.com/EbookFoundation/free-programming-books)
-#### EbookFoundation is a freely available programming books.
-_picked by :[Yusuf Kalaycı](https://github.com/byklyci)_
-* This repository includes lists of free learning resources. ![awesome](https://camo.githubusercontent.com/13c4e50d88df7178ae1882a203ed57b641674f94/68747470733a2f2f63646e2e7261776769742e636f6d2f73696e647265736f726875732f617765736f6d652f643733303566333864323966656437386661383536353265336136336531353464643865383832392f6d656469612f62616467652e737667)
-* Personally, this repo is so benefiacial because of sharing platform, other languages supply and free online courses.
-* It is very clean to understand about its documentation.
-* I recognize it was originally clone of stackoverflow- List of Freely Available Programming Books.So I leraned what is clone.
-* About the tags; they are simple but can be much better.
