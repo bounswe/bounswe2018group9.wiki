@@ -16,6 +16,18 @@ _picked by : [Hamdi Özgür Akaoğlu](https://github.com/akaogluozgur)_
 * The documentation is very well structured, thus easy to follow.
 * Tags are pure and simple. This enables clear understanding about the issue.
 
+## [Angular](https://github.com/angular/angular) 
+#### Angular is a very good framework developing robust webapps, it saves you lots of trouble and gives you power.
+_picked by: [Nazmican Çalık](https://github.com/nazmicancalik)_ 
+* Why I liked the repo is about it's being pretty well structured. For example: Its issues section is so organized and maintained very good so that it is easy to work on such a big project even with too many people. Since lots of people have contributed to the repository, it is already a huge work.
+* Their commit style is very good too, it is easy to grasp the context of the commit only by looking at the message. 
+## [PixiJS](https://github.com/pixijs/pixi.js) 
+#### PixiJS is a simple 2D WebGL renderer. 
+_picked by: [Nazmican Çalık](https://github.com/nazmicancalik)_
+* PixiJS makes webgl usage easy and reachable for everyone, The things done with this tool is pretty awesome, 
+ here are some examples: [PracticalVr](https://experience.practicalvr.com/), [Inculerate](https://inculerate.com/).
+* I like the way they designed the readme file and documentations so that, the only thing you have to do to get the know WebGL, is to check this repository. It has 261 contributors which makes it a very big platform, no wonder why it's used extensively.
+
 ## [DroidKaigi](https://github.com/DroidKaigi/conference-app-2018/) 
 #### Droidkaigi is a conference app project.
 _picked by: [Serkan Özel](https://github.com/serkan-ozel-2015400123)_ 
@@ -35,17 +47,7 @@ _picked by: [Serkan Özel](https://github.com/serkan-ozel-2015400123)_
 _picked by: [Oğuz Kaan Yüksel](https://github.com/bounswe/bounswe2018group9/wiki/Oğuz-Kaan-Yüksel)_
 * Impressive complexity with tons of issues, commits and contributors. Management of such repository in size itself is huge achievement. 
 * Detailed and throughout discussion in the issue section really shapes the product for perfection. Both developers and users of the **Typescript** participates on this in-depth discussion and this community brainstorming _**carve outs**_ the **Typescript**'s design.
-## [Angular](https://github.com/angular/angular) 
-#### Angular is a very good framework developing robust webapps, it saves you lots of trouble and gives you power.
-_picked by: [Nazmican Çalık](https://github.com/nazmicancalik)_ 
-* Why I liked the repo is about it's being pretty well structured. For example: Its issues section is so organized and maintained very good so that it is easy to work on such a big project even with too many people. Since lots of people have contributed to the repository, it is already a huge work.
-* Their commit style is very good too, it is easy to grasp the context of the commit only by looking at the message. 
-## [PixiJS](https://github.com/pixijs/pixi.js) 
-#### PixiJS is a simple 2D WebGL renderer. 
-_picked by: [Nazmican Çalık](https://github.com/nazmicancalik)_
-* PixiJS makes webgl usage easy and reachable for everyone, The things done with this tool is pretty awesome, 
- here are some examples: [PracticalVr](https://experience.practicalvr.com/), [Inculerate](https://inculerate.com/).
-* I like the way they designed the readme file and documentations so that, the only thing you have to do to get the know WebGL, is to check this repository. It has 261 contributors which makes it a very big platform, no wonder why it's used extensively.
+
 ## [Dev Portfolio](https://github.com/RyanFitzgerald/devportfolio) 
 #### A lightweight, customizable single-page personal portfolio website template built with JavaScript and Sass
 _picked by: [Kemal Tulum](https://github.com/kemaltulum)_
