@@ -1,4 +1,4 @@
-picked by: Nazmican Çalık
+
 - [Thanks](https://github.com/feross/thanks) - Thanks lets you thank to the authors of open source projects you use in your projects. I think it is a very good project in terms of moral values. Also, repository is shiny and gifs that they used in the readme file makes repo convenient and easy to understand how to use. picked by: Nazmican Çalık
 - [Angular](https://github.com/angular/angular) - Angular is a very good framework developing robust webapps, it saves you lots of trouble and gives you power. However, why I liked the repo is about it's being pretty well structured. For example: Its issues section is so organized and maintained very good. Also their commit style is very good too. picked by: Nazmican Çalık
 - [PixiJS](https://github.com/pixijs/pixi.js) - PixiJS is a simple 2D WebGL renderer. The things done with this tool is pretty awesome, here are some examples: [PracticalVr](https://experience.practicalvr.com/), [Inculerate](https://inculerate.com/). The repository has 261 contributors, no wonder why its used extensively.  picked by: Nazmican Çalık
