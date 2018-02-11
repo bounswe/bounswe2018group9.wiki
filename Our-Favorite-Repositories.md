@@ -39,3 +39,9 @@ _picked by: [Kemal Tulum](https://github.com/kemaltulum)_
 * Very practical repository with its easy to understand and detailed documentation, that makes me have a personal website within hours without having much experience on web development
 * It has a live demo, which is very important feature for a repository, making so easy to decide whether utilizing the repository.
 * It has a small set of labels set. Though there not so many issues in the repository, they seem to be dealt with properly.
+## [OptiKey](https://github.com/OptiKey/OptiKey)
+#### OptiKey is an assistive on-screen keyboard which runs on Windows, designed to be used with an eye-tracking device to assist with keyboard and mouse control for those living with motor and speech limitations.
+_picked by: [Galip Ümit Yolcu](https://github.com/gumityolcu)_
+* Good README file, explaining the project generally and not diving into the details.
+* Good Wiki page that dives into the details in a clear and systematic manner. 
+* Good issue labeling system where each issue has labels of type Status:... and Type:.....
