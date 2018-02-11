@@ -56,3 +56,16 @@ _picked by : [İlyas Demirkıran](https://github.com/dkilyas)_
 * Its README file gives the intuition about the engine, and it has the necessary guidance for their web sites, tutorials etc.
 * This project is growing one, so there are too many issues to be solved. And it has good amount of contributors.
 * The labeling for issues is straightforward and great. 
+
+## [Storybook](https://github.com/storybooks/storybook)
+#### Storybook is a development environment for UI components. You can browse various libraries, states of componenets and also test the components with it.
+_picked by : [Hamdi Özgür Akaoğlu](https://github.com/akaogluozgur)_
+* It has an extensive and comprehensive README that shows required contents of repository clearly.
+* Tags of the issues are both convenient and easy to follow.
+
+## [Atom](https://github.com/atom/atom)
+#### Atom is a text editor user can deeply customize. 
+_picked by : [Hamdi Özgür Akaoğlu](https://github.com/akaogluozgur)_
+* I love to app myself because it is easy to use and has very useful packages.
+* The documentation is very well structured, thus easy to follow.
+* Tags are pure and simple. This enables clear understanding about the issue.
