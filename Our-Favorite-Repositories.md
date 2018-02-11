@@ -51,6 +51,10 @@ _picked by :[Yusuf Kalaycı](https://github.com/byklyci)_
 * About the tags; they are simple but can be much better.
 * Readme part is good because they edit with the useful pages url in there.
 
+##[Ark-Client](https://github.com/ArkEcosystem/ark-client)
+-#### ARK CLIENT is CLI client for ARK blockchain.You can connect to devnet, mainnet or your custom private/public ARK-derived blockchain.
+-_picked by: [Yusuf Kalaycı](https://github.com/byklyci)_
+
 ## [DroidKaigi](https://github.com/DroidKaigi/conference-app-2018/) 
 #### Droidkaigi is a conference app project.
 _picked by: [Serkan Özel](https://github.com/serkan-ozel-2015400123)_ 
