@@ -3,6 +3,19 @@
 #### Thanks lets you thank to the authors of open source projects you use in your projects.
 * I think it is a very good project in terms of moral values. Also, repository is shiny and gifs that they used in the readme file makes repo convenient and easy to understand how to use. 
 
+## [Storybook](https://github.com/storybooks/storybook)
+#### Storybook is a development environment for UI components. You can browse various libraries, states of componenets and also test the components with it.
+_picked by : [Hamdi Özgür Akaoğlu](https://github.com/akaogluozgur)_
+* It has an extensive and comprehensive README that shows required contents of repository clearly.
+* Tags of the issues are both convenient and easy to follow.
+
+## [Atom](https://github.com/atom/atom)
+#### Atom is a text editor user can deeply customize. 
+_picked by : [Hamdi Özgür Akaoğlu](https://github.com/akaogluozgur)_
+* I love to app myself because it is easy to use and has very useful packages.
+* The documentation is very well structured, thus easy to follow.
+* Tags are pure and simple. This enables clear understanding about the issue.
+
 ## [DroidKaigi](https://github.com/DroidKaigi/conference-app-2018/) 
 #### Droidkaigi is a conference app project.
 _picked by: [Serkan Özel](https://github.com/serkan-ozel-2015400123)_ 
@@ -63,16 +76,3 @@ _picked by : [İlyas Demirkıran](https://github.com/dkilyas)_
 _picked by : [İlyas Demirkıran](https://github.com/dkilyas)_
 * Readme part is well-organised. The images and gifs on readme made an additional good-looking side for it.
 * Wiki page is good, it tells how to contribute and has some tips about usage. 
-
-## [Storybook](https://github.com/storybooks/storybook)
-#### Storybook is a development environment for UI components. You can browse various libraries, states of componenets and also test the components with it.
-_picked by : [Hamdi Özgür Akaoğlu](https://github.com/akaogluozgur)_
-* It has an extensive and comprehensive README that shows required contents of repository clearly.
-* Tags of the issues are both convenient and easy to follow.
-
-## [Atom](https://github.com/atom/atom)
-#### Atom is a text editor user can deeply customize. 
-_picked by : [Hamdi Özgür Akaoğlu](https://github.com/akaogluozgur)_
-* I love to app myself because it is easy to use and has very useful packages.
-* The documentation is very well structured, thus easy to follow.
-* Tags are pure and simple. This enables clear understanding about the issue.
