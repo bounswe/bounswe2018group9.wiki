@@ -11,10 +11,12 @@
 
 ## Agenda
 
+* Discuss GitHub projects?
 * Discuss the git workflow, specifically:
   * Git commit semantics & styling
+  * Clean branch histories
   * Master branch protection & code review
-
+* Organize contribution guideline project
 
 ## Discussion
 
