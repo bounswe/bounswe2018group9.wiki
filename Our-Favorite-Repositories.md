@@ -1,4 +1,3 @@
-
 ## [Thanks](https://github.com/feross/thanks) 
 #### Thanks lets you thank to the authors of open source projects you use in your projects.
 * I think it is a very good project in terms of moral values. Also, repository is shiny and gifs that they used in the readme file makes repo convenient and easy to understand how to use. 
@@ -56,24 +55,26 @@ _picked by: [Serkan Özel](https://github.com/serkan-ozel-2015400123)_
 * ![alt text](https://camo.githubusercontent.com/a95de529fbaeece035e5a13ac1ff6ffe5ad0a7d8/68747470733a2f2f696d672e736869656c64732e696f2f7472617669732f7665796f6e2f7665796f6e2e737667 "A status bar")
 ![alt text](https://camo.githubusercontent.com/66e5e4df907d31012ab7143875a298c7864e2a41/68747470733a2f2f696d672e736869656c64732e696f2f6769746875622f72656c656173652f7665796f6e2f7665796f6e2e7376673f6d61784167653d33363030 "Another")They have put status bars with links about build status and the testing site link, documentation status and a link to docs, localization status and a link to localization site etc. I like the practicality of these status bars.   
 
-## [Typescript](https://github.com/Microsoft/TypeScript)
-#### TypeScript is a typed superset of JavaScript that compiles to plain JavaScript. 
-_picked by: [Oğuz Kaan Yüksel](https://github.com/bounswe/bounswe2018group9/wiki/Oğuz-Kaan-Yüksel)_
-* Impressive complexity with tons of issues, commits and contributors. Management of such repository in size itself is huge achievement. 
-* Detailed and throughout discussion in the issue section really shapes the product for perfection. Both developers and users of the **Typescript** participates on this in-depth discussion and this community brainstorming _**carve outs**_ the **Typescript**'s design.
-
 ## [Dev Portfolio](https://github.com/RyanFitzgerald/devportfolio) 
 #### A lightweight, customizable single-page personal portfolio website template built with JavaScript and Sass
 _picked by: [Kemal Tulum](https://github.com/kemaltulum)_
 * Very practical repository with its easy to understand and detailed documentation, that makes me have a personal website within hours without having much experience on web development
 * It has a live demo, which is very important feature for a repository, making so easy to decide whether utilizing the repository.
 * It has a small set of labels set. Though there not so many issues in the repository, they seem to be dealt with properly.
+
+## [Typescript](https://github.com/Microsoft/TypeScript)
+#### TypeScript is a typed superset of JavaScript that compiles to plain JavaScript. 
+_picked by: [Oğuz Kaan Yüksel](https://github.com/bounswe/bounswe2018group9/wiki/Oğuz-Kaan-Yüksel)_
+* Impressive complexity with tons of issues, commits and contributors. Management of such repository in size itself is huge achievement. 
+* Detailed and throughout discussion in the issue section really shapes the product for perfection. Both developers and users of the **Typescript** participates on this in-depth discussion and this community brainstorming _**carve outs**_ the **Typescript**'s design.
+
 ## [OptiKey](https://github.com/OptiKey/OptiKey)
 #### OptiKey is an assistive on-screen keyboard which runs on Windows, designed to be used with an eye-tracking device to assist with keyboard and mouse control for those living with motor and speech limitations.
 _picked by: [Galip Ümit Yolcu](https://github.com/gumityolcu)_
 * Good README file, explaining the project generally and not diving into the details.
 * Good Wiki page that dives into the details in a clear and systematic manner. 
 * Good issue labeling system where each issue has labels of type Status:... and Type:.....
+
 ## [overtone](https://github.com/overtone/overtone)
 #### Overtone is an Open Source toolkit for designing synthesizers and collaborating with music
 _picked by: [Galip Ümit Yolcu](https://github.com/gumityolcu)_
