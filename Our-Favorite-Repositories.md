@@ -41,6 +41,15 @@ _picked by : [İlyas Demirkıran](https://github.com/dkilyas)_
 * Readme part is well-organised. The images and gifs on readme made an additional good-looking side for it.
 * Wiki page is good, it tells how to contribute and has some tips about usage. 
 
+## [EbookFoundation](https://github.com/EbookFoundation/free-programming-books)
+#### EbookFoundation is a freely available programming books.
+_picked by :[Yusuf Kalaycı](https://github.com/byklyci)_
+* This repository includes lists of free learning resources. ![awesome](https://camo.githubusercontent.com/13c4e50d88df7178ae1882a203ed57b641674f94/68747470733a2f2f63646e2e7261776769742e636f6d2f73696e647265736f726875732f617765736f6d652f643733303566333864323966656437386661383536353265336136336531353464643865383832392f6d656469612f62616467652e737667)
+* Personally, this repo is so benefiacial because of sharing platform, other languages supply and free online courses.
+* It is very clean to understand about its documentation.
+* I recognize it was originally clone of stackoverflow- List of Freely Available Programming Books.So I leraned what is clone.
+* About the tags; they are simple but can be much better.
+
 ## [DroidKaigi](https://github.com/DroidKaigi/conference-app-2018/) 
 #### Droidkaigi is a conference app project.
 _picked by: [Serkan Özel](https://github.com/serkan-ozel-2015400123)_ 
