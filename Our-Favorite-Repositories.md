@@ -33,3 +33,9 @@ _picked by: [Nazmican Çalık](https://github.com/nazmicancalik)_
 * PixiJS makes webgl usage easy and reachable for everyone, The things done with this tool is pretty awesome, 
  here are some examples: [PracticalVr](https://experience.practicalvr.com/), [Inculerate](https://inculerate.com/).
 * I like the way they designed the readme file and documentations so that, the only thing you have to do to get the know WebGL, is to check this repository. It has 261 contributors which makes it a very big platform, no wonder why it's used extensively.
+## [Dev Portfolio](https://github.com/RyanFitzgerald/devportfolio) 
+#### A lightweight, customizable single-page personal portfolio website template built with JavaScript and Sass
+_picked by: [Kemal Tulum](https://github.com/kemaltulum)_
+* Very practical repository with its easy to understand and detailed documentation, that makes me have a personal website within hours without having much experience on web development
+* It has a live demo, which is very important feature for a repository, making so easy to decide whether utilizing the repository.
+* It has a small set of labels set. Though there not so many issues in the repository, they seem to be dealt with properly.
