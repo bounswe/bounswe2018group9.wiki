@@ -8,7 +8,7 @@
 -![alt text](https://camo.githubusercontent.com/a95de529fbaeece035e5a13ac1ff6ffe5ad0a7d8/68747470733a2f2f696d672e736869656c64732e696f2f7472617669732f7665796f6e2f7665796f6e2e737667 "A status bar")
 -![alt text](https://camo.githubusercontent.com/66e5e4df907d31012ab7143875a298c7864e2a41/68747470733a2f2f696d672e736869656c64732e696f2f6769746875622f72656c656173652f7665796f6e2f7665796f6e2e7376673f6d61784167653d33363030 "Another")They have put status bars with links about build status and the testing site link, documentation status and a link to docs, localization status and a link to localization site etc. I like the practicality of these status bars.   picked by: [@serkan-ozel-2015400123](https://github.com/serkan-ozel-2015400123)
 
-### [Typescript](https://github.com/Microsoft/TypeScript) - TypeScript is a typed superset of JavaScript that compiles to plain JavaScript. 
+#### [Typescript](https://github.com/Microsoft/TypeScript) - TypeScript is a typed superset of JavaScript that compiles to plain JavaScript. 
 _picked by: [@okyksl](https://github.com/okyksl)_
 * Impressive complexity with tons of issues, commits and contributors. Management of such repository in size itself is huge achievement. 
 * Detailed and throughout discussion in the issue section really shapes the product for perfection. Both developers and users of the **Typescript** participates on this in-depth discussion and this community brainstorming _**carve outs**_ the **Typescript**'s design.
