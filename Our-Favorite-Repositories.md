@@ -62,12 +62,6 @@ _picked by: [Kemal Tulum](https://github.com/kemaltulum)_
 * It has a live demo, which is very important feature for a repository, making so easy to decide whether utilizing the repository.
 * It has a small set of labels set. Though there not so many issues in the repository, they seem to be dealt with properly.
 
-## [Typescript](https://github.com/Microsoft/TypeScript)
-#### TypeScript is a typed superset of JavaScript that compiles to plain JavaScript. 
-_picked by: [Oğuz Kaan Yüksel](https://github.com/bounswe/bounswe2018group9/wiki/Oğuz-Kaan-Yüksel)_
-* Impressive complexity with tons of issues, commits and contributors. Management of such repository in size itself is huge achievement. 
-* Detailed and throughout discussion in the issue section really shapes the product for perfection. Both developers and users of the **Typescript** participates on this in-depth discussion and this community brainstorming _**carve outs**_ the **Typescript**'s design.
-
 ## [OptiKey](https://github.com/OptiKey/OptiKey)
 #### OptiKey is an assistive on-screen keyboard which runs on Windows, designed to be used with an eye-tracking device to assist with keyboard and mouse control for those living with motor and speech limitations.
 _picked by: [Galip Ümit Yolcu](https://github.com/gumityolcu)_
@@ -80,3 +74,9 @@ _picked by: [Galip Ümit Yolcu](https://github.com/gumityolcu)_
 _picked by: [Galip Ümit Yolcu](https://github.com/gumityolcu)_
 * The README file has a lot of external resources (videos, texts)
 * Good Wiki page that explains well how to use and contribute
+
+## [Typescript](https://github.com/Microsoft/TypeScript)
+#### TypeScript is a typed superset of JavaScript that compiles to plain JavaScript. 
+_picked by: [Oğuz Kaan Yüksel](https://github.com/bounswe/bounswe2018group9/wiki/Oğuz-Kaan-Yüksel)_
+* Impressive complexity with tons of issues, commits and contributors. Management of such repository in size itself is huge achievement. 
+* Detailed and throughout discussion in the issue section really shapes the product for perfection. Both developers and users of the **Typescript** participates on this in-depth discussion and this community brainstorming _**carve outs**_ the **Typescript**'s design.
