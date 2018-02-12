@@ -21,12 +21,11 @@
 
 * Discuss GitHub's `Projects`
 * Review label system
-* Review meeting template
-* Discuss hosting of external files of the repo (images, etc)
+* Discuss hosting of external files used in the repo (images, etc)
+* Ideation of product/team name
 * Quick Git Review
   * Basic concepts
   * Conflict and resolution demo
-* Ideation of team name
 * Discuss the git workflow
   * Git commit semantics & styling
   * Clean branch histories & branch structure
@@ -37,8 +36,9 @@
 
 ## Discussion
 
-* Discussion 1
-* Discussion 2
+* GitHub's `Projects` section is more flexible than milestones. It can be utilized to handle more intricate milestone cases.
+* Additional `Platform` label type, which specifies what the issue is on specifically, would be beneficial to add. `Platform: Documentation`, `Platform: Frontend`, `Platform: Backend` are considered.
+* External files should be uploaded to the repository to avoid any broken url problems. Accumulation of such resources must be on a specific folder with an organized fashion.
 
 ## Actions
 
