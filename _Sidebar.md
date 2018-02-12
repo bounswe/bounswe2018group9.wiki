@@ -10,7 +10,7 @@
 * [Learn Git](https://github.com/bounswe/bounswe2018group9/wiki/Learn-Git)
 * [Our Favourite Repositories](https://github.com/bounswe/bounswe2018group9/wiki/Our-Favorite-Repositories)
 * [Homework #2](https://github.com/bounswe/bounswe2018group9/wiki/Homework-%232)
-* [Download Cultural Activities Pdf](https://piazza.com/class_profile/get_resource/jd5vcsniag3zz/jdjamwhms276zd)
+* [Cultural Activities Pdf](https://piazza.com/class_profile/get_resource/jd5vcsniag3zz/jdjamwhms276zd)
 
 # [Meetings](https://github.com/bounswe/bounswe2018group9/wiki/Meetings)
 * [Meeting #1 (06.02.2018)](https://github.com/bounswe/bounswe2018group9/wiki/Meeting-%231-(06.02.2018))
