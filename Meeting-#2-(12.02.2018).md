@@ -14,7 +14,7 @@
 * Discuss GitHub projects?
 * Discuss the git workflow, specifically:
   * Git commit semantics & styling
-  * Clean branch histories
+  * Clean branch histories & branch structure
   * Master branch protection & code review
 * Organize contribution guideline project
 * A quick live demo on GitHub, two people can change the code simultaneously in a way creating a conflict. Then, we can try to resolve the conflict, which is a good practice
