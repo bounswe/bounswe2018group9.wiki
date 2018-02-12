@@ -1,25 +1,39 @@
 ## Details
 
-* Location: Place
+* Location: Boğaziçi Northern Campus - Student Lounge
 * Date: 12 February 2018
-* Time: 15:00 - HH:MM
+* Time: 15:00 - 16:20
 
 ### Attendees
 
-* Person 1
-* Person 2
+* Gökhan Tekel
+* Didem Öngü
+* Hamdi Özgür Akaoğlu
+* Nazmican Çalık
+* İlyas Demirkıran
+* Yusuf Kalaycı
+* Serkan Özel
+* Kemal Tulum
+* Galip Ümit Yolcu
+* Oğuz Kaan Yüksel
 
 ## Agenda
 
-* Discuss GitHub projects?
-* Discuss the git workflow, specifically:
+* Discuss GitHub's `Projects`
+* Review label system
+* Review meeting template
+* Discuss hosting of external files of the repo (images, etc)
+* Quick Git Review
+  * Basic concepts
+  * Conflict and resolution demo
+* Ideation of team name
+* Discuss the git workflow
   * Git commit semantics & styling
   * Clean branch histories & branch structure
   * Master branch protection & code review
 * Organize contribution guideline project
-* Reconsideration of the label system
-* A quick live demo on GitHub, two people can change the code simultaneously in a way creating a conflict. Then, we can try to resolve the conflict, which is a good practice
-* Examining project description and creating a draft version of project requirements. Preparing a clear list of questions to be clarified by the customer. Making an appointment to meet with our customer to discuss these questions.
+* Reconsider communication plan
+* Organize the `Requirements Elicitation` process
 
 ## Discussion
 
@@ -35,5 +49,5 @@
 
 ## Resources
 
-* Link 1
-* Link 2
+* [Atlassian Git Tutorial](https://www.atlassian.com/git/tutorials)
+* [Ionic Repository](https://github.com/ionic-team/ionic)
