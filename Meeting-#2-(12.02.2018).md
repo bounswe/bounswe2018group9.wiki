@@ -19,7 +19,7 @@
 * Organize contribution guideline project
 * Reconsideration of the label system
 * A quick live demo on GitHub, two people can change the code simultaneously in a way creating a conflict. Then, we can try to resolve the conflict, which is a good practice
-* Examining project description and creating a draft version of project requirements.Preparing a clear list of questions to be clarified by the customer. Making an appointment to meet with our customer to discuss these questions.
+* Examining project description and creating a draft version of project requirements. Preparing a clear list of questions to be clarified by the customer. Making an appointment to meet with our customer to discuss these questions.
 
 ## Discussion
 
