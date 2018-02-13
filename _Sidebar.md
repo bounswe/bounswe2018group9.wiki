@@ -9,7 +9,6 @@
 # [Resources](https://github.com/bounswe/bounswe2018group9/wiki/Resources)
 * [Learn Git](https://github.com/bounswe/bounswe2018group9/wiki/Learn-Git)
 * [Our Favourite Repositories](https://github.com/bounswe/bounswe2018group9/wiki/Our-Favorite-Repositories)
-* [Cultural Activities Pdf](https://piazza.com/class_profile/get_resource/jd5vcsniag3zz/jdjamwhms276zd)
 * [Requirements Analysis(Not finished)](https://github.com/bounswe/bounswe2018group9/wiki/Requirements-Analysis)
 * [Communication Plan(may not be finished)](https://github.com/bounswe/bounswe2018group9/wiki/Communication-Plan)
 * [Questions to Customer](https://github.com/bounswe/bounswe2018group9/wiki/Customer-Feedback)
