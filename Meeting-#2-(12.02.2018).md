@@ -54,8 +54,18 @@
 
 | Who | What | Deadline |
 | :-: | :--: | :------: |
-| --- | ---- | -------- |
-| --- | ---- | -------- |
+| Gökhan Tekel | Setup `Requirements Elicitation` Project board | 14 February 2018 - 23:59 |
+| Didem Öngü | Add additional labels discussed | 18 February 2018 - 23:59 |
+| Hamdi Özgür Akaoğlu | Store external files on the repo | 18 February 2018 - 23:59 |
+| Oğuz Kaan Yüksel | Document Contribution & Git Guides | 18 February 2018 - 23:59 |
+| Oğuz Kaan Yüksel | Master branch protection & code review | - |
+| Nazmican Çelik | Setup `Communication Plan` | 18 February 2018 - 23:59 |
+| **Everyone** | Contribute to the `Requirements Elicitation` process | 18 February 2018 - 23:59 |
+| Kemal Tulum | Track what's need to be elicited from consumer | 15 February 2018 - 15:59 |
+| İlyas Demirkıran | `Requirements Elicitation` - Team Leader | 18 February 2018 - 23:59 |
+| Yusuf Kalaycı | `Requirements Elicitation` - Team Leader | 18 February 2018 - 23:59 |
+| Serkan Özel | `Requirements Elicitation` - Team Leader | 18 February 2018 - 23:59 |
+| Galip Ümit Yolcu | `Requirements Elicitation` - Team Leader | 18 February 2018 - 23:59 |
 
 ## Resources
 
