@@ -53,7 +53,7 @@
 | Oğuz Kaan Yüksel | Setup labels | 11 February 2018 - 23:59 |
 | Nazmican Çalık & Yusuf Kalaycı | Research issue formatting practices | 11 February 2018 - 23:59 |
 | İlyas Demirkıran & Serkan Özel & Didem Öngü | Setup Wiki | 11 February 2018 - 23:59 |
-| Everyone | Repository search & Git learning | 11 February 2018 - 23:59 |
+| **Everyone** | Repository search & Git learning | 11 February 2018 - 23:59 |
 
 
 ## Resources
