@@ -30,7 +30,7 @@
   * Git commit semantics & styling
   * Clean branch histories & branch structure
   * Master branch protection & code review
-* Organize contribution guideline project
+* Organize `Contribution Guide` project
 * Reconsider communication plan
 * Organize the `Requirements Elicitation` process
 
@@ -39,6 +39,16 @@
 * GitHub's `Projects` section is more flexible than milestones. It can be utilized to handle more intricate milestone cases.
 * Additional `Platform` label type, which specifies what the issue is on specifically, would be beneficial to add. `Platform: Documentation`, `Platform: Frontend`, `Platform: Backend` are considered.
 * External files should be uploaded to the repository to avoid any broken url problems. Accumulation of such resources must be on a specific folder with an organized fashion.
+* No suggestions have been made for the team/product name. Any candidate will be considered through the week for fun.
+* Git review part demonstrated that we should have a `Git Guide` which we can frequently consult.
+* Discussion of git workflow stressed communication and coherence among the group.
+  * [Ionic Repository](https://github.com/ionic-team/ionic) commit style is adopted. Not only **syntactic consensus** will help to develop a fluent and efficient communication but also **semantical consensus** _i.e modularity and scope of commits, clean meaningful titles and so on_.
+  * Branch workflow is considered including feature-branch & fix-branch & issue-branch styles. Importance of clean, meaningful linear history of the branches are emphasized. According to the specific division of labor, there will be a representing semantic branch division once the development phase begins.
+  * Protection of the branches, particularly `master` branch is discussed. Dangers of manipulation of git history is talked. 
+  * **Code review** will be employed to increase quality and reliability of the product.
+* A `Contribution Guide` with a supplement `Git Guide` is necessary to _track the language we formed for our repository_. As a reflection of the agile development, these guides should be updated regularly and if need arises, new guides should be added. 
+* `Communication Plan` should be available as an exclusive file where the details of the communication should be elaborated extensively.
+* `Requirements Elicitation` process must start from higher conceptual level toward the details. Segmentation of the requirements to different main parts should be supervised by all members of the group. Then, the details of a single main part should be considered extensively with a **minimum of two supervisor**.
 
 ## Actions
 
