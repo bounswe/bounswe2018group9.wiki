@@ -46,7 +46,7 @@
   * Branch workflow is considered including feature-branch & fix-branch & issue-branch styles. Importance of clean, meaningful linear history of the branches are emphasized. According to the specific division of labor, there will be a representing semantic branch division once the development phase begins.
   * Protection of the branches, particularly `master` branch is discussed. Dangers of manipulation of git history is talked. 
   * **Code review** will be employed to increase quality and reliability of the product.
-* A `Contribution Guide` with a supplement `Git Guide` is necessary to _track the language we formed for our repository_. As a reflection of the agile development, these guides should be updated regularly and if need arises, new guides should be added. 
+* A `Contribution Guide` with a supplement `Git Guide` is necessary to _track the language we formed for our repository_. As a reflection of the agile development, these guides should be updated regularly and if need arises new guides should be added. 
 * `Communication Plan` should be available as an exclusive file where the details of the communication should be elaborated extensively.
 * `Requirements Elicitation` process must start from higher conceptual level toward the details. Segmentation of the requirements to different main parts should be supervised by all members of the group. Then, the details of a single main part should be considered extensively with a **minimum of two supervisor**.
 
