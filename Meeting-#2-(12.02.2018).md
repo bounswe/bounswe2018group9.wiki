@@ -58,7 +58,7 @@
 | Didem Öngü | Add additional labels discussed | 18 February 2018 - 23:59 |
 | Hamdi Özgür Akaoğlu | Store external files on the repo | 18 February 2018 - 23:59 |
 | Oğuz Kaan Yüksel | Document Contribution & Git Guides | 18 February 2018 - 23:59 |
-| Oğuz Kaan Yüksel | Master branch protection & code review | - |
+| Oğuz Kaan Yüksel | Setup Git Workflow - master protection & code review | - |
 | Nazmican Çelik | Setup `Communication Plan` | 18 February 2018 - 23:59 |
 | **Everyone** | Contribute to the `Requirements Elicitation` process | 18 February 2018 - 23:59 |
 | Kemal Tulum | Track what's need to be elicited from consumer | 15 February 2018 - 15:59 |
