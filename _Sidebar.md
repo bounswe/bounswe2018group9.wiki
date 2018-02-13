@@ -9,8 +9,8 @@
 # [Resources](https://github.com/bounswe/bounswe2018group9/wiki/Resources)
 * [Learn Git](https://github.com/bounswe/bounswe2018group9/wiki/Learn-Git)
 * [Our Favourite Repositories](https://github.com/bounswe/bounswe2018group9/wiki/Our-Favorite-Repositories)
-* [Requirements Analysis(Not finished)](https://github.com/bounswe/bounswe2018group9/wiki/Requirements-Analysis)
-* [Communication Plan(may not be finished)](https://github.com/bounswe/bounswe2018group9/wiki/Communication-Plan)
+* [Requirements Analysis](https://github.com/bounswe/bounswe2018group9/wiki/Requirements-Analysis)
+* [Communication Plan](https://github.com/bounswe/bounswe2018group9/wiki/Communication-Plan)
 * [Questions to Customer](https://github.com/bounswe/bounswe2018group9/wiki/Customer-Feedback)
 
 # [Meetings](https://github.com/bounswe/bounswe2018group9/wiki/Meetings)
