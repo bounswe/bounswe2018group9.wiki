@@ -68,7 +68,7 @@
 | Yusuf Kalaycı | `Requirements Elicitation` - Team Leader | 18 February 2018 - 23:59 |
 | Serkan Özel | `Requirements Elicitation` - Team Leader | 18 February 2018 - 23:59 |
 | Galip Ümit Yolcu | `Requirements Elicitation` - Team Leader | 18 February 2018 - 23:59 |
-| Nazmican Çalık | Update README.md file as discussed | 18 February 2018 - 23:59 |
+| Nazmican Çalık | Update `README.md` file as discussed | 18 February 2018 - 23:59 |
 
 ## Resources
 
