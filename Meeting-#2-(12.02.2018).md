@@ -38,6 +38,7 @@
 
 * GitHub's `Projects` section is more flexible than milestones. It can be utilized to handle more intricate milestone cases.
 * Additional `Platform` label type, which specifies what the issue is on specifically, would be beneficial to add. `Platform: Documentation`, `Platform: Frontend`, `Platform: Backend` are considered.
+* The README should be updated to include the basic description of the project.
 * External files should be uploaded to the repository to avoid any broken url problems. Accumulation of such resources must be on a specific folder with an organized fashion.
 * No suggestions have been made for the team/product name. Any candidate will be considered through the week for fun.
 * Git review part demonstrated that we should have a `Git Guide` which we can frequently consult.
@@ -59,13 +60,14 @@
 | Hamdi Özgür Akaoğlu | Store external files on the repo | 18 February 2018 - 23:59 |
 | Oğuz Kaan Yüksel | Document Contribution & Git Guides | 18 February 2018 - 23:59 |
 | Oğuz Kaan Yüksel | Setup Git Workflow - master protection & code review | - |
-| Nazmican Çelik | Setup `Communication Plan` | 18 February 2018 - 23:59 |
+| Nazmican Çalık | Setup `Communication Plan` | 18 February 2018 - 23:59 |
 | **Everyone** | Contribute to the `Requirements Elicitation` process | 18 February 2018 - 23:59 |
 | Kemal Tulum | Track what's need to be elicited from consumer | 15 February 2018 - 15:59 |
 | İlyas Demirkıran | `Requirements Elicitation` - Team Leader | 18 February 2018 - 23:59 |
 | Yusuf Kalaycı | `Requirements Elicitation` - Team Leader | 18 February 2018 - 23:59 |
 | Serkan Özel | `Requirements Elicitation` - Team Leader | 18 February 2018 - 23:59 |
 | Galip Ümit Yolcu | `Requirements Elicitation` - Team Leader | 18 February 2018 - 23:59 |
+| Nazmican Çalık | Update README file | 18 February 2018 - 23:59 |
 
 ## Resources
 
