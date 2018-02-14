@@ -17,6 +17,8 @@
 * Galip Ümit Yolcu
 * Oğuz Kaan Yüksel
 
+![](https://lh3.googleusercontent.com/0odOdr6KbyH_gyQkMlLMhjBVHGxwM4M5hC1riOsV5Zqg5N8FKz5sRGSTjO_Nz9doqjBSl2n2HX5A)
+
 ## Agenda
 
 * Discuss GitHub's `Projects`
