@@ -10,7 +10,6 @@
 * [Learn Git](https://github.com/bounswe/bounswe2018group9/wiki/Learn-Git)
 * [Our Favourite Repositories](https://github.com/bounswe/bounswe2018group9/wiki/Our-Favorite-Repositories)
 * [Requirements Analysis](https://github.com/bounswe/bounswe2018group9/wiki/Requirements-Analysis)
-* [Requirements Elicitation](https://github.com/bounswe/bounswe2018group9/wiki/Requirements-Elicitation)
 * [Communication Plan](https://github.com/bounswe/bounswe2018group9/wiki/Communication-Plan)
 * [Customer Meeting #1](https://github.com/bounswe/bounswe2018group9/wiki/Customer-Meeting-%231)
 
