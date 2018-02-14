@@ -1,6 +1,11 @@
 
 ### [Home](https://github.com/bounswe/bounswe2018group9/wiki)
 
+### [Project](https://github.com/bounswe/bounswe2018group9/wiki/Project)
+* [Requirements Analysis](https://github.com/bounswe/bounswe2018group9/wiki/Requirements-Analysis)
+* [Communication Plan](https://github.com/bounswe/bounswe2018group9/wiki/Communication-Plan)
+* [Customer Meeting #1](https://github.com/bounswe/bounswe2018group9/wiki/Customer-Meeting-%231)
+
 ### [Contribution Guide](https://github.com/bounswe/bounswe2018group9/wiki/Contribution-Guide)
 * [Issues](https://github.com/bounswe/bounswe2018group9/wiki/Issues)
 * [Commits](https://github.com/bounswe/bounswe2018group9/wiki/Commits)
@@ -9,9 +14,6 @@
 ### [Resources](https://github.com/bounswe/bounswe2018group9/wiki/Resources)
 * [Learn Git](https://github.com/bounswe/bounswe2018group9/wiki/Learn-Git)
 * [Our Favourite Repositories](https://github.com/bounswe/bounswe2018group9/wiki/Our-Favorite-Repositories)
-* [Requirements Analysis](https://github.com/bounswe/bounswe2018group9/wiki/Requirements-Analysis)
-* [Communication Plan](https://github.com/bounswe/bounswe2018group9/wiki/Communication-Plan)
-* [Customer Meeting #1](https://github.com/bounswe/bounswe2018group9/wiki/Customer-Meeting-%231)
 
 ### [Meetings](https://github.com/bounswe/bounswe2018group9/wiki/Meetings)
 * [Meeting #1 (06.02.2018)](https://github.com/bounswe/bounswe2018group9/wiki/Meeting-%231-(06.02.2018))
