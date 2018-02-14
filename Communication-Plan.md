@@ -4,3 +4,4 @@
 | Team members    | For urgent issues                                       | WhatsApp        | Mobile &  web platform | Every necessary  moment | Team members    |
 | Team members    | Submission of project  materials                        | GitHub          | Web platform           | Every necessary moment  | Team members    |
 | Any team member | For urgent issues                                       | Phone call      | Mobile                 | Every necessary  moment | Any team member |
+| Team Members / Customer | Customer's demands and Requirements elicitation                                       | Meeting/Piazza      | Classroom - Web Platform                 | Regularly and when necessary | Any team member |
