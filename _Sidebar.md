@@ -1,5 +1,6 @@
 
-### [Home](https://github.com/bounswe/bounswe2018group9/wiki)
+## [Home](https://github.com/bounswe/bounswe2018group9/wiki)
+---
 
 ### [Project](https://github.com/bounswe/bounswe2018group9/wiki/Project)
 * [Requirements Analysis](https://github.com/bounswe/bounswe2018group9/wiki/Requirements-Analysis)
