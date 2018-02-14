@@ -12,3 +12,5 @@ Write here the questions that you want to ask to the customer to clarify the req
 **5 -** Will we take some action to inactive users such as sending an e-mail containing "we missed you" title and event recommendations.
 
 **6 -** Is Information of whether the user is currently online or not, public or not. (Maybe the users can select)
+
+**7 -** How many days (months) the passed events will stay in the database/app ?
