@@ -50,7 +50,7 @@
 * A `Contribution Guide` with a supplement `Git Guide` is necessary to _track the language we formed for our repository_. As a reflection of the agile development, these guides should be updated regularly and if need arises new guides should be added. 
 * `Communication Plan` should be available as an exclusive file where the details of the communication should be elaborated extensively.
 * `Requirements Elicitation` process must start from higher conceptual level toward the details. Segmentation of the requirements to different main parts should be supervised by all members of the group. Then, the details of a single main part should be considered extensively with a **minimum of two supervisor**.
-* README.md should be updated in according to team/product name, contribution guidelines and project description.
+* `README.md` should be updated in according to team/product name, contribution guidelines and project description.
 
 ## Actions
 
