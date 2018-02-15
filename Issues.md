@@ -15,7 +15,7 @@ First of all, while you are trying open an issue;
 * Write your title (It should be clear and convenient)
 * Give details about issue and write understandable things in the description.
 * Behind title you will see Assignees,Labels,Projects and Mlestones buttons. Choose proper things.(Details are below)
-* While adding assignees dont add our costumer's(@uskudarlı,@alpk,@cantunca,@mericturan)
+* While adding assignees do not add our costumers(@uskudarlı,@alpk,@cantunca,@mericturan)
 * While you are doing this avoid opening duplicate issues. You will see a filter/search bar at the top of Issues section.
 * Write a clear and short title. 
 
