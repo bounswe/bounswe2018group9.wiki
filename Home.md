@@ -1,8 +1,13 @@
-## Coming Soon!!
+## A Social Platform for Cultural Activities!!
 
-Welcome to our project wiki. This page is not ready yet since we haven't started developing anything yet.
+This project aims to create a social platform for people who like to attend
+cultural activities. It lets people control, share, and follow cultural
+activities, namely going to theater plays, musicals, exhibitions, museums,
+and traveling abroad or home, in a single platform (note that you are welcome
+to add other cultural activities to the project). It will be an interactive
+platform that allow
 
-![under_maintenance_dribbble_1x](https://user-images.githubusercontent.com/23294453/35938631-beb142f2-0c5a-11e8-8d34-5ab862637a64.png)
+
 
 ## [Resources](https://github.com/bounswe/bounswe2018group9/wiki/Resources)
 
