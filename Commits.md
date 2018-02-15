@@ -32,7 +32,7 @@ Fixes #2310
 * test (adding missing tests, refactoring tests; no production code change)
 * chore (updating grunt tasks etc; no production code change)
 
-* The <scope> can be empty (e.g. if the change is a global or difficult to assign to a single component), in which case the parentheses are omitted. In smaller projects such as Karma plugins, the <scope> is empty.
+* The scope can be empty (e.g. if the change is a global or difficult to assign to a single component), in which case the parentheses are omitted. In smaller projects such as Karma plugins, the <scope> is empty.
 
 #### Subject
 
