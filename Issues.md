@@ -1,10 +1,10 @@
 # _**Issue Formatting**_ 
 ## **Summary and Guide**
 
-[GitHub Developer Issues ](https://developer.github.com/v3/issues/)
-
 [GitHub Issues](https://guides.github.com/features/issues/)
-                                   
+              
+[GitHub Developer Issues ](https://developer.github.com/v3/issues/)
+                     
 _**These links includes detailed format of issues.**_
 
 # **_Team Actopus Issue Usage Format_**
