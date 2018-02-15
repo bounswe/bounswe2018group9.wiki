@@ -1,4 +1,4 @@
-## A Social Platform for Cultural Activities!!
+## A Social Platform for Cultural Activities
 
 This project aims to create a social platform for people who like to attend
 cultural activities. It lets people control, share, and follow cultural
