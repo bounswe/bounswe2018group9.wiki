@@ -53,6 +53,6 @@ First of all, while you are trying open an issue;
 * `Type:Question` A question about the project or the repository related part(s).
 
 ## While Closing an Issue
-Try to avoid closing a issue write **_"I am closing this issue ...................."_** then write your comment because we can reopen some issues again and again. 
+Try to add your comments closing a issue for example**_"I am closing this issue ...................."_** then write your comment because we can reopen some issues again and again. 
 
 
