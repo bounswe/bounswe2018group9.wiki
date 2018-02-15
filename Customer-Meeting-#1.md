@@ -16,3 +16,5 @@ Write here the questions that you want to ask to the customer to clarify the req
 **7 -** How many days (months) the passed events will stay in the database/app ?
 
 **8-** Will each user have right to annotate every pages or will they need extra permission to annotate page info?
+
+**9 -** Another concern probably related with 1st question is the introduction of a new term "Organizer" into the project. The question is whether the project shall manage the events in terms of selling tickets, ticket control support with QR codes. Such features would probably introduce another set of requirements like regulations in case of a cancellation or fraud for an event.
