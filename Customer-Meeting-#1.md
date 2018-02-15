@@ -14,3 +14,5 @@ Write here the questions that you want to ask to the customer to clarify the req
 **6 -** Is Information of whether the user is currently online or not, public or not. (Maybe the users can select)
 
 **7 -** How many days (months) the passed events will stay in the database/app ?
+
+**8 -** How does application handle duplicate events? If _all the users_ able to open event pages about the same event, there might be a number of duplicate events.
