@@ -2,139 +2,57 @@
 ## **Summary and Guide**
 
 [GitHub Developer Issues ](https://developer.github.com/v3/issues/)
-_**The link includes detailed format of issues.**_
 
-Issues are a great way to keep track of tasks, enhancements, and bugs for your projects. They’re kind of like email—except they can be shared and discussed with the rest of your team. Most software projects have a bug tracker of some kind. GitHub’s tracker is called Issues, and has its own section in every repository.
+[GitHub Issues](https://guides.github.com/features/issues/)
+                                   
+_**These links includes detailed format of issues.**_
 
-![ıssue 1](https://guides.github.com/features/issues/navigation-highlight.png)
+# **_Team Actopus Issue Usage Format_**
+## While Opening An Issues
+First of all, while you are trying open an issue;
+* Go to Issues button (head of the page behind the Code button)
+* Click the New Issue Button (it is green)
+* Write your title (It should be clear and convenient)
+* Give details about issue and write understandable things in the description.
+* Behind title you will see Assignees,Labels,Projects and Mlestones buttons. Choose proper things.(Details are below)
+* While adding assignees dont add our costumer's(@uskudarlı,@alpk,@cantunca,@mericturan)
+* While you are doing this avoid opening duplicate issues. You will see a filter/search bar at the top of Issues section.
+* Write a clear and short title. 
 
-![ıssue 2](https://guides.github.com/features/issues/listing-screen.png)
+## **_Labels and Meanings_**
+### **Platform Labels**
+* `Platform: Documentation` This Issue represents to the Documentation parts of the project.
+* `Platform: Backend` The Issue represents to the backend parts of the project.
+* `Platform: Frontend` The Issue represents to the frontend parts of the project.
 
-GitHub’s issue tracking is special because of our focus on collaboration, references, and excellent text formatting. A typical issue on GitHub looks a bit like this:
-![ıssue 3](https://guides.github.com/features/issues/example-issue.png)
-An example issue
-A title and description describe what the issue is all about.
-Color-coded labels help you categorize and filter your issues (just like labels in email).
-A milestone acts like a container for issues. This is useful for associating issues with specific features or project phases (e.g. Weekly Sprint 9/5-9/16 or Shipping 1.0).
-One assignee is responsible for working on the issue at any given time.
-Comments allow anyone with access to the repository to provide feedback
-# **Milestones, Labels, and Assignees**
-Once you’ve collected a lot of issues, you may find it hard to find the ones you care about. Milestones, labels, and assignees are great features to filter and categorize issues.
-You can change or add a milestone, an assignee, and labels by clicking their corresponding gears in the sidebar on the right.
+### **Priority Labels**
+* `Priority: Critical` 
+* `Priority: High`
+* `Priority: Low` 
+* `Priority: Medium`
+#### NOTE: These are the priority level of issues.
 
-![ıssue 4](https://guides.github.com/features/issues/labels.png)
+### **Status Labels**
+* `Status: Abandoned` The Issue is not related to anyting about the project or the repository. (e.g. It was opened for misuderstood or etc.)
+* `Status: Accepted` Assignees of the Issue accepted to work on the related issue.
+* `Status: Blocked` The job blocked because of this issue.
+* `Status: Dublicate`  Some time another Issue for the purpose of this one has already been opened (and maybe has been closed).
+* `Status: Help Needed`  Assignees of the Issue need a help for the Issue.
+* `Status: Invalid` Assignees of the Issue solved it. This is generally shows that the Issue should be closed.
+* `Status: Review Needed` Assignees of the Issue need a review for the Issue.
+* `Status: Revision Needed`  Assignees of the Issue need a revision for the Issue.
 
-If you don’t see edit buttons, that’s because you don’t have permission to edit the issue. You can ask the repository owner to add you as a collaborator to get access.
+### **Type Labels**
+* `Type:Bug` There is a bug in the specified part(s) of the project.
+* `Type:Code Review`  A code review about the project related part(s).
+* `Type:Configuration` A new feature needs to be (or will be) designed/implemented in the project.
+* `Type:Costumer Review`  A question about the project or the repository related part(s).
+* `Type:Enhancement` Some enhancement needs to be (or will be) done to the specified part(s) of the project.
+* `Type:Maintenance`  A maintenance about the project or the repository related part(s).
+* `Type:Meeting`  A meeting about the project or the repository related part(s).
+* `Type:Question` A question about the project or the repository related part(s).
 
-## **Milestones**
-
-![ıssue 5](https://guides.github.com/features/issues/milestones.png)
-
-Milestones are groups of issues that correspond to a project, feature, or time period. People use them in many different ways in software development. Some examples of milestones on GitHub include:
-Beta Launch — File bugs that you need to fix before you can launch the beta of your project. It’s a great way to make sure you aren’t missing anything.
-October Sprint — File issues that you’d like to work on in October. A great way to focus your efforts when there’s a lot to do.
-Redesign — File issues related to redesigning your project. A great way to collect ideas on what to work on.
-
-## **Labels**
-Labels are a great way to organize different types of issues. Issues can have as many labels as you want, and you can filter by one or many labels at once.
-
-![ıssue 6](https://guides.github.com/features/issues/labels-listing.png)
-
-## **Assignees**
-Each issue can have an assignee — one person that’s responsible for moving the issue forward. Assignees are selected the same way milestones are, through the grey bar at the top of the issue.
-
-
-# **Notifications, @mentions, and References**
-
-By using @mentions and references inside of Issues, you can notify other GitHub users & teams, and cross-connect issues to each other. These provide a flexible way to get the right people involved to resolve issues effectively, and are easy to learn and use. They work across all text fields on GitHub — they’re a part of our text formatting syntax called GitHub Flavored Markdown.
-
-![ıssue 7](https://guides.github.com/features/issues/markdown-example.png)
-
-If you’d like to learn more, have a look at Mastering Markdown.
-
-## **Notifications**
-Notifications are GitHub’s way to keep up to date with your Issues. You can use them to find out about new issues on repositories, or just to know when someone needs your input to move forward on an issue.
-
-There are two ways to receive notifications: via email, and via the web. You can configure how you receive notifications in your settings. If you plan on receiving a lot of notifications, we like to recommend that you receive web + email notifications for Participating and web notifications for Watching.
-
-![ıssue 8](https://guides.github.com/features/issues/notifications.png)
-
-With these settings, you receive emails when people specifically mention you, then visit the web-based interface to keep up to date with repositories you’re interested in.
-
-You can access your notifications through the notifications screen. This screen is nice for scanning many notifications at once and marking them as read or muting the thread. Try using keyboard shortcuts to speed up your workflow here — press ? on the page to see which shortcuts are available.
-
-![ıssue 9](https://guides.github.com/features/issues/notification.png)
-
-Muted threads won’t show up as unread again until you are specifically @mentioned again. This makes muting a great strategy for threads that you have little interest in (perhaps a sub-system that you aren’t familiar with). If you mark an issue as read, it will stay that way until someone comments on the thread again.
-
-GitHub also syncs read/unread status for email notifications — if you read a notification in your email client, it will be marked as read in the web-based interface (make sure you allow your email client to display images if you’d like this functionality).
-
-## **@mentions**
-@mentions are the way that we reference other GitHub users inside of GitHub Issues. Inside of the description or any comment of the issue, include the @username of another GitHub user to send them a notification. This works very similar to how Twitter uses @mentions.
-
-##** References**
-Often times issues are dependent on other issues, or at least relate to them and you’d like to connect the two. You can reference issues by typing in a hashtag plus the issue number.
-
-Hey @kneath, I think the problem started in #42
-
-When you do this, we’ll create an event inside of issue #42 that looks something like this:
-
-![ıssue 10](https://guides.github.com/features/issues/reference.png)
-
-Issue in another repository? Just include the repository before the name like kneath/example-project#42.
-
-One of the more interesting ways to use GitHub Issues is to reference issues directly from commits. Include the issue number inside of the commit message.
-
-![ıssue 11](https://guides.github.com/features/issues/commit.png)
-
-By prefacing your commits with “Fixes”, “Fixed”, “Fix”, “Closes”, “Closed”, or “Close” when the commit is merged into master, it will also automatically close the issue.
-
-References make it possible to deeply connect the work being done with the bug being tracked, and are a great way to add visibility into the history of your project.
+## While Closing an Issue
+Try to avoid closing a issue write **_"I am closing this issue ...................."_** then write your comment because we can reopen some issues again and again. 
 
 
-## **Search**
-At the very top of each page is a search box that lets you search through issues.
-
-![ıssue 12](https://guides.github.com/features/issues/search.png)
-
-You can scope search results by:
-
-Keyword, such as, all issues mentioning the sidebar
-
-State, such as, all issues mentioning the sidebar that are closed
-
-Assignee, such as, all issues mentioning the sidebar that were assigned to @mdo
-
-Our Help article on searching Issues can show you other ways to search: using created/updated dates, labels, authors, comment counts, by repository owner, and more.
-
-
-# **Overviews & Reports**
-Outside of the Issues section, there are two other pages that help summarize what’s going on with Issues across your repository and across all of your repositories.
-
-# **The Issue Dashboard**
-If you’re looking for a broader listing of all of your issues across many projects, the Issues Dashboard can be a great tool. The dashboard works very similar to the issues section, but collects issues differently:
-
-All issues in repositories you own and collaborate on
-Issues assigned to you
-Issues you’ve created
-If you use organizations, each one has its own Issues dashboard that separates out Issues within the organization.
-
-# **Pulse**
-Underneath each repository is a section called Pulse — Pulse is a snapshot of everything that’s happened in the repository in the past week (or day, or past 3 months, etc).
-
-![ıssue 13](https://guides.github.com/features/issues/pulse.png)
-
-It’s a great way to catch up with repositories when you’ve been away and don’t want the granularity notifications offer when watching a repository.
-
-
-# **Other Uses for Issues**
-Issues are great for tracking all kinds of things — and GitHub is a great place to easily share and collaborate on your issues. Here’s some of our favorites:
-
-Bug tracker for your house including such gems as the door being hung incorrectly
-
-Bug tracker for your open source projects
-
-Request for recipes (maybe you have a good gluten-free pizza dough recipe?)
-
-# **Fin**
-Now congratulate yourself — that was a lot to read! Issue management is one of the most powerful tools at any developer’s disposal. I guess all that’s left is to actually fix the bugs now.
