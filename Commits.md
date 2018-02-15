@@ -24,6 +24,7 @@ Fixes #2310
 ```
 
 #### Types
+
 * feat (new feature for the user, not a new feature for build script)
 * fix (bug fix for the user, not a fix to a build script)
 * docs (changes to the documentation)
@@ -32,11 +33,10 @@ Fixes #2310
 * test (adding missing tests, refactoring tests; no production code change)
 * chore (updating grunt tasks etc; no production code change)
 
-* The scope can be empty (e.g. if the change is a global or difficult to assign to a single component), in which case the parentheses are omitted. In smaller projects such as Karma plugins, the <scope> is empty.
-
 #### Subject
 
-The first line cannot be longer than 70 characters, the second line is always blank and other lines should be wrapped at 80 characters. The type and scope should always be lowercase as shown below.
+The first line cannot be longer than 70 characters, the second line is always blank and other lines should be wrapped at 80 characters. The type and scope should always be lowercase as shown below. The scope can be empty (e.g. if the change is a global or difficult to assign to a single component).
+
 
 #### Body
 
