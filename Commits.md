@@ -38,13 +38,13 @@ Fixes #2310
 * The first line cannot be longer than 70 characters. (including type and scope)
 * The type and scope should always be lowercase as shown below. 
 * The scope can be empty (e.g. if the change is a global or difficult to assign to a single component).
+* Use the imperative, present tense: **change** not _changed_ nor _changes_.
 * Refer files with fullname such as `README.md`
 
 #### Body
 
 * The second line is always blank.
 * All other lines should be wrapped at 80 characters. 
-* Use the imperative, present tense: “change” not “changed” nor “changes”.
 * Include motivation for the change and contrasts with previous behavior.
 
 #### Footer
