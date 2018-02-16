@@ -7,7 +7,7 @@
                      
 _**These links includes detailed format of issues.**_
 
-# **_Team Actopus Issue Usage Format_**
+# **_Actopus Team Issue Usage Format_**
 ## While Opening An Issues
 First of all, while you are trying open an issue;
 * Go to Issues button (head of the page behind the Code button)
