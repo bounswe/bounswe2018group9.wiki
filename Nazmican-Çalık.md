@@ -5,4 +5,4 @@
 # Contact
 - [GitHub](https://github.com/nazmicancalik)
 - [Linkedin](https://www.linkedin.com/in/nazmican-çalık-904842110/)
-- [nazmicancalik@gmail.com](nazmicancalik@gmail.com)
+- nazmicancalik@gmail.com
