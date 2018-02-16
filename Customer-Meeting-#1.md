@@ -13,24 +13,28 @@
 
 
 **4 -** Is user able to block someone from attending or seeing his/her current or future events? Also is the user able to block some notifications coming from some specific event even s/he chooses to attend that event.
-A user can block another from seeing her activities, the events she will participate in etc. Whether a user can block another from certain events is an optional feature.
+* A user can block another from seeing her activities, the events she will participate in etc. Whether a user can block another from certain events is an optional feature.
 
 **5 -** Will we take some action to inactive users such as sending an e-mail containing "we missed you" title and event recommendations.
 
 **6 -** Is Information of whether the user is currently online or not, public or not. (Maybe the users can select)
 
 **7 -** How many days (months) the passed events will stay in the database/app ?
+
 * Events shall stay in the database indefinitely. Plus, a user shall be able to create events in the past, these events shall stay indefinitely too.
 
 **8-** Will each user have right to annotate every pages or will they need extra permission to annotate page info?
 
 **9 -** Another concern probably related with 1st question is the introduction of a new term "Organizer" into the project. The question is whether the project shall manage the events in terms of selling tickets, ticket control support with QR codes. Such features would probably introduce another set of requirements like regulations in case of a cancellation or fraud for an event.
+
 * Organizers can have verified accounts. No money transaction will take place. Every attendee should get her own ticket from the authorities.
 
 **10 -** Do we need to support multiple languages on the platform ?
+
 * Yes, at least 2 languages must be supported
 
 **11 -** What sort of information are we allowed to gain about our customer? Lets say we wanna be informed of his\her gender, birthdate to serve them in better conditions,are we allowed?
+
 * Personal information (i.e., gender, age, and homeland) of the users can be used by keeping them anonymous.
 
 An example to clarify: Ayşe is a female who is 22 and lives in Istanbul. We can see the actions (i.e., events that Ayşe participated) of Ayşe, her age, gender and homeland in order to recommend her better events, but as the developer, we shouldn't know that this particular person is Ayşe.
@@ -38,9 +42,11 @@ An example to clarify: Ayşe is a female who is 22 and lives in Istanbul. We can
 **12 -** About the rating system, what should we do? For example: Top 10 activities in İstanbul or Best Activities about people's personel interest. And also , what will we look selecting best rated activities? Vote or Comment based!?
 
 **13 -** What should be the semantic tags? Are there any relations between tags such as _Culture->Theatre_ (i.e _Theatre_ is a sub-tag of _Culture_)?
+
 * Yes, there are relations. The specification of the tags is optional. 
 
 **14 -** Will there be _verified_ accounts (with extra privileges maybe)?
+
 * Yes, there will be verified accounts of organizers and/or artists. 
 
 ## (Possible) Feature Questions
