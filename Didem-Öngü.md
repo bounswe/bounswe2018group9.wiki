@@ -9,4 +9,4 @@
 ### Contact 
 
  - [Facebook](https://www.facebook.com/didem.ongu)
- - Email: [didemongu@gmail.com](didemongu@gmail.com)
+ - Email: didemongu@gmail.com
