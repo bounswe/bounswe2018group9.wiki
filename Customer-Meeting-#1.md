@@ -24,3 +24,7 @@ Write here the questions that you want to ask to the customer to clarify the req
 **11 -** What sort of information are we allowed to gain about our customer? Lets say we wanna be informed of his\her gender,birthdate to serve them in better conditions,are we allowed?
 
 **12 -** About the rating system, what should we do? For example: Top 10 activities in İstanbul or Best Activities about people's personel interest. And also , what will we look selecting best rated activities? Vote or Comment based!?
+
+**13 -** What should be the semantic tags? Are there any relations between tags such as _Culture->Theatre_ (i.e _Theatre_ is a sub-tag of _Culture_)?
+
+**14 -** Will there be _verified_ accounts (with extra privileges maybe)?
