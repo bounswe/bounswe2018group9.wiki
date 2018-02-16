@@ -18,3 +18,9 @@ Write here the questions that you want to ask to the customer to clarify the req
 **8-** Will each user have right to annotate every pages or will they need extra permission to annotate page info?
 
 **9 -** Another concern probably related with 1st question is the introduction of a new term "Organizer" into the project. The question is whether the project shall manage the events in terms of selling tickets, ticket control support with QR codes. Such features would probably introduce another set of requirements like regulations in case of a cancellation or fraud for an event.
+
+**10 -** Do we need to support multiple languages on the platform ?
+
+**11 -** What sort of information are we allowed to gain about our customer? Lets say we wanna be informed of his\her gender,birthdate to serve them in better conditions,are we allowed?
+
+**12 -** About the rating system, what should we do? For example: Top 10 activities in İstanbul or Best Activities about people's personel interest. And also , what will we look selecting best rated activities? Vote or Comment based!?
