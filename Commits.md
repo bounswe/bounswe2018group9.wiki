@@ -38,6 +38,7 @@ Fixes #2310
 * The first line cannot be longer than 70 characters. (including type and scope)
 * The type and scope should always be lowercase as shown below. 
 * The scope can be empty (e.g. if the change is a global or difficult to assign to a single component).
+* Refer files with fullname such as `README.md`
 
 #### Body
 
