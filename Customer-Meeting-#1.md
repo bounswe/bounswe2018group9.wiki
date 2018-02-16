@@ -55,3 +55,5 @@ Our customer told us that we can add some features apart from those listed in th
 **3 -** Will each user have right to annotate every pages or will they need extra permission to annotate page info?
 
 **4 -** Can a user block another from attending an event?
+
+**5 -** Advanced search such as: `Theatre in Istanbul`
