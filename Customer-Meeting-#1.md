@@ -44,7 +44,7 @@ An example to clarify: Ayşe is a female who is 22 and lives in Istanbul. We can
 
 * Yes, there will be verified accounts of organizers and/or artists. 
 
-## (Possible) Feature Questions
+## (Optional) Feature Questions
 
 Our customer told us that we can add some features apart from those listed in the description document. These are the ones we thought of:
 
