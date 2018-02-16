@@ -49,5 +49,5 @@ Fixes #2310
 
 #### Footer
 
-* Reference issues if needed as `Closes #234`.
+* Reference issues if needed as `Closes #234`, `Fixes #212`.
 * Breaking changes should be noted.
