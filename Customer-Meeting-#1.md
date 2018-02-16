@@ -1,4 +1,5 @@
-Write here the questions that you want to ask to the customer to clarify the requirements:
+## Clarification Questions
+
 
 **1 -** The document says "The users are expected to create pages for both upcoming and already passed events that include the information on the performing artist(s), the venue (location), the date, and the price of the event.". Does this mean that each user will create her own page for an event that she will attend, meaning that there will be multiple pages for each event created by different attendees? Or will there be only one page for each event?
 
@@ -28,3 +29,5 @@ Write here the questions that you want to ask to the customer to clarify the req
 **13 -** What should be the semantic tags? Are there any relations between tags such as _Culture->Theatre_ (i.e _Theatre_ is a sub-tag of _Culture_)?
 
 **14 -** Will there be _verified_ accounts (with extra privileges maybe)?
+
+## (Possible) Feature Questions
