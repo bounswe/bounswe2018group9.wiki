@@ -1,4 +1,4 @@
-## A Social Platform for Cultural Activities
+# [Actopus](https://github.com/bounswe/bounswe2018group9/wiki)
 
 This project aims to create a social platform for people who like to attend
 cultural activities. It lets people control, share, and follow cultural
@@ -7,8 +7,6 @@ and traveling abroad or home, in a single platform (note that you are welcome
 to add other cultural activities to the project). It will be an interactive
 platform that allows users to share their experiences, get recommendations
 and notifications.
-
-
 
 ## [Resources](https://github.com/bounswe/bounswe2018group9/wiki/Resources)
 
