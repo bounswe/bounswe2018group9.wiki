@@ -3,7 +3,6 @@
 ## Education
 * Student at Boğaziçi University, pursuing Bachelor's Degree
 * Acquired DELF B2 in French
-* Earned certificate for SAS Base Programming with a score of 90%
 
 ## Hobbies and Interests
 * Poetry
