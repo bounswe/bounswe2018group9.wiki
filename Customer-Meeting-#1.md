@@ -36,6 +36,8 @@ An example to clarify: Ayşe is a female who is 22 and lives in Istanbul. We can
 
 **9 -** About the rating system, what should we do? For example: Top 10 activities in İstanbul or Best Activities about people's personel interest. And also , what will we look selecting best rated activities? Vote or Comment based!?
 
+* It is up to us to figure out.
+
 **10 -** What should be the semantic tags? Are there any relations between tags such as _Culture->Theatre_ (i.e _Theatre_ is a sub-tag of _Culture_)?
 
 * Yes, there are relations. The specification of the tags is optional. 
