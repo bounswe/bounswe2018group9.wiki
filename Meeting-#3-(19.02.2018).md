@@ -1,8 +1,8 @@
 ## 1. Details
 
-* Location: To be determined
-* Date: To be determined
-* Time: To be determined
+* Location: Boğaziçi Northern Campus - Student Lounge
+* Date: 19 February 2018
+* Time: 15:00 - 16:00
 
 ### Attendees
 
