@@ -3,8 +3,7 @@
 This project aims to create a social platform for people who like to attend
 cultural activities. It lets people control, share, and follow cultural
 activities, namely going to theater plays, musicals, exhibitions, museums,
-and traveling abroad or home, in a single platform (note that you are welcome
-to add other cultural activities to the project). It will be an interactive
+and traveling abroad or home, in a single platform (note that other cultural activities may be added to the platform). It will be an interactive
 platform that allows users to share their experiences, get recommendations
 and notifications.
 
