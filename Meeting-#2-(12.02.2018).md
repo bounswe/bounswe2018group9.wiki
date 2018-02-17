@@ -56,7 +56,7 @@
 ## 4. Actions
 
 |    ID    | Who | What | Deadline |
-| :------: | :--: | :------: |
+| :------: | :-: | :--: | :------: |
 | **4.1.** | Gökhan Tekel | Setup `Requirements Elicitation` Project board | 14 February 2018 - 23:59 |
 | **4.2.** | Didem Öngü | Add additional labels discussed | 18 February 2018 - 23:59 |
 | **4.3.** | Hamdi Özgür Akaoğlu | Store external files on the repo | 18 February 2018 - 23:59 |
