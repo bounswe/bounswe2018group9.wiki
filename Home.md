@@ -8,7 +8,7 @@ to add other cultural activities to the project). It will be an interactive
 platform that allows users to share their experiences, get recommendations
 and notifications.
 
-### [Project](https://github.com/bounswe/bounswe2018group9/wiki/Project)
+## [Project](https://github.com/bounswe/bounswe2018group9/wiki/Project)
 * [Requirements Analysis](https://github.com/bounswe/bounswe2018group9/wiki/Requirements-Analysis)
 * [Communication Plan](https://github.com/bounswe/bounswe2018group9/wiki/Communication-Plan)
 * [Customer Meeting #1](https://github.com/bounswe/bounswe2018group9/wiki/Customer-Meeting-%231)
