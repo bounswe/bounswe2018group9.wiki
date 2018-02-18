@@ -1,6 +1,6 @@
 **Community**: A number of people who share some goals, yet they have individual interests, talents, characteristics.
 
-**System**: The whole of web and android platform on which the community interacts.
+**System**: The whole of web and Android platform on which the community interacts.
 
 **Guest**: A person who is not a member of the community but a visitor.
 
@@ -14,9 +14,9 @@
 
 **Group member**: A person who is a member of a group.
 
-**Template**: Group specific post structure that enables specifying certain properties of an interest item.
+**Template**: Group-specific post structure that enables specifying certain properties of an interest item.
 
-**Event**: A template that has a certain place and a specific time interval fields.
+**Event**: A template that has a certain place and a specific time interval field.
 
 **Username**: A unique sequence of characters used to identify a user and allow access to the system.
 
@@ -43,12 +43,12 @@
 ### 1.1.1.1 Sign Up
 * 1.1.1.1.1 The users shall provide their necessary information to sign up, namely
 their name, surname, e-mail address, password, birthday.
-* 1.1.1.1.2 A password is chosen to sign up. Passwords shall be no shorter than 8 characters and include both nonnumeric characters and numbers.
+* 1.1.1.1.2 A password is chosen to sign up. Passwords shall be no shorter than 8 characters and include both non-numeric characters and numbers.
 * 1.1.1.1.3 A confirmation e-mail shall be sent to new users, they shall need to verify their accounts before they can use the functionalities.
 * 1.1.1.1.4 After signing up, favorite activity page should pop up and users can fill it to see relevant recommendations.
-* 1.1.1.1.5 Instead of providing e-mail, name, surname and birthday users can sign up via their facebook account to provide these information.
+* 1.1.1.1.5 Instead of providing e-mail, name, surname and birthday users can sign up via their Facebook account to provide this information.
 ### 1.1.1.2 Communication
-* 1.1.1.2.1 Users shall be able to follow and send personal message to each
+* 1.1.1.2.1 Users shall be able to follow and send a personal message to each
 other.
 * 1.1.1.2.2 Users shall be able to block other people. 
 * 1.1.1.2.3 Blocked users shall not be able to follow the user who blocks her/him.
@@ -57,7 +57,7 @@ other.
 * 1.1.1.3.1 The users will be able to select the cultural activities they are interested.
 In this way, they will only be aware of the activities they are interested in
 and not spammed by other activities.
-* 1.1.1.3.2 In mobile platform, the app shall ask users whether they want to take notifications on notification panel.
+* 1.1.1.3.2 In the mobile platform, the app shall ask users whether they want to take notifications on the notification panel.
 ### 1.1.1.4 Contribution
 * 1.1.1.4.1 The users shall be able to create pages for both upcoming and already
 passed events.
@@ -74,11 +74,11 @@ venue (location), the date, and the price of the event.
 * 1.1.2.6.1 Guest users should also be able to search for other users and events.
 * 1.1.2.6.2 Searching process shall be done by using all the information available in the personal
 profiles and the event pages.
-* 1.1.2.6.3 The application should also allow semantic search, which will try to find semantically similar users and events based on the context information provided in the semantic tags.
+* 1.1.2.6.3 The application should also allow a semantic search, which will try to find semantically similar users and events based on the context information provided in the semantic tags.
 * 1.1.2.6.4 User should be able to filter the events in a city or district.
     * 1.1.2.6.4.1 Application should have "Top", "Semantic", "Content", and "Location" search options. The "Top" option provides results that are mixture of the other three options based on their popularity.
 ### 1.1.1.7 Attendance
-* 1.1.1.7.1 If the event is already passed, then the users should be able mark it as attended.
+* 1.1.1.7.1 If the event is already passed, then the users should be able to mark it as attended.
 * 1.1.1.7.2 If not, they should be able to mark it as will attend, may attend, or won't attend.
 ### 1.1.1.8 Voting
 * 1.1.1.8.1 Both the users and the events should be able to be voted and commented on by the users.
@@ -86,7 +86,7 @@ profiles and the event pages.
 ### 1.1.1.9 Recommendation 
 * 1.1.1.9.1 The application should recommend events to the users, based on following criteria:
     * 1.1.1.9.1.1 The users they follow 
-    * 1.1.1.9.1.1 Their interests that is selected after first sign in.
+    * 1.1.1.9.1.1 Their interests that are selected after first sign in.
         * 1.1.1.9.1.1.1 Users shall be able to update their interests from their profile whenever they want.
 ### 1.1.1.10 Annotation
 * 1.1.1.10.1 Users will be able to annotate the event information and multimedia that may have been added to an event page with explanations, questions, answers, geographical references, and links. 
@@ -100,12 +100,11 @@ profiles and the event pages.
 * 2.1.1 The system shall be accessible on Android and web platforms.
 * 2.1.2 The system shall be compatible with popular Android devices and web browsers.
 * 2.1.3 The system should have Turkish, English and French clients.
+
 ### 2.2 Reliability
 * 2.2.1 The system should have a mean time to failure of at least one year.
 * 2.2.2 The system storage shall be checked regularly and should be increased whenever necessary in order for the system to continue storing new data without losing any of the old.
 * 2.2.3 The system shall take regular backups of its database
-2.3 Robustness
-* 2.2.4 In case of failure, the system should have a recovery time of at most 30 minutes.
 
 ### 2.3 Performance
 * 2.3.1 The Android client should be loaded and ready to use in at most 5 seconds.
@@ -116,10 +115,12 @@ profiles and the event pages.
 ### 2.4 Security
 * 2.4.1 The system shall guarantee the security of user data including personal information and passwords
 * 2.4.2 The application is web-based, therefore it should have SSL certificate.
-* 2.4.3 Against web bots, system should have reCaptcha human verification tools.
+* 2.4.3 Against web bots, the system should have reCaptcha human verification tools.
 * 2.4.4 System should deny the requests if the request limit is breached.
-* 2.4.4 System shall escape any user supplied input to prevent SQL Injection Attacks and XSS attacks.
- 
+* 2.4.5 System shall escape any user-supplied input to prevent SQL Injection Attacks and XSS attacks.
+* 2.4.6 User will be prevented to construct his/her password with well-known public pieces of information such as his name, birthday.
+* 2.4.7 System shall throw an inactivity timeout if no action is taken by the user for a specific time. 
+
 ### 2.5 Database
 * 2.5.1 Any password of personal information about a user shall be encrypted before being put in the database.
 * 2.5.2 Database architecture should allow fast operations to reduce latency.
@@ -132,6 +133,8 @@ profiles and the event pages.
 * 2.6.4 The annotations should be tested to assure validity. 
 * 2.6.5 JSON-LD should be used for annotation representation as described in the W3C documentation.
 
-
+### 2.7 Robustness
+* 2.7.1 In case of failure, the system should have a recovery time of at most 30 minutes.
+* 2.7.2 Any errors and exceptions encountered will be handled if possible. Proper error message and log files will be produced for each occurrence of such events.
 
   
