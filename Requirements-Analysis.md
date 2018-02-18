@@ -84,7 +84,10 @@ profiles and the event pages.
 * 1.1.1.8.1 Both the users and the events should be able to be voted and commented on by the users.
 * 1.1.1.8.2 Comments should also be votable by the users.
 ### 1.1.1.9 Recommendation 
-* 1.1.1.9.1 The application should recommend events to the users, based on their event histories, the users they follow and their interests that is selected after first sign in and can be updated on the personal profile pages.
+* 1.1.1.9.1 The application should recommend events to the users, based on following criteria:
+    * 1.1.1.9.1.1 The users they follow 
+    * 1.1.1.9.1.1 Their interests that is selected after first sign in.
+        * 1.1.1.9.1.1.1 Users shall be able to update their interests from their profile whenever they want.
 ### 1.1.1.10 Annotation
 * 1.1.1.10.1 Users will be able to annotate the event information and multimedia that may have been added to an event page with explanations, questions, answers, geographical references, and links. 
 ### 1.1.2 Guest Users:
