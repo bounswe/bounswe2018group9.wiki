@@ -44,10 +44,10 @@
 
 ### 1.1. User Requirements:
 
-#### 1.1.1. Guest Users
-* **1.1.1.1.** Guests users shall be able to see events created by the members.
-* **1.1.1.2.** Guests users shall not post any comments or create events.
-* **1.1.1.3.** Guest users shall be able to search for public content, meaning, other users and events in the same way as member users can do.
+#### 1.1.1. Guests
+* **1.1.1.1.** Guests shall be able to see events created by the members.
+* **1.1.1.2.** Guests shall not post any comments or create events.
+* **1.1.1.3.** Guests shall be able to search for public content, meaning, other users and events in the same way as member users can do.
 
 #### 1.1.2. Sign Up
 * **1.1.2.1.** The users shall provide their necessary information to sign up, namely
