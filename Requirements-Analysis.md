@@ -54,7 +54,7 @@
 * **1.1.2.1. Sign Up**
   * **1.1.2.1.1.** The users shall provide their necessary information to sign up, namely
 their name, surname, e-mail address, password, birthday.
-  * **1.1.2.1.2.** (2.4.6)A password shall be chosen to sign up. Passwords shall be no shorter than 8 characters and include both non-numeric characters and numbers. Also, users shall be prevented to construct his/her password with well-known public pieces of information such as his name, birthday.
+  * **1.1.2.1.2.** A password shall be chosen to sign up. Passwords shall be no shorter than 8 characters and include both non-numeric characters and numbers.
   * **1.1.2.1.3.** A confirmation e-mail shall be sent to new users, they shall need to verify their accounts before they can use the functionalities.
   * **1.1.2.1.4.** After signing up, favorite activity page should pop up and users can fill it to see relevant recommendations.
   * **1.1.2.1.5.** Users should be able to change their favorite activity page later on.
