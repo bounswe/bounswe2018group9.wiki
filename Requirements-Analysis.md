@@ -128,10 +128,7 @@ profiles and the event pages.
 * **1.2.1.2.** The application should also allow a semantic search, which will try to find semantically similar users and events based on the context information provided in the semantic tags.
 
 #### 1.2.2. Recommendation 
-* **1.2.2.1.** The system shall recommend events to the users, based on the following criteria:
-    * **1.2.2.1.1.** Followed users
-    * **1.2.2.1.2.** Activity preferences
-    * **1.2.2.1.3.** Events attended
+* **1.2.2.1.** The system shall recommend events to the users, based on the followed users, activity preferences and events attended.
 
 ## 2. Nonfunctional Requirements:
 ### 2.1 Availability/Portability
