@@ -60,6 +60,10 @@ their name, surname, e-mail address, password, birthday.
   * **1.1.2.1.5.** Users should be able to change their favorite activity page later on.
   * **1.1.2.1.6.** Instead of providing e-mail, name, surname and birthday users shall be able to sign up via their Facebook account to provide this information.
 
+* **1.1.2.2. Sign In**
+  * **1.1.2.2.1.** Users shall be able to sign in with email & password combination or Facebook account, whichever used in the sign up procedure.
+  * **1.1.2.2.2.** Users should be able to specify to be remembered or not to utilize automatic sign-in.
+
 #### 1.1.3. Communication
 * **1.1.3.1.** Users shall be able to follow and send a personal message to each
 other.
