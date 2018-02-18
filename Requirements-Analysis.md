@@ -108,6 +108,7 @@ and cannot take any action.
 * 2.4.1 The system shall guarantee the security of user data including personal information and passwords
 * 2.4.2 The application is web-based, therefore it should have SSL certificate.
 * 2.4.3 Against web bots, system should have reCaptcha human verification tools.
+* 2.4.4 System should deny the requests if the request limit is breached.
  
 ### 2.5 Database
 * 2.5.1 Any password of personal information about a user shall be encrypted before being put in the database.
