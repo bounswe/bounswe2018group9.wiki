@@ -72,6 +72,9 @@ their name, surname, e-mail address, password, birthday.
 * **1.1.3.1. About**
   * **1.1.3.1.1.** Users shall be able to save and edit personal information. (name, surname, date of birth, nationality)
   * **1.1.3.1.2.** Users shall be able to save and change the activities they are interested in.
+  * **1.1.3.1.3.** Users shall be able to configure their privacy settings
+    * **1.1.3.1.3.1** Profile details can be seen by everyone (public)
+    * **1.1.3.1.3.2** Profile details can only be seen by the followers
 
 * **1.1.3.2. Settings**
   * **1.1.3.2.1.** Users should be able to select whether they want to take notification or not.
