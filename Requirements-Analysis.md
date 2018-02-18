@@ -73,8 +73,8 @@ their name, surname, e-mail address, password, birthday.
   * **1.1.3.1.1.** Users shall be able to save and edit personal information. (name, surname, date of birth, nationality)
   * **1.1.3.1.2.** Users shall be able to save and change the activities they are interested in.
   * **1.1.3.1.3.** Users shall be able to configure their privacy settings
-    * **1.1.3.1.3.1** Profile details can be seen by everyone (public)
-    * **1.1.3.1.3.2** Profile details can only be seen by the followers
+    * **1.1.3.1.3.1.** Profile details can be seen by everyone (public)
+    * **1.1.3.1.3.2.** Profile details can only be seen by the followers
 
 * **1.1.3.2. Settings**
   * **1.1.3.2.1.** Users should be able to select whether they want to take notification or not.
@@ -132,44 +132,44 @@ profiles and the event pages.
 
 ## 2. Nonfunctional Requirements:
 ### 2.1 Availability/Portability
-* 2.1.1 The system shall be accessible on Android and web platforms.
-* 2.1.2 The system shall be compatible with popular Android devices and web browsers.
-* 2.1.3 The system should have Turkish, English and French clients.
+* **2.1.1.** The system shall be accessible on Android and web platforms.
+* **2.1.2.** The system shall be compatible with popular Android devices and web browsers.
+* **2.1.3.** The system should have Turkish, English and French clients.
 
 ### 2.2 Reliability
-* 2.2.1 The system should have a mean time to failure of at least one year.
-* 2.2.2 The system storage shall be checked regularly and should be increased whenever necessary in order for the system to continue storing new data without losing any of the old.
-* 2.2.3 The system shall take regular backups of its database
+* **2.2.1.** The system should have a mean time to failure of at least one year.
+* **2.2.2.** The system storage shall be checked regularly and should be increased whenever necessary in order for the system to continue storing new data without losing any of the old.
+* **2.2.3.** The system shall take regular backups of its database
 
 ### 2.3 Performance
-* 2.3.1 The Android client should be loaded and ready to use in at most 5 seconds.
-* 2.3.2 System should be able to serve up to 1000 concurrent users.
-* 2.3.3 The system shall respond to requests in 1 second.
-* 2.3.4 The system should support up to 200 requests per second.
+* **.2.3.1.** The Android client should be loaded and ready to use in at most 5 seconds.
+* **2.3.2.** System should be able to serve up to 1000 concurrent users.
+* **2.3.3.** The system shall respond to requests in 1 second.
+* **2.3.4.** The system should support up to 200 requests per second.
 
 ### 2.4 Security
-* 2.4.1 The system shall guarantee the security of user data including personal information and passwords
-* 2.4.2 The application is web-based, therefore it should have SSL certificate.
-* 2.4.3 Against web bots, the system should have reCaptcha human verification tools.
-* 2.4.4 System should deny the requests if the request limit is breached.
-* 2.4.5 System shall escape any user-supplied input to prevent SQL Injection Attacks and XSS attacks.
-* 2.4.6 Users shall be prevented to construct his/her password with well-known public pieces of information such as his name, birthday.
-* 2.4.7 System shall throw an inactivity timeout if no action is taken by the user for a specific time. 
+* **2.4.1.** The system shall guarantee the security of user data including personal information and passwords
+* **2.4.2.** The application is web-based, therefore it should have SSL certificate.
+* **2.4.3.** Against web bots, the system should have reCaptcha human verification tools.
+* **2.4.4.** System should deny the requests if the request limit is breached.
+* **2.4.5.** System shall escape any user-supplied input to prevent SQL Injection Attacks and XSS attacks.
+* **2.4.6.** Users shall be prevented to construct his/her password with well-known public pieces of information such as his name, birthday.
+* **2.4.7.** System shall throw an inactivity timeout if no action is taken by the user for a specific time. 
 
 ### 2.5 Database
-* 2.5.1 Any password of personal information about a user shall be encrypted before being put in the database.
-* 2.5.2 Database architecture should allow fast operations to reduce latency.
-* 2.5.3 Periodic backups shall be taken to ensure data is safe and sound.
+* **2.5.1.** Any password of personal information about a user shall be encrypted before being put in the database.
+* **2.5.2.** Database architecture should allow fast operations to reduce latency.
+* **2.5.3.** Periodic backups shall be taken to ensure data is safe and sound.
 
 ### 2.6 Annotations
-* 2.6.1 The W3C Web Annotation Protocol shall be used to store annotations.
-* 2.6.2 The annotations should be stored and retrieved in accordance with the protocol
-* 2.6.3 Annotations shall be stored and retrieved with an API that is compliant with the standard
-* 2.6.4 The annotations should be tested to assure validity. 
-* 2.6.5 JSON-LD should be used for annotation representation as described in the W3C documentation.
+* **2.6.1.** The W3C Web Annotation Protocol shall be used to store annotations.
+* **2.6.2.** The annotations should be stored and retrieved in accordance with the protocol
+* **2.6.3.** Annotations shall be stored and retrieved with an API that is compliant with the standard
+* **2.6.4.** The annotations should be tested to assure validity. 
+* **2.6.5.** JSON-LD should be used for annotation representation as described in the W3C documentation.
 
 ### 2.7 Robustness
-* 2.7.1 In case of failure, the system should have a recovery time of at most 30 minutes.
-* 2.7.2 Any errors and exceptions encountered will be handled if possible. Proper error message and log files shall be produced for each occurrence of such events.
+* **2.7.1.** In case of failure, the system should have a recovery time of at most 30 minutes.
+* **2.7.2.** Any errors and exceptions encountered will be handled if possible. Proper error message and log files shall be produced for each occurrence of such events.
 
   
