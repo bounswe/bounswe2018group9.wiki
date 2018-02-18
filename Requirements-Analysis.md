@@ -65,9 +65,11 @@ passed events.
 venue (location), the date, and the price of the event.
 * 1.1.1.4.2 The location of an event should be provided by Google Maps API.
 ### 1.1.1.5 Tagging
-* 1.1.1.5.1 Additional information should also be able to be provided (i.e., rock music, musical theater) via semantic tags.
-* 1.1.1.5.2 Tags shall include genre, artists, country of origin.
-* 1.1.1.5.3 System shall be able to store the tag history of the user to be able to make recommendations in the future
+* 1.1.1.5.1 Users shall be able to attach a tag to the posts they created.
+    * 1.1.1.5.1.1 Some predetermined tags (i.e., rock music, musical theater) shall be provided by the system.
+    * 1.1.1.5.1.2 Users shall be able to create their own tag if they prefer.
+    * 1.1.1.5.1.3 Tags shall include genre, artists, country of origin.
+* 1.1.1.5.2 System shall be able to store the tag history of the user to be able to make recommendations in the future.
 ### 1.1.1.6 Searching 
 * 1.1.2.6.1 Guest users should also be able to search for other users and events.
     * 1.1.2.6.1.1 Searching process should consider all the information available in the personal
