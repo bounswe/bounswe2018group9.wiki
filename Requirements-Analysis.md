@@ -84,7 +84,7 @@ their name, surname, e-mail address, password, birthday.
   * **1.1.3.3.2.** Users shall be able to post comments.
 
 #### 1.1.4. Feed
-
+  * **1.1.4.1** Users shall be able to come across first with the feed page
 #### 1.1.5. Communication
 * **1.1.5.1.** Users shall be able to follow and send a personal message to each
 other.
