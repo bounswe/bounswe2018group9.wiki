@@ -13,9 +13,10 @@
 
 ## 2. Agenda
 
-* **2.1.** Discussion about rating system of events.
-* **2.2.** The review session about our wiki page, sidebar,Readme etc.
-* **2.3.** Discussion about if we need the domain address or not. If so what will be the extension?
+* **2.1.** Discuss regular meeting scheduling.
+* **2.2.** Discussion about rating system of events.
+* **2.3.** The review session about our wiki page, sidebar, README.md etc.
+* **2.4.** Discussion about if we need the domain address or not. If so what will be the extension?
 
 
 ## 3. Discussion
