@@ -188,4 +188,8 @@ profiles and the event pages.
 * **2.7.1.** In case of failure, the system should have a recovery time of at most 30 minutes.
 * **2.7.2.** Any errors and exceptions encountered will be handled if possible. Proper error message and log files shall be produced for each occurrence of such events.
 
+### 2.8 Version
+* **2.8.1.** In which versions of Android the application will be supported. 
+
+
   
