@@ -41,25 +41,30 @@
 ### 1.1 User Requirements:
 ### 1.1.1 Member Users:
 ### 1.1.1.1 Sign Up
-* The users are expected to sign up via providing their necessary information
-(i.e., name, surname, e-mail address) or their Facebook accounts.
+* 1.1.1.1.1 The users shall provide their necessary information to sign up, namely
+their name, surname, e-mail address, password, birthday.
+* 1.1.1.1.2 A password is chosen to sign up. Passwords shall be no shorter than 8 characters and include both nonnumeric characters and numbers.
+* 1.1.1.1.3 A confirmation e-mail shall be sent to new users, they shall need to verify their accounts before they can use the functionalities.
+* 1.1.1.1.4 After signing up, favorite activity page should pop up and users can fill it to see relevant recommendations.
+* 1.1.1.1.5 Instead of providing e-mail, name, surname and birthday users can sign up via their facebook account to provide these information.
 ### 1.1.1.2 Communication
-* Users should be able to follow and send personal message to each
+* 1.1.1.2.1 Users shall be able to follow and send personal message to each
 other.
+* 1.1.1.2.2 Users shall block other people to avoid incoming messages from them. Moreover, blocked users cannot follow the user who blocks and they cannot attend any activity organized by the blocker user.
 ### 1.1.1.3 Notification
 * 1.1.1.3.1 The users will be able to select the cultural activities they are interested.
 In this way, they will only be aware of the activities they are interested in
 and not spammed by other activities.
+* 1.1.1.3.2 In mobile platform, the app shall ask users whether they want to take notifications on notification panel.
 ### 1.1.1.4 Contribution
-* 1.1.1.4.1 The users are expected to create pages for both upcoming and already
-passed events that include the information on the performing artist(s), the
+* 1.1.1.4.1 The users shall be able to create pages for both upcoming and already
+passed events.
+* 1.1.1.4.2 Pages shall include the information on the performing artist(s), the
 venue (location), the date, and the price of the event.
-* 1.1.1.4.2 The location of an event should be provided
-by Google Maps API.
+* 1.1.1.4.2 The location of an event should be provided by Google Maps API.
 ### 1.1.1.5 Tagging
-* 1.1.1.5.1 Additional information may also be provided (i.e., rock music, musical theater) via semantic tags
-that may include genre, artists country of origin and any other piece of
-information related to the event.
+* 1.1.1.5.1 Additional information should also be able to be provided (i.e., rock music, musical theater) via semantic tags.
+* 1.1.1.5.2 Tags shall include genre, artists, country of origin.
 ### 1.1.1.6 Searching 
 * 1.1.2.6.1 Guest users should also be able to search for other users and events.
     * 1.1.2.6.1.1 Searching process should consider all the information available in the personal
@@ -74,7 +79,7 @@ profiles and the event pages.
 * 1.1.1.8.1 Both the users and the events should be able to be voted and commented on by the users.
 * 1.1.1.8.2 Comments should also be votable by the users.
 ### 1.1.1.9 Recommendation 
-* 1.1.1.9.1 It should recommend events to the users, based on their event histories, the users they follow and their interests (e.g., hiking, cycling, music) that is selected after first sign in and can be updated on the personal profile pages.
+* 1.1.1.9.1 The application should recommend events to the users, based on their event histories, the users they follow and their interests that is selected after first sign in and can be updated on the personal profile pages.
 ### 1.1.1.10 Annotation
 * 1.1.1.10.1 Users will be able to annotate the event information and multimedia that may have been added to an event page with explanations, questions, answers, geographical references, and links. 
 ### 1.1.2 Guest Users:
@@ -98,12 +103,17 @@ and cannot take any action.
 * 2.3.1 The Android client should be loaded and ready to use in at most 5 seconds.
 * 2.3.2 The system shall respond to requests in 1 second.
 * 2.3.3 The system should support up to 200 requests per second.
+* 2.3.4 
 
 ### 2.4 Security
 * 2.4.1 The system shall guarantee the security of user data including personal information and passwords
-
+* 2.4.2 The application is web-based, therefore it should have SSL certificate.
+* 2.4.3 Against web bots, system should have reCaptcha human verification tools.
+ 
 ### 2.5 Database
-* 2.5.1 Any password of personal information about a user shall be encrypted before being put in the database
+* 2.5.1 Any password of personal information about a user shall be encrypted before being put in the database.
+* 2.5.2 Database architecture should allow fast operations to reduce latency.
+* 2.5.3 Periodic backups shall be taken to ensure data is safe and sound.
 
 ### 2.6 Annotations
 * 2.6.1 The W3C Web Annotation Protocol shall be used to store annotations.
