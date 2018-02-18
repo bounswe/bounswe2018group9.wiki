@@ -37,63 +37,75 @@
 **Creator**: A person who creates an item or a group.
 
 # **_Project Requirements_**
+
 ## 1. Functional Requirements:
-### 1.1 User Requirements:
-### 1.1.1 Member Users:
-### 1.1.1.1 Sign Up
-* 1.1.1.1.1 The users shall provide their necessary information to sign up, namely
+
+### 1.1. User Requirements:
+
+#### 1.1.1. Guest Users
+* **1.1.1.1.** Guests users shall be able to see events created by the members.
+* **1.1.1.2.** Guests users shall not post any comments or create events.
+* **1.1.1.3.** Guest users shall be able to search for public content, meaning, other users and events in the same way as member users can do.
+
+#### 1.1.2. Sign Up
+* **1.1.2.1.** The users shall provide their necessary information to sign up, namely
 their name, surname, e-mail address, password, birthday.
-* 1.1.1.1.2 A password is chosen to sign up. Passwords shall be no shorter than 8 characters and include both non-numeric characters and numbers.
-* 1.1.1.1.3 A confirmation e-mail shall be sent to new users, they shall need to verify their accounts before they can use the functionalities.
-* 1.1.1.1.4 After signing up, favorite activity page should pop up and users can fill it to see relevant recommendations.
-* 1.1.1.1.5 Instead of providing e-mail, name, surname and birthday users can sign up via their Facebook account to provide this information.
-### 1.1.1.2 Communication
-* 1.1.1.2.1 Users shall be able to follow and send a personal message to each
+* **1.1.2.2.** A password is chosen to sign up. Passwords shall be no shorter than 8 characters and include both non-numeric characters and numbers.
+* **1.1.2.3.** A confirmation e-mail shall be sent to new users, they shall need to verify their accounts before they can use the functionalities.
+* **1.1.2.4.** After signing up, favorite activity page should pop up and users can fill it to see relevant recommendations.
+* **1.1.2.5.** Instead of providing e-mail, name, surname and birthday users can sign up via their Facebook account to provide this information.
+
+#### 1.1.3. Communication
+* **1.1.3.1.** Users shall be able to follow and send a personal message to each
 other.
-* 1.1.1.2.2 Users shall be able to block other people. 
-* 1.1.1.2.3 Blocked users shall not be able to follow the user who blocks her/him.
-* 1.1.1.2.4 Blocked users cannot attend any activity organized by the blocker user.
-### 1.1.1.3 Notification
-* 1.1.1.3.1 The users will be able to select the cultural activities they are interested.
+* **1.1.3.2.** Users shall be able to block other people. 
+* **1.1.3.3.** Blocked users shall not be able to follow the user who blocks her/him.
+* **1.1.3.4.** Blocked users cannot attend any activity organized by the blocker user.
+
+### 1.1.4. Notification
+* **1.1.4.1.** The users will be able to select the cultural activities they are interested.
 In this way, they will only be aware of the activities they are interested in
 and not spammed by other activities.
-* 1.1.1.3.2 In the mobile platform, the app shall ask users whether they want to take notifications on the notification panel.
-### 1.1.1.4 Contribution
-* 1.1.1.4.1 The users shall be able to create pages for both upcoming and already
+* **1.1.4.2.** In the mobile platform, the app shall ask users whether they want to take notifications on the notification panel.
+
+### 1.1.5. Contribution
+* **1.1.5.1.** The users shall be able to create pages for both upcoming and already
 passed events.
-* 1.1.1.4.2 Pages shall include the information on the performing artist(s), the
+* **1.1.5.2.** Pages shall include the information on the performing artist(s), the
 venue (location), the date, and the price of the event.
-* 1.1.1.4.2 The location of an event should be provided by Google Maps API.
-### 1.1.1.5 Tagging
-* 1.1.1.5.1 Users shall be able to attach a tag to the posts they created.
-    * 1.1.1.5.1.1 Some predetermined tags (i.e., rock music, musical theater) shall be provided by the system.
-    * 1.1.1.5.1.2 Users shall be able to create their own tag if they prefer.
-    * 1.1.1.5.1.3 Tags shall include genre, artists, country of origin.
-* 1.1.1.5.2 System shall be able to store the tag history of the user to be able to make recommendations in the future.
-### 1.1.1.6 Searching 
-* 1.1.2.6.1 Guest users should also be able to search for other users and events.
-* 1.1.2.6.2 Searching process shall be done by using all the information available in the personal
+* **1.1.5.3.** The location of an event should be provided by Google Maps API.
+
+### 1.1.6. Tagging
+* **1.1.6.1.** Users shall be able to attach a tag to the posts they created.
+    * **1.1.6.1.1.** Some predetermined tags (i.e., rock music, musical theater) shall be provided by the system.
+    * **1.1.6.1.2.** Users shall be able to create their own tag if they prefer.
+    * **1.1.6.1.3.** Tags shall include genre, artists, country of origin.
+* **1.1.6.2.** System shall be able to store the tag history of the user to be able to make recommendations in the future.
+
+### 1.1.7. Searching 
+* **1.1.7.1.** Guest users should also be able to search for other users and events.
+* **1.1.7.2.** Searching process shall be done by using all the information available in the personal
 profiles and the event pages.
-* 1.1.2.6.3 The application should also allow a semantic search, which will try to find semantically similar users and events based on the context information provided in the semantic tags.
-* 1.1.2.6.4 User should be able to filter the events in a city or district.
-    * 1.1.2.6.4.1 Application should have "Top", "Semantic", "Content", and "Location" search options. The "Top" option provides results that are mixture of the other three options based on their popularity.
-### 1.1.1.7 Attendance
-* 1.1.1.7.1 If the event is already passed, then the users should be able to mark it as attended.
-* 1.1.1.7.2 If not, they should be able to mark it as will attend, may attend, or won't attend.
-### 1.1.1.8 Voting
-* 1.1.1.8.1 Both the users and the events should be able to be voted and commented on by the users.
-* 1.1.1.8.2 Comments should also be votable by the users.
-### 1.1.1.9 Recommendation 
-* 1.1.1.9.1 The application should recommend events to the users, based on following criteria:
-    * 1.1.1.9.1.1 The users they follow 
-    * 1.1.1.9.1.1 Their interests that are selected after first sign in.
-        * 1.1.1.9.1.1.1 Users shall be able to update their interests from their profile whenever they want.
-### 1.1.1.10 Annotation
-* 1.1.1.10.1 Users will be able to annotate the event information and multimedia that may have been added to an event page with explanations, questions, answers, geographical references, and links. 
-### 1.1.2 Guest Users:
-* 1.1.2.1 Guests users shall be able to see events created by the members.
-* 1.1.2.2 Guests users shall not post any comments or create events.
-* 1.1.2.3 Guest users shall be able to search for public content, meaning, other users and events in the same way as member users can do.
+* **1.1.7.3.** The application should also allow a semantic search, which will try to find semantically similar users and events based on the context information provided in the semantic tags.
+* **1.1.7.4.** User should be able to filter the events in a city or district.
+    * **1.1.7.4.1.** Application should have "Top", "Semantic", "Content", and "Location" search options. The "Top" option provides results that are mixture of the other three options based on their popularity.
+
+### 1.1.8. Attendance
+* **1.1.8.1.** If the event is already passed, then the users should be able to mark it as attended.
+* **1.1.8.2.** If not, they should be able to mark it as will attend, may attend, or won't attend.
+
+### 1.1.9. Voting
+* **1.1.9.1.** Both the users and the events should be able to be voted and commented on by the users.
+* **1.1.9.2.** Comments should also be votable by the users.
+
+### 1.1.10. Recommendation 
+* **1.1.10.1.** The application should recommend events to the users, based on following criteria:
+    * **1.1.10.1.1** The users they follow 
+    * **1.1.10.1.2.** Their interests that are selected after first sign in.
+        * **1.1.10.1.2.1** Users shall be able to update their interests from their profile whenever they want.
+
+### 1.1.11. Annotation
+* **1.1.11.1.** Users will be able to annotate the event information and multimedia that may have been added to an event page with explanations, questions, answers, geographical references, and links. 
 
 ## 2. Nonfunctional Requirements:
 ### 2.1 Availability/Portability
