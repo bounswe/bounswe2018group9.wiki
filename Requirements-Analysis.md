@@ -57,8 +57,7 @@ their name, surname, e-mail address, password, birthday.
   * **1.1.2.1.2.** A password shall be chosen to sign up. Passwords shall be no shorter than 8 characters and include both non-numeric characters and numbers.
   * **1.1.2.1.3.** A confirmation e-mail shall be sent to new users, they shall need to verify their accounts before they can use the functionalities.
   * **1.1.2.1.4.** After signing up, favorite activity page should pop up and users can fill it to see relevant recommendations.
-  * **1.1.2.1.5.** Users should be able to change their favorite activity page later on.
-  * **1.1.2.1.6.** Instead of providing e-mail, name, surname and birthday users shall be able to sign up via their Facebook account to provide this information.
+  * **1.1.2.1.5.** Instead of providing e-mail, name, surname and birthday users shall be able to sign up via their Facebook account to provide this information.
 
 * **1.1.2.2. Sign In**
   * **1.1.2.2.1.** Users shall be able to sign in with email & password combination or Facebook account, whichever used in the sign up procedure.
@@ -68,18 +67,23 @@ their name, surname, e-mail address, password, birthday.
   * **1.1.2.3.1.** Users shall be able to reset password by using her email, _if email sign up used_.
   * **1.1.2.3.2.** Users should be able to change her email, _if email sign up used_.
 
-#### 1.1.3. Communication
-* **1.1.3.1.** Users shall be able to follow and send a personal message to each
-other.
-* **1.1.3.2.** Users shall be able to block other people. 
-* **1.1.3.3.** Blocked users shall not be able to follow the user who blocks her/him.
-* **1.1.3.4.** Blocked users shall not be able to attend any activity organized by the blocker user.
+#### 1.1.3. Profile
 
-#### 1.1.4. Notification
-* **1.1.4.1.** (1.1.2.1.4. and 1.1.2.1.5)The users shall be able to select the cultural activities they are interested in.
-In this way, they will only be aware of the activities they are interested in
-and not spammed by other activities.
-* **1.1.4.2.** In the mobile platform, the app shall ask users whether they want to take notifications on the notification panel.
+* **1.1.3.1.** About
+  * **1.1.3.1.1.** Users shall be able to save and edit personal information. (name, surname, date of birth, nationality)
+  * **1.1.3.1.2.** Users shall be able to save and change the activities they are interested in.
+
+* **1.1.3.2.** Settings
+  * **1.1.3.2.1.** Users should be able to select whether they want to take notification or not.
+
+* **1.1.3.3.** Timeline
+
+#### 1.1.4. Communication
+* **1.1.4.1.** Users shall be able to follow and send a personal message to each
+other.
+* **1.1.4.2.** Users shall be able to block other people. 
+* **1.1.4.3.** Blocked users shall not be able to follow the user who blocks her/him.
+* **1.1.4.4.** Blocked users shall not be able to attend any activity organized by the blocker user.
 
 #### 1.1.5. Contribution
 * **1.1.5.1.** The users shall be able to create pages for both upcoming and already
@@ -108,15 +112,8 @@ venue (location), the date, and the price of the event.
 * **1.1.9.1.** Both the users and the events should be able to be voted and commented on by the users.
 * **1.1.9.2.** Comments should also be votable by the users.
 
-#### 1.1.10. Recommendation 
-* **1.1.10.1.** The application should recommend events to the users, based on the following criteria:
-    * **1.1.10.1.1** The users they follow 
-    * **1.1.10.1.2.** Their interests that are selected after first sign in.
-        * **1.1.10.1.2.1** Users shall be able to update their interests from their profile whenever they want.
-    * **1.1.10.1.3** Events that the user attended before
-
-#### 1.1.11. Annotation
-* **1.1.11.1.** Users shall be able to annotate the event information and multimedia that may have been added to an event page with explanations, questions, answers, geographical references, and links. 
+#### 1.1.10. Annotation
+* **1.1.10.1.** Users shall be able to annotate the event information and multimedia that may have been added to an event page with explanations, questions, answers, geographical references, and links. 
 
 ### 1.2. System Requirements
 
@@ -124,6 +121,16 @@ venue (location), the date, and the price of the event.
 * **1.2.1.1.** Searching process shall be done by using all the information available in the personal
 profiles and the event pages.
 * **1.2.1.2.** The application should also allow a semantic search, which will try to find semantically similar users and events based on the context information provided in the semantic tags.
+
+#### 1.2.2. Recommendation 
+* **1.2.2.1.** The system shall recommend events to the users, based on the following criteria:
+    * **1.1.10.1.1** Followed users
+    * **1.1.10.1.2.** Activity preferences
+    * **1.1.10.1.3.** Events attended
+
+#### 1.2.2. Recommendation 
+* **1.2.2.1.** The system shall recommend events based on preferences of the users.
+
 
 ## 2. Nonfunctional Requirements:
 ### 2.1 Availability/Portability
