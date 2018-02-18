@@ -50,7 +50,9 @@ their name, surname, e-mail address, password, birthday.
 ### 1.1.1.2 Communication
 * 1.1.1.2.1 Users shall be able to follow and send personal message to each
 other.
-* 1.1.1.2.2 Users shall block other people to avoid incoming messages from them. Moreover, blocked users cannot follow the user who blocks and they cannot attend any activity organized by the blocker user.
+* 1.1.1.2.2 Users shall be able to block other people. 
+* 1.1.1.2.3 Blocked users shall not be able to follow the user who blocks her/him.
+* 1.1.1.2.4 Blocked users cannot attend any activity organized by the blocker user.
 ### 1.1.1.3 Notification
 * 1.1.1.3.1 The users will be able to select the cultural activities they are interested.
 In this way, they will only be aware of the activities they are interested in
@@ -65,6 +67,7 @@ venue (location), the date, and the price of the event.
 ### 1.1.1.5 Tagging
 * 1.1.1.5.1 Additional information should also be able to be provided (i.e., rock music, musical theater) via semantic tags.
 * 1.1.1.5.2 Tags shall include genre, artists, country of origin.
+* 1.1.1.5.3 System shall be able to store the tag history of the user to be able to make recommendations in the future
 ### 1.1.1.6 Searching 
 * 1.1.2.6.1 Guest users should also be able to search for other users and events.
     * 1.1.2.6.1.1 Searching process should consider all the information available in the personal
@@ -83,9 +86,9 @@ profiles and the event pages.
 ### 1.1.1.10 Annotation
 * 1.1.1.10.1 Users will be able to annotate the event information and multimedia that may have been added to an event page with explanations, questions, answers, geographical references, and links. 
 ### 1.1.2 Guest Users:
-* 1.1.2.1 Guests users can only see the actions that are done by the members
-and cannot take any action.
-* 1.1.2.2 Guest users should also be able to search for public content, meaning, other users and events in the same way as member users can do.
+* 1.1.2.1 Guests users shall be able to see events created by the members.
+* 1.1.2.2 Guests users shall not post any comments or create events.
+* 1.1.2.3 Guest users shall be able to search for public content, meaning, other users and events in the same way as member users can do.
 
 ## 2. Nonfunctional Requirements:
 ### 2.1 Availability/Portability
@@ -109,6 +112,7 @@ and cannot take any action.
 * 2.4.2 The application is web-based, therefore it should have SSL certificate.
 * 2.4.3 Against web bots, system should have reCaptcha human verification tools.
 * 2.4.4 System should deny the requests if the request limit is breached.
+* 2.4.4 System shall escape any user supplied input to prevent SQL Injection Attacks and XSS attacks.
  
 ### 2.5 Database
 * 2.5.1 Any password of personal information about a user shall be encrypted before being put in the database.
