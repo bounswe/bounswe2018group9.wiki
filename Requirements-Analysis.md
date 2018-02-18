@@ -54,20 +54,21 @@
 * **1.1.2.1. Sign Up**
   * **1.1.2.1.1.** The users shall provide their necessary information to sign up, namely
 their name, surname, e-mail address, password, birthday.
-  * **1.1.2.1.2.** A password is chosen to sign up. Passwords shall be no shorter than 8 characters and include both non-numeric characters and numbers.
+  * **1.1.2.1.2.** A password shall be chosen to sign up. Passwords shall be no shorter than 8 characters and include both non-numeric characters and numbers. Also, users shall be prevented to construct his/her password with well-known public pieces of information such as his name, birthday(2.4.6).
   * **1.1.2.1.3.** A confirmation e-mail shall be sent to new users, they shall need to verify their accounts before they can use the functionalities.
   * **1.1.2.1.4.** After signing up, favorite activity page should pop up and users can fill it to see relevant recommendations.
-  * **1.1.2.1.5.** Instead of providing e-mail, name, surname and birthday users can sign up via their Facebook account to provide this information.
+  * **1.1.2.1.5.** Users should be able to change their favorite activity page later on.
+  * **1.1.2.1.6.** Instead of providing e-mail, name, surname and birthday users shall be able to sign up via their Facebook account to provide this information.
 
 #### 1.1.3. Communication
 * **1.1.3.1.** Users shall be able to follow and send a personal message to each
 other.
 * **1.1.3.2.** Users shall be able to block other people. 
 * **1.1.3.3.** Blocked users shall not be able to follow the user who blocks her/him.
-* **1.1.3.4.** Blocked users cannot attend any activity organized by the blocker user.
+* **1.1.3.4.** Blocked users shall not be able to attend any activity organized by the blocker user.
 
 #### 1.1.4. Notification
-* **1.1.4.1.** The users will be able to select the cultural activities they are interested.
+* **1.1.4.1.** The users shall be able to select the cultural activities they are interested in.(1.1.2.1.4. and 1.1.2.1.5)
 In this way, they will only be aware of the activities they are interested in
 and not spammed by other activities.
 * **1.1.4.2.** In the mobile platform, the app shall ask users whether they want to take notifications on the notification panel.
@@ -109,7 +110,7 @@ profiles and the event pages.
         * **1.1.10.1.2.1** Users shall be able to update their interests from their profile whenever they want.
 
 #### 1.1.11. Annotation
-* **1.1.11.1.** Users will be able to annotate the event information and multimedia that may have been added to an event page with explanations, questions, answers, geographical references, and links. 
+* **1.1.11.1.** Users shall be able to annotate the event information and multimedia that may have been added to an event page with explanations, questions, answers, geographical references, and links. 
 
 ### 1.2 System Requirements
 
@@ -136,7 +137,7 @@ profiles and the event pages.
 * 2.4.3 Against web bots, the system should have reCaptcha human verification tools.
 * 2.4.4 System should deny the requests if the request limit is breached.
 * 2.4.5 System shall escape any user-supplied input to prevent SQL Injection Attacks and XSS attacks.
-* 2.4.6 User shall be prevented to construct his/her password with well-known public pieces of information such as his name, birthday.
+* 2.4.6 Users shall be prevented to construct his/her password with well-known public pieces of information such as his name, birthday.
 * 2.4.7 System shall throw an inactivity timeout if no action is taken by the user for a specific time. 
 
 ### 2.5 Database
