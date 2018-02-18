@@ -190,6 +190,7 @@ profiles and the event pages.
 
 ### 2.8 Version
 * **2.8.1.** In which versions of Android the application will be supported. 
+* **2.8.2.** With which version of Android the application will be launched.
 
 
   
