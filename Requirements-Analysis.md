@@ -96,7 +96,7 @@ venue (location), the date, and the price of the event.
 * **1.1.6.2.** System shall be able to store the tag history of the user to be able to make recommendations in the future.
 
 #### 1.1.7. Searching 
-* **1.1.7.1. Users shall be able to search with _Semantic_, _Content_ and _Location_ options.
+* **1.1.7.1.** Users shall be able to search with _Semantic_, _Content_ and _Location_ options.
 * **1.1.7.2.** User should be able to filter the events in a city or district.
     * **1.1.7.2.1.** Application should have "Top", "Semantic", "Content", and "Location" search options. The "Top" option provides results that are mixture of the other three options based on their popularity.
 
