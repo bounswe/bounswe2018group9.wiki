@@ -1,1 +1,1 @@
-**Actopus** -- The app you can find cultural activities easily, for web and android
+**Actopus** -- Culture, adrenalin and friendship project for web and android
