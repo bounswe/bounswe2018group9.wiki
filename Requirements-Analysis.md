@@ -83,12 +83,14 @@ their name, surname, e-mail address, password, birthday.
   * **1.1.3.3.1.** Users shall be able to share particular events.
   * **1.1.3.3.2.** Users shall be able to post comments.
 
-#### 1.1.4. Communication
-* **1.1.4.1.** Users shall be able to follow and send a personal message to each
+#### 1.1.4. Feed
+
+#### 1.1.5. Communication
+* **1.1.5.1.** Users shall be able to follow and send a personal message to each
 other.
-* **1.1.4.2.** Users shall be able to block other people. 
-* **1.1.4.3.** Blocked users shall not be able to follow the user who blocks her/him.
-* **1.1.4.4.** Blocked users shall not be able to attend any activity organized by the blocker user.
+* **1.1.5.2.** Users shall be able to block other people. 
+* **1.1.5.3.** Blocked users shall not be able to follow the user who blocks her/him.
+* **1.1.5.4.** Blocked users shall not be able to attend any activity organized by the blocker user.
 
 #### 1.1.5. Contribution
 * **1.1.5.1.** The users shall be able to create pages for both upcoming and already
