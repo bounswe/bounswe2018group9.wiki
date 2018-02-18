@@ -96,12 +96,9 @@ venue (location), the date, and the price of the event.
 * **1.1.6.2.** System shall be able to store the tag history of the user to be able to make recommendations in the future.
 
 #### 1.1.7. Searching 
-* **1.1.7.1.** Guest users should also be able to search for other users and events.
-* **1.1.7.2.** Searching process shall be done by using all the information available in the personal
-profiles and the event pages.
-* **1.1.7.3.** The application should also allow a semantic search, which will try to find semantically similar users and events based on the context information provided in the semantic tags.
-* **1.1.7.4.** User should be able to filter the events in a city or district.
-    * **1.1.7.4.1.** Application should have "Top", "Semantic", "Content", and "Location" search options. The "Top" option provides results that are mixture of the other three options based on their popularity.
+* **1.1.7.1. Users shall be able to search with _Semantic_, _Content_ and _Location_ options.
+* **1.1.7.2.** User should be able to filter the events in a city or district.
+    * **1.1.7.2.1.** Application should have "Top", "Semantic", "Content", and "Location" search options. The "Top" option provides results that are mixture of the other three options based on their popularity.
 
 #### 1.1.8. Attendance
 * **1.1.8.1.** If the event is already passed, then the users should be able to mark it as attended.
@@ -121,7 +118,12 @@ profiles and the event pages.
 #### 1.1.11. Annotation
 * **1.1.11.1.** Users shall be able to annotate the event information and multimedia that may have been added to an event page with explanations, questions, answers, geographical references, and links. 
 
-### 1.2 System Requirements
+### 1.2. System Requirements
+
+#### 1.2.1. Searching
+* **1.2.1.1.** Searching process shall be done by using all the information available in the personal
+profiles and the event pages.
+* **1.2.1.2.** The application should also allow a semantic search, which will try to find semantically similar users and events based on the context information provided in the semantic tags.
 
 ## 2. Nonfunctional Requirements:
 ### 2.1 Availability/Portability
