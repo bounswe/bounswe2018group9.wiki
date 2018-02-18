@@ -49,13 +49,15 @@
 * **1.1.1.2.** Guests shall not post any comments or create events.
 * **1.1.1.3.** Guests shall be able to search for public content, meaning, other users and events in the same way as member users can do.
 
-#### 1.1.2. Sign Up
-* **1.1.2.1.** The users shall provide their necessary information to sign up, namely
+#### 1.1.2. Authentication
+
+#### 1.1.2.1. Sign Up
+* **1.1.2.1.1.** The users shall provide their necessary information to sign up, namely
 their name, surname, e-mail address, password, birthday.
-* **1.1.2.2.** A password is chosen to sign up. Passwords shall be no shorter than 8 characters and include both non-numeric characters and numbers.
-* **1.1.2.3.** A confirmation e-mail shall be sent to new users, they shall need to verify their accounts before they can use the functionalities.
-* **1.1.2.4.** After signing up, favorite activity page should pop up and users can fill it to see relevant recommendations.
-* **1.1.2.5.** Instead of providing e-mail, name, surname and birthday users can sign up via their Facebook account to provide this information.
+* **1.1.2.1.2.** A password is chosen to sign up. Passwords shall be no shorter than 8 characters and include both non-numeric characters and numbers.
+* **1.1.2.1.3.** A confirmation e-mail shall be sent to new users, they shall need to verify their accounts before they can use the functionalities.
+* **1.1.2.1.4.** After signing up, favorite activity page should pop up and users can fill it to see relevant recommendations.
+* **1.1.2.1.5.** Instead of providing e-mail, name, surname and birthday users can sign up via their Facebook account to provide this information.
 
 #### 1.1.3. Communication
 * **1.1.3.1.** Users shall be able to follow and send a personal message to each
