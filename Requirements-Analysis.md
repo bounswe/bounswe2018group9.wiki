@@ -77,6 +77,8 @@ their name, surname, e-mail address, password, birthday.
   * **1.1.3.2.1.** Users should be able to select whether they want to take notification or not.
 
 * **1.1.3.3. Timeline**
+  * **1.1.3.3.1.** Users shall be able to share particular events.
+  * **1.1.3.3.2.** Users shall be able to post comments.
 
 #### 1.1.4. Communication
 * **1.1.4.1.** Users shall be able to follow and send a personal message to each
