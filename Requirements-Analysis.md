@@ -69,14 +69,14 @@ their name, surname, e-mail address, password, birthday.
 
 #### 1.1.3. Profile
 
-* **1.1.3.1.** About
+* **1.1.3.1. About**
   * **1.1.3.1.1.** Users shall be able to save and edit personal information. (name, surname, date of birth, nationality)
   * **1.1.3.1.2.** Users shall be able to save and change the activities they are interested in.
 
-* **1.1.3.2.** Settings
+* **1.1.3.2. Settings**
   * **1.1.3.2.1.** Users should be able to select whether they want to take notification or not.
 
-* **1.1.3.3.** Timeline
+* **1.1.3.3. Timeline**
 
 #### 1.1.4. Communication
 * **1.1.4.1.** Users shall be able to follow and send a personal message to each
@@ -124,13 +124,9 @@ profiles and the event pages.
 
 #### 1.2.2. Recommendation 
 * **1.2.2.1.** The system shall recommend events to the users, based on the following criteria:
-    * **1.1.10.1.1** Followed users
-    * **1.1.10.1.2.** Activity preferences
-    * **1.1.10.1.3.** Events attended
-
-#### 1.2.2. Recommendation 
-* **1.2.2.1.** The system shall recommend events based on preferences of the users.
-
+    * **1.2.2.1.1.** Followed users
+    * **1.2.2.1.2.** Activity preferences
+    * **1.2.2.1.3.** Events attended
 
 ## 2. Nonfunctional Requirements:
 ### 2.1 Availability/Portability
