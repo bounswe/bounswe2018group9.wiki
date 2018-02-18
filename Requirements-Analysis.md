@@ -118,7 +118,7 @@ profiles and the event pages.
 * 2.4.3 Against web bots, the system should have reCaptcha human verification tools.
 * 2.4.4 System should deny the requests if the request limit is breached.
 * 2.4.5 System shall escape any user-supplied input to prevent SQL Injection Attacks and XSS attacks.
-* 2.4.6 User will be prevented to construct his/her password with well-known public pieces of information such as his name, birthday.
+* 2.4.6 User shall be prevented to construct his/her password with well-known public pieces of information such as his name, birthday.
 * 2.4.7 System shall throw an inactivity timeout if no action is taken by the user for a specific time. 
 
 ### 2.5 Database
@@ -135,6 +135,6 @@ profiles and the event pages.
 
 ### 2.7 Robustness
 * 2.7.1 In case of failure, the system should have a recovery time of at most 30 minutes.
-* 2.7.2 Any errors and exceptions encountered will be handled if possible. Proper error message and log files will be produced for each occurrence of such events.
+* 2.7.2 Any errors and exceptions encountered will be handled if possible. Proper error message and log files shall be produced for each occurrence of such events.
 
   
