@@ -1,4 +1,4 @@
-# **_Glossary_**
+# **Glossary**
 
 **Community**: A number of people who share some goals, yet they have individual interests, talents, characteristics.
 
@@ -38,7 +38,7 @@
 
 **Creator**: A person who creates an item or a group.
 
-# **_Project Requirements_**
+# **Project Requirements**
 
 ## 1. Functional Requirements:
 
@@ -51,13 +51,13 @@
 
 #### 1.1.2. Authentication
 
-#### 1.1.2.1. Sign Up
-* **1.1.2.1.1.** The users shall provide their necessary information to sign up, namely
+* **1.1.2.1. Sign Up**
+  * **1.1.2.1.1.** The users shall provide their necessary information to sign up, namely
 their name, surname, e-mail address, password, birthday.
-* **1.1.2.1.2.** A password is chosen to sign up. Passwords shall be no shorter than 8 characters and include both non-numeric characters and numbers.
-* **1.1.2.1.3.** A confirmation e-mail shall be sent to new users, they shall need to verify their accounts before they can use the functionalities.
-* **1.1.2.1.4.** After signing up, favorite activity page should pop up and users can fill it to see relevant recommendations.
-* **1.1.2.1.5.** Instead of providing e-mail, name, surname and birthday users can sign up via their Facebook account to provide this information.
+  * **1.1.2.1.2.** A password is chosen to sign up. Passwords shall be no shorter than 8 characters and include both non-numeric characters and numbers.
+  * **1.1.2.1.3.** A confirmation e-mail shall be sent to new users, they shall need to verify their accounts before they can use the functionalities.
+  * **1.1.2.1.4.** After signing up, favorite activity page should pop up and users can fill it to see relevant recommendations.
+  * **1.1.2.1.5.** Instead of providing e-mail, name, surname and birthday users can sign up via their Facebook account to provide this information.
 
 #### 1.1.3. Communication
 * **1.1.3.1.** Users shall be able to follow and send a personal message to each
@@ -110,6 +110,8 @@ profiles and the event pages.
 
 #### 1.1.11. Annotation
 * **1.1.11.1.** Users will be able to annotate the event information and multimedia that may have been added to an event page with explanations, questions, answers, geographical references, and links. 
+
+### 1.2 System Requirements
 
 ## 2. Nonfunctional Requirements:
 ### 2.1 Availability/Portability
