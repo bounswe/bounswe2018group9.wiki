@@ -72,11 +72,11 @@ venue (location), the date, and the price of the event.
 * 1.1.1.5.2 System shall be able to store the tag history of the user to be able to make recommendations in the future.
 ### 1.1.1.6 Searching 
 * 1.1.2.6.1 Guest users should also be able to search for other users and events.
-    * 1.1.2.6.1.1 Searching process should consider all the information available in the personal
+* 1.1.2.6.2 Searching process shall be done by using all the information available in the personal
 profiles and the event pages.
-    * 1.1.2.6.1.2 The application should also allow semantic search, which will try to find semantically similar users and events based on the context information provided in the semantic tags.
-    * 1.1.2.6.1.3 User should be able to filter the events in a city or district.
-    * 1.1.2.6.1.4 Application should have "Top", "Semantic", "Content", and "Location" search options. The "Top" option provides results that are mixture of the other three options based on their popularity.
+* 1.1.2.6.3 The application should also allow semantic search, which will try to find semantically similar users and events based on the context information provided in the semantic tags.
+* 1.1.2.6.4 User should be able to filter the events in a city or district.
+    * 1.1.2.6.4.1 Application should have "Top", "Semantic", "Content", and "Location" search options. The "Top" option provides results that are mixture of the other three options based on their popularity.
 ### 1.1.1.7 Attendance
 * 1.1.1.7.1 If the event is already passed, then the users should be able mark it as attended.
 * 1.1.1.7.2 If not, they should be able to mark it as will attend, may attend, or won't attend.
