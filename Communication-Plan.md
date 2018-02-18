@@ -1,3 +1,10 @@
+## Glossary
+
+**The Boss**: [Dr. Suzan Üsküdarlı](https://github.com/uskudarli)
+
+**The Customer**: [Meriç Turan](https://github.com/mericturan)
+
+## Plan
 
 | Audience        | Purpose                                                 | Delivery Method | Where                  | Delivery  Frequency     | Communicators   |
 |-----------------|---------------------------------------------------------|-----------------|------------------------|-------------------------|-----------------|
