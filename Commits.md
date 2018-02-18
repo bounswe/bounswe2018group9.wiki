@@ -39,6 +39,8 @@ Fixes #2310
 * The type and scope should always be lowercase as shown below. 
 * The scope can be empty (e.g. if the change is a global or difficult to assign to a single component).
 * Use the imperative, present tense: **change** not _changed_ nor _changes_.
+* Do not capitalize subject line (if it's not a special name).
+* Do not end subject line with a dot.
 * Refer files with fullname such as `README.md`
 * You can refer to issues _at the end_ such as `docs(templates): enumerate items of MEETING.md (#27)`
 
