@@ -122,7 +122,7 @@ venue (location), the date, and the price of the event.
 
 ### 1.2. System Requirements
 
-#### 1.2.1. Searching
+#### 1.2.1. Search
 * **1.2.1.1.** Searching process shall be done by using all the information available in the personal
 profiles and the event pages.
 * **1.2.1.2.** The application should also allow a semantic search, which will try to find semantically similar users and events based on the context information provided in the semantic tags.
