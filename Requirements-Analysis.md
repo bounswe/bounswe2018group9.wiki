@@ -141,6 +141,11 @@ profiles and the event pages.
 #### 1.2.2. Recommendation 
 * **1.2.2.1.** The system shall recommend events to the users, based on the followed users, activity preferences and events attended.
 
+#### 1.2.3. Admin Panel
+* **1.2.3.1.** The system shall provide an admin panel for privileged rights
+  * **1.2.3.1.1** Admin shall be able to delete or edit events when necessary
+  * **1.2.3.1.1** Admin should be able to create roles with different rights
+
 ## 2. Nonfunctional Requirements:
 ### 2.1 Availability/Portability
 * **2.1.1.** The system shall be accessible on Android and web platforms.
