@@ -92,35 +92,37 @@ other.
 * **1.1.5.3.** Blocked users shall not be able to follow the user who blocks her/him.
 * **1.1.5.4.** Blocked users shall not be able to attend any activity organized by the blocker user.
 
-#### 1.1.5. Contribution
-* **1.1.5.1.** The users shall be able to create pages for both upcoming and already
-passed events.
-* **1.1.5.2.** Pages shall include the information on the performing artist(s), the
-venue (location), the date, and the price of the event.
-* **1.1.5.3.** The location of an event should be provided by Google Maps API.
+#### 1.1.6 Events
 
-#### 1.1.6. Tagging
-* **1.1.6.1.** Users shall be able to attach a tag to the posts they created.
-    * **1.1.6.1.1.** Some predetermined tags (i.e., rock music, musical theater) shall be provided by the system.
-    * **1.1.6.1.2.** Users shall be able to create their own tag if they prefer.
-    * **1.1.6.1.3.** Tags shall include genre, artists, country of origin.
-* **1.1.6.2.** System shall be able to store the tag history of the user to be able to make recommendations in the future.
+* **1.1.6.1. Contribution**
+  * **1.1.6.1.1.** The users shall be able to create pages for both upcoming and already
+passed events.
+  * **1.1.6.1.2.** Pages shall include the information on the performing artist(s), the
+venue (location), the date, and the price of the event.
+  * **1.1.6.1.3.** The location of an event should be provided by Google Maps API.
+
+* **1.1.6.2. Tagging**
+  * **1.1.6.2.1.** Users shall be able to attach a tag to the posts they created.
+    * **1.1.6.2.1.1.** Some predetermined tags (i.e., rock music, musical theater) shall be provided by the system.
+    * **1.1.6.2.1.2.** Users shall be able to create their own tag if they prefer.
+    * **1.1.6.2.1.3.** Tags shall include genre, artists, country of origin.
+  * **1.1.6.2.2.** System shall be able to store the tag history of the user to be able to make recommendations in the future.
+
+* **1.1.6.3. Attendance**
+  * **1.1.6.3.1.** If the event is already passed, then the users should be able to mark it as attended.
+  * **1.1.6.3.2.** If not, they should be able to mark it as will attend, may attend, or won't attend.
+
+* **1.1.6.4. Voting**
+  * **1.1.6.4.1.** Both the users and the events should be able to be voted and commented on by the users.
+  * **1.1.6.4.2.** Comments should also be votable by the users.
+
+* **1.1.6.5. Annotation**
+  * **1.1.6.5.1.** Users shall be able to annotate the event information and multimedia that may have been added to an event page with explanations, questions, answers, geographical references, and links. 
 
 #### 1.1.7. Searching 
 * **1.1.7.1.** Users shall be able to search with _Semantic_, _Content_ and _Location_ options.
 * **1.1.7.2.** User should be able to filter the events in a city or district.
     * **1.1.7.2.1.** Application should have "Top", "Semantic", "Content", and "Location" search options. The "Top" option provides results that are mixture of the other three options based on their popularity.
-
-#### 1.1.8. Attendance
-* **1.1.8.1.** If the event is already passed, then the users should be able to mark it as attended.
-* **1.1.8.2.** If not, they should be able to mark it as will attend, may attend, or won't attend.
-
-#### 1.1.9. Voting
-* **1.1.9.1.** Both the users and the events should be able to be voted and commented on by the users.
-* **1.1.9.2.** Comments should also be votable by the users.
-
-#### 1.1.10. Annotation
-* **1.1.10.1.** Users shall be able to annotate the event information and multimedia that may have been added to an event page with explanations, questions, answers, geographical references, and links. 
 
 ### 1.2. System Requirements
 
