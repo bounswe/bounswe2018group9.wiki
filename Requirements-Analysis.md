@@ -106,8 +106,9 @@ profiles and the event pages.
 
 ### 2.3 Performance
 * 2.3.1 The Android client should be loaded and ready to use in at most 5 seconds.
-* 2.3.2 The system shall respond to requests in 1 second.
-* 2.3.3 The system should support up to 200 requests per second.
+* 2.3.2 System should be able to serve up to 1000 concurrent users.
+* 2.3.3 The system shall respond to requests in 1 second.
+* 2.3.4 The system should support up to 200 requests per second.
 
 ### 2.4 Security
 * 2.4.1 The system shall guarantee the security of user data including personal information and passwords
