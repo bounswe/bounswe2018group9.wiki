@@ -1,8 +1,7 @@
 ## Glossary
 
-**The Boss**: [Dr. Suzan Üsküdarlı](https://github.com/uskudarli)
-
-**The Customer**: [Meriç Turan](https://github.com/mericturan)
+* **The Boss**: [Dr. Suzan Üsküdarlı](https://www.cmpe.boun.edu.tr/tr/people/suzan.uskudarli)
+* **The Customer**: [Meriç Turan](https://www.cmpe.boun.edu.tr/tr/people/meri%C3%A7.turan)
 
 ## Plan
 
@@ -26,10 +25,6 @@
 * [Kemal Tulum](https://github.com/bounswe/bounswe2018group9/wiki/Kemal-Tulum)
 * [Galip Ümit Yolcu](https://github.com/bounswe/bounswe2018group9/wiki/Galip-%C3%9Cmit-Yolcu)
 * [Oğuz Kaan Yüksel](https://github.com/bounswe/bounswe2018group9/wiki/O%C4%9Fuz-Kaan-Y%C3%BCksel)
-
-## Customers
-- [Suzan Üsküdarlı](https://www.cmpe.boun.edu.tr/tr/people/suzan.uskudarli)
-- [Meriç Turan](https://www.cmpe.boun.edu.tr/tr/people/meri%C3%A7.turan)
 
 ## Communication Platforms
 - Github
