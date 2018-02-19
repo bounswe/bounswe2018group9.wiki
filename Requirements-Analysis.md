@@ -84,13 +84,13 @@ their name, surname, e-mail address, password, birthday.
   * **1.1.3.3.2.** Users shall be able to post comments.
 
 #### 1.1.4. Feed
-  * **1.1.4.1** Users shall come across first with the feed page whey they open the web site or mobile app.
-  * **1.1.4.2** The content of the feed shall depend on the owner account
+  * **1.1.4.1.** Users shall come across first with the feed page whey they open the web site or mobile app.
+  * **1.1.4.2.** The content of the feed shall depend on the owner account
     * **1.1.4.2.1** Feed shall include the approaching events created or attended by the users followed by the owner
     * **1.1.4.2.2** Feed should include the events that the owner might interest. (The details are under Recommendation)
     * **1.1.4.2.3** Feed should include the events that are sponsored by verified users (Paid advertising business model)
-  * Feed shall be updated whenever a new content is ready
-  * Feed should shuffle its content in such a manner that the user can interact more with the application
+  * **1.1.4.3.** Feed shall be updated whenever a new content is ready
+  * **1.1.4.4.** Feed should shuffle its content in such a manner that the user can interact more with the application
 
 #### 1.1.5. Communication
 * **1.1.5.1.** Users shall be able to follow and send a personal message to each
