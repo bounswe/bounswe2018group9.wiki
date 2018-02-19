@@ -72,19 +72,19 @@ their name, surname, e-mail address, password, birthday.
 * **1.1.3.1. About**
   * **1.1.3.1.1.** Users shall be able to save and edit personal information. (name, surname, date of birth, nationality)
   * **1.1.3.1.2.** Users shall be able to save and change the activities they are interested in.
-  * **1.1.3.1.3.** Users shall be able to configure their privacy settings
-    * **1.1.3.1.3.1.** Profile details can be seen by everyone (public)
-    * **1.1.3.1.3.2.** Profile details can only be seen by the followers
 
 * **1.1.3.2. Settings**
   * **1.1.3.2.1.** Users should be able to select whether they want to take notification or not.
+  * **1.1.3.2.2.** Users should be able to configure their privacy settings
+    * **1.1.3.2.2.1.** Profile details can be seen by everyone (public)
+    * **1.1.3.2.2.2.** Profile details can only be seen by the followers
 
-* **1.1.3.3. Timeline**
+* **1.1.3.3. Timeline _(specification needed)_**
   * **1.1.3.3.1.** Users shall be able to share particular events.
   * **1.1.3.3.2.** Users shall be able to post comments.
 
 #### 1.1.4. Feed
-  * **1.1.4.1.** Users shall come across first with the feed page whey they open the web site or mobile app.
+  * **1.1.4.1.** Users shall come across first with the feed page when they open the web site or mobile app.
   * **1.1.4.2.** The content of the feed shall depend on the owner account
     * **1.1.4.2.1** Feed shall include the approaching events created or attended by the users followed by the owner
     * **1.1.4.2.2** Feed should include the events that the owner might interest. (The details are under Recommendation)
@@ -99,7 +99,7 @@ other.
 * **1.1.5.3.** Blocked users shall not be able to follow the user who blocks her/him.
 * **1.1.5.4.** Blocked users shall not be able to attend any activity organized by the blocker user.
 
-#### 1.1.6 Events
+#### 1.1.6 Events _(restructure is needed)_
 
 * **1.1.6.1. Contribution**
   * **1.1.6.1.1.** The users shall be able to create pages for both upcoming and already
@@ -126,7 +126,7 @@ venue (location), the date, and the price of the event.
 * **1.1.6.5. Annotation**
   * **1.1.6.5.1.** Users shall be able to annotate the event information and multimedia that may have been added to an event page with explanations, questions, answers, geographical references, and links. 
 
-#### 1.1.7. Searching 
+#### 1.1.7. Searching _(specification needed)_
 * **1.1.7.1.** Users shall be able to search with _Semantic_, _Content_ and _Location_ options.
 * **1.1.7.2.** User should be able to filter the events in a city or district.
     * **1.1.7.2.1.** Application should have "Top", "Semantic", "Content", and "Location" search options. The "Top" option provides results that are mixture of the other three options based on their popularity.
