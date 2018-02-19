@@ -4,7 +4,7 @@
 * [Requirements Analysis](https://github.com/bounswe/bounswe2018group9/wiki/Requirements-Analysis)
 * **Initial Plan**
   * [Communication Plan](https://github.com/bounswe/bounswe2018group9/wiki/Communication-Plan)
-  * [Project Plan](https://github.com/bounswe/bounswe2018group9/wiki/Communication-Plan)
+  * [Project Plan](https://github.com/bounswe/bounswe2018group9/wiki/Project-Plan)
 
 ### [Contribution Guide](https://github.com/bounswe/bounswe2018group9/wiki/Contribution-Guide)
 * [Issues](https://github.com/bounswe/bounswe2018group9/wiki/Issues)
