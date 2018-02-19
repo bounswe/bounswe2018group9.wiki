@@ -2,8 +2,10 @@
 
 ### [Project](https://github.com/bounswe/bounswe2018group9/wiki/Project)
 * [Requirements Analysis](https://github.com/bounswe/bounswe2018group9/wiki/Requirements-Analysis)
+
+#### Initial Plan
 * [Communication Plan](https://github.com/bounswe/bounswe2018group9/wiki/Communication-Plan)
-* [Customer Meeting #1](https://github.com/bounswe/bounswe2018group9/wiki/Customer-Meeting-%231)
+* [Project Plan](https://github.com/bounswe/bounswe2018group9/wiki/Communication-Plan)
 
 ### [Contribution Guide](https://github.com/bounswe/bounswe2018group9/wiki/Contribution-Guide)
 * [Issues](https://github.com/bounswe/bounswe2018group9/wiki/Issues)
@@ -17,6 +19,7 @@
 ### [Meetings](https://github.com/bounswe/bounswe2018group9/wiki/Meetings)
 * [Meeting #1 (06.02.2018)](https://github.com/bounswe/bounswe2018group9/wiki/Meeting-%231-(06.02.2018))
 * [Meeting #2 (12.02.2018)](https://github.com/bounswe/bounswe2018group9/wiki/Meeting-%232-(12.02.2018))
+* [Customer Meeting #1](https://github.com/bounswe/bounswe2018group9/wiki/Customer-Meeting-%231-(15.02.2018))
 * [Meeting #3 (19.02.2018)](https://github.com/bounswe/bounswe2018group9/wiki/Meeting-%233-(19.02.2018))
 
 ### [Authors](https://github.com/bounswe/bounswe2018group9/wiki/Authors)
