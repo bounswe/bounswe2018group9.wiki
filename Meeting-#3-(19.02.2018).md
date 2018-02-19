@@ -1,22 +1,28 @@
 ## 1. Details
 
-* Location: Boğaziçi Northern Campus - Student Lounge
+* Location: Boğaziçi Northern Campus - A5
 * Date: 19 February 2018
-* Time: 15:00 - 16:00
+* Time: 15:05 - 16:20
 
 ### Attendees
 
-* 
-* 
-* 
-
+* Gökhan Tekel
+* Didem Öngü
+* Hamdi Özgür Akaoğlu
+* Nazmican Çalık
+* İlyas Demirkıran
+* Yusuf Kalaycı
+* Serkan Özel
+* Kemal Tulum
+* Galip Ümit Yolcu
+* Oğuz Kaan Yüksel
 
 ## 2. Agenda
 
-* **2.1.** Discuss regular meeting scheduling.
-* **2.2.** Discussion about rating system of events.
-* **2.3.** The review session about our wiki page, sidebar, README.md etc.
-* **2.4.** Discussion about if we need the domain address or not. If so what will be the extension?
+* **2.1.** Discuss `Review of the Week` addition to the meeting template.
+* **2.2.** Discuss regular meeting scheduling & communication plan.
+* **2.3.** Discuss if we need the domain address or not.
+* **2.4.** Review `Requirement Analysis` draft.
 
 
 ## 3. Discussion
