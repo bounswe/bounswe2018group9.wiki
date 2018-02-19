@@ -36,7 +36,12 @@
 
 * **3.1.** 
 * **3.2.** 
-* **3.3.** 
+* **3.3.** We would like to consider domain name, extension and work-related decisions seriously. However, these decisions are too early to make.
+* **3.4.** `Requirements Analysis` version 1 should be documented with these in mind:
+  * **3.4.1.** `Glossary` should be edited to reflect project more, and `Requirement Analysis` should be documented in accordance with the terminology of `Glossary`.
+  * **3.4.2.** 
+* **3.5.**
+* **3.6.**
 
 
 ## 4. Actions
