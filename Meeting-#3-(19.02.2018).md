@@ -30,7 +30,7 @@
   * **2.4.5.** Discuss `Requirements Analysis` document format.
   * **2.4.6.** Discuss item format.
 * **2.5.** Review `Wiki` & `README.md`.
-* **2.6.** Discuss `Project Planning` process.
+* **2.6.** Organize `Project Planning` process.
 
 ## 3. Discussion
 
