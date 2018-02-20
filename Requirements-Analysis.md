@@ -165,6 +165,7 @@ profiles and the event pages.
 * **2.2.2.** The system should have a mean time to failure of at least 1 year.
 * **2.2.3.** The system shall achieve 99.5% uptime.
 * **2.2.4.** Starting of the maintenance hours, the system shall notify presents users about expected termination time of the maintenance.
+* **2.2.5.** The system is available to existing facebook users.
 
 ### 2.3 Reliability/Survivability
 * **2.3.1.** An update process of an item shall start all related updates again if any update fails to commit.
@@ -203,6 +204,7 @@ profiles and the event pages.
 * **2.7.1.** The system shall guarantee the security of user data including personal information and passwords.
 * **2.7.2.** The password of user won't be viewable at any point in time. In case of password loss, the user will be provided a link which enables construct him/her to a new password.
 * **2.7.3.** Against web bots, the system should have reCaptcha human verification tools.
+
 
 ### 2.8 Database
 * **2.8.1.** Any password of personal information about a user shall be encrypted before being put in the database.
