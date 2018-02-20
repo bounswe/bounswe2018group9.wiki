@@ -204,6 +204,7 @@ profiles and the event pages.
 * **2.7.1.** The system shall guarantee the security of user data including personal information and passwords.
 * **2.7.2.** The password of user won't be viewable at any point in time. In case of password loss, the user will be provided a link which enables construct him/her to a new password.
 * **2.7.3.** Against web bots, the system should have reCaptcha human verification tools.
+* **2.7.4.** In login page of the web and Android application, the password will not be visible unless user chooses the otherwise.
 
 
 ### 2.8 Database
