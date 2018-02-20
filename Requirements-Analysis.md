@@ -190,10 +190,10 @@ profiles and the event pages.
 
 ### 2.6 Security
 * **2.6.1.** Users shall be forced to change their password every 1 year after signing up or latest password change.
-* **2.6.2 ** After 5 unsuccessful login attempts, another try will be possible after 10 minutes has passed.
-* **2.6.3 ** User will be notified via an e-mail about exceedance of 5 unsuccessful login attempts.
-* **2.6.4 ** User shall be notified about changes of a profile, personal information and password via an e-mail.
-* **2.6.5 ** The application is web-based, therefore it should have SSL certificate.
+* **2.6.2.** After 5 unsuccessful login attempts, another try will be possible after 10 minutes has passed.
+* **2.6.3.** The user will be notified via an e-mail about exceedance of 5 unsuccessful login attempts.
+* **2.6.4.** User shall be notified about changes of a profile, personal information and password via an e-mail.
+* **2.6.5.** The application is web-based, therefore it should have SSL certificate.
 * **2.6.6.** The system should deny the requests if the request limit is breached.
 * **2.6.7.** The system shall escape any user-supplied input to prevent SQL Injection Attacks and XSS attacks.
 * **2.6.8.** Users shall be prevented to construct his/her password with well-known public pieces of information such as his name, birthday.
@@ -202,7 +202,7 @@ profiles and the event pages.
 ### 2.7 Privacy
 * **2.7.1.** The system shall guarantee the security of user data including personal information and passwords.
 * **2.7.2.** The password of user won't be viewable at any point in time. In case of password loss, the user will be provided a link which enables construct him/her to a new password.
-* **2.7.3 ** Against web bots, the system should have reCaptcha human verification tools.
+* **2.7.3.** Against web bots, the system should have reCaptcha human verification tools.
 
 ### 2.8 Database
 * **2.8.1.** Any password of personal information about a user shall be encrypted before being put in the database.
