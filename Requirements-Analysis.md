@@ -151,51 +151,75 @@ profiles and the event pages.
   * **1.2.3.1.1** Admin shall be able to delete or edit events when necessary
   * **1.2.3.1.1** Admin should be able to create roles with different rights
 
+
 ## 2. Nonfunctional Requirements:
-### 2.1 Availability/Portability
+### 2.1 Accessibility
 * **2.1.1.** The system shall be accessible on Android and web platforms.
 * **2.1.2.** The system shall be compatible with popular Android devices and web browsers.
-* **2.1.3.** The system should have Turkish, English and French clients.
+* **2.1.3.** The web platform shall be responsive to screen sizes with various sizes.
+* **2.1.4.** The system's default theme shall be modifiable to night, day and color-blindness themes.
+* **2.1.5.** The system will be accessible by native Turkish, English and French users.
 
-### 2.2 Reliability
-* **2.2.1.** The system should have a mean time to failure of at least one year.
-* **2.2.2.** The system storage shall be checked regularly and should be increased whenever necessary in order for the system to continue storing new data without losing any of the old.
-* **2.2.3.** The system shall take regular backups of its database
+### 2.2 Availability
+* **2.2.1.** The system will be available to users for 24 hours every day.(Except during maintenance or unexpected occurrence of events.)
+* **2.2.2.** The system should have a mean time to failure of at least 1 year.
+* **2.2.3.** The system shall achieve 99.5% uptime.
+* **2.2.4.** Starting of the maintenance hours, the system shall notify presents users about expected termination time of the maintenance.
 
-### 2.3 Performance
-* **.2.3.1.** The Android client should be loaded and ready to use in at most 5 seconds.
-* **2.3.2.** System should be able to serve up to 1000 concurrent users.
-* **2.3.3.** The system shall respond to requests in 1 second.
-* **2.3.4.** The system should support up to 200 requests per second.
+### 2.3 Reliability/Survivability
+* **2.3.1.** An update process of an item shall start all related updates again if any update fails to commit.
+* **2.3.2.** The system storage shall be checked regularly and should be increased whenever necessary in order for the system to continue storing new data without losing any of the old.
+* **2.3.3.** The system shall take regular backups of its database once in a two week.
+* **2.3.4.** The system shall produce a proper log file in any occurrence of an unexpected event for fixing and recovering purposes.
+* **2.3.5.** After each unexpected events, the system will be able to return back at least the latest database backup time.
+* **2.3.6.** The system shall produce an occasional log file, once the 70% memory capacity threshold is exceeded.
 
-### 2.4 Security
-* **2.4.1.** The system shall guarantee the security of user data including personal information and passwords
-* **2.4.2.** The application is web-based, therefore it should have SSL certificate.
-* **2.4.3.** Against web bots, the system should have reCaptcha human verification tools.
-* **2.4.4.** System should deny the requests if the request limit is breached.
-* **2.4.5.** System shall escape any user-supplied input to prevent SQL Injection Attacks and XSS attacks.
-* **2.4.6.** Users shall be prevented to construct his/her password with well-known public pieces of information such as his name, birthday.
-* **2.4.7.** System shall throw an inactivity timeout if no action is taken by the user for a specific time. 
+### 2.4 Performance/Efficiency
+* **2.4.1.** The system shall respond to requests in 1 second.
+* **2.4.2.** The system should support up to 200 requests per second.
+* **2.4.3.** System restart cycle won't exceed 5 minutes.
+* **2.4.4.** Any interaction between user and interface will be last at most 3 seconds.
+* **2.4.5.** At least, %20 of the system's processing capacity will be available during peak load hours.
+* **2.4.6.** The Android client should be loaded and ready to use in at most 5 seconds.
+* **2.4.7.** The system should be able to serve up to 1000 concurrent users.
 
-### 2.5 Database
-* **2.5.1.** Any password of personal information about a user shall be encrypted before being put in the database.
-* **2.5.2.** Database architecture should allow fast operations to reduce latency.
-* **2.5.3.** Periodic backups shall be taken to ensure data is safe and sound.
+### 2.5 Integrity
+* **2.5.1.** All numeric amounts shall be accurate to two decimal points.
+* **2.5.2.** Consistency between latest back-up and system will be checked once in a week.
+* **2.5.3.** In case of any inconsistency between incoming requests and database, the operation related to the request will be terminated, state of the database will be restored if any changes have been made. Moreover, an occasional log file will include the information about such events.
 
-### 2.6 Annotations
-* **2.6.1.** The W3C Web Annotation Protocol shall be used to store annotations.
-* **2.6.2.** The annotations should be stored and retrieved in accordance with the protocol
-* **2.6.3.** Annotations shall be stored and retrieved with an API that is compliant with the standard
-* **2.6.4.** The annotations should be tested to assure validity. 
-* **2.6.5.** JSON-LD should be used for annotation representation as described in the W3C documentation.
+### 2.6 Security
+* **2.6.1.** Users shall be forced to change their password every 1 year after signing up or latest password change.
+* **2.6.2 ** After 5 unsuccessful login attempts, another try will be possible after 10 minutes has passed.
+* **2.6.3 ** User will be notified via an e-mail about exceedance of 5 unsuccessful login attempts.
+* **2.6.4 ** User shall be notified about changes of a profile, personal information and password via an e-mail.
+* **2.6.5 ** The application is web-based, therefore it should have SSL certificate.
+* **2.6.6.** The system should deny the requests if the request limit is breached.
+* **2.6.7.** The system shall escape any user-supplied input to prevent SQL Injection Attacks and XSS attacks.
+* **2.6.8.** Users shall be prevented to construct his/her password with well-known public pieces of information such as his name, birthday.
+* **2.6.9.** The system shall throw an inactivity timeout if no action is taken by the user for a specific time.
 
-### 2.7 Robustness
-* **2.7.1.** In case of failure, the system should have a recovery time of at most 30 minutes.
-* **2.7.2.** Any errors and exceptions encountered will be handled if possible. Proper error message and log files shall be produced for each occurrence of such events.
+### 2.7 Privacy
+* **2.7.1.** The system shall guarantee the security of user data including personal information and passwords.
+* **2.7.2.** The password of user won't be viewable at any point in time. In case of password loss, the user will be provided a link which enables construct him/her to a new password.
+* **2.7.3 ** Against web bots, the system should have reCaptcha human verification tools.
 
-### 2.8 Version
-* **2.8.1.** In which versions of Android the application should be supported. 
-* **2.8.2.** With which version of Android the application should be launched.
+### 2.8 Database
+* **2.8.1.** Any password of personal information about a user shall be encrypted before being put in the database.
+* **2.8.2.** Database architecture should allow fast operations to reduce latency.
+* **2.8.3.** Periodic backups shall be taken to ensure data is safe and sound.
 
+### 2.9 Annotations
+* **2.9.1.** The W3C Web Annotation Protocol shall be used to store annotations.
+* **2.9.2.** The annotations should be stored and retrieved in accordance with the protocol
+* **2.9.3.** Annotations shall be stored and retrieved with an API that is compliant with the standard
+* **2.9.4.** The annotations should be tested to assure validity. 
+* **2.9.5.** JSON-LD should be used for annotation representation as described in the W3C documentation.
 
-  
+### 2.10 Robustness
+* **2.10.1.** In case of failure, the system should have a recovery time of at most 30 minutes.
+* **2.10.2.** Any errors and exceptions encountered will be handled if possible. Proper error message shall be produced for each occurrence of such events.
+
+### 2.11 Version
+* **2.11.1.** The application should be support XX or higher android version.
+* **2.11.2.** The application should be launched XX or higher android version
