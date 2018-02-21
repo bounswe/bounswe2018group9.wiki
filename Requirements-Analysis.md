@@ -65,22 +65,23 @@
 
 #### 1.1.3. Profile
 
-* **1.1.3.1. Personal _(specification needed)_**
-  * **1.1.3.1.1.** Users shall have a profile which includes their information. (name, surname, date of birth, nationality)
+* **1.1.3.1. Personal _(Review needed)_**
+  * **1.1.3.1.1.** Users shall have a profile page which includes their information. (name, surname, date of birth, nationality)
   * **1.1.3.1.2.** Users shall be able edit their interests.
 
 * **1.1.3.2. Settings**
   * **1.1.3.2.1.** Users should be able to select whether they want to take notification or not.
-  * **1.1.3.2.2.** Users should be able to configure their privacy settings.
+  * **1.1.3.2.2.** Users should be able to configure their privacy settings. System shall provide two options.
     * **1.1.3.2.2.1.** Profile details can be seen by everyone (public)
     * **1.1.3.2.2.2.** Profile details can only be seen by the followers
 
 * **1.1.3.3. Timeline _(specification needed)_**
-  * **1.1.3.3.1.** Users shall be able to share particular events.
-  * **1.1.3.3.2.** Users shall be able to post comments.
-  * **1.1.3.3.3.** Users shall be able to post photos by tagging certain events.
- 
-
+  * **1.1.3.3.1.** Users shall be able to create events by providing necessary inputs(date,description,type,tag etc).
+  * **1.1.3.3.2.** Users shall be able to see past events that they attended.
+  * **1.1.3.3.3.** Users shall be able to post comments on events which they attended.
+  * **1.1.3.3.4.** Users shall be able to share particular events.
+  * **1.1.3.3.5.** Users shall be able to post photos by tagging certain events.
+  * **1.1.3.3.6.** Users shall be able to get notifications from certain events.
 
 #### 1.1.4. Feed
   * **1.1.4.1.** Users shall come across first with the feed page when they open the web site or mobile app.
