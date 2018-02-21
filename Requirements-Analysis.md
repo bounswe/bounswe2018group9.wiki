@@ -78,6 +78,9 @@
 * **1.1.3.3. Timeline _(specification needed)_**
   * **1.1.3.3.1.** Users shall be able to share particular events.
   * **1.1.3.3.2.** Users shall be able to post comments.
+  * **1.1.3.3.3.** Users shall be able to post photos by tagging certain events.
+ 
+
 
 #### 1.1.4. Feed
   * **1.1.4.1.** Users shall come across first with the feed page when they open the web site or mobile app.
