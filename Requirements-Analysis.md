@@ -128,7 +128,7 @@ venue (location), the date, and the price of the event.
     * **1.1.7.2.1.** Application should have "Top", "Semantic", "Content", and "Location" search options. The "Top" option provides results that are mixture of the other three options based on their popularity.
 
 #### 1.1.8. Verification _(specification needed)_
-* **1.1.8.1.** Famous people,groups or cooperationse(teams,communities etc.) should be able to allow to verify their accounts.
+* **1.1.8.1.** Famous people,groups or cooperations(teams,communities etc.) should be able to allow to verify their accounts.
    
 ### 1.2. System Requirements
 
