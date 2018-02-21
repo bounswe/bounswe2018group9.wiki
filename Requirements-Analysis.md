@@ -127,6 +127,9 @@ venue (location), the date, and the price of the event.
 * **1.1.7.2.** User should be able to filter the events in a city or district.
     * **1.1.7.2.1.** Application should have "Top", "Semantic", "Content", and "Location" search options. The "Top" option provides results that are mixture of the other three options based on their popularity.
 
+#### 1.1.8. Verification _(specification needed)_
+* **1.1.8.1.** Famous people,groups or cooperation (such as team,community etc.) which have an account should be allowed to verify themselves.
+   
 ### 1.2. System Requirements
 
 #### 1.2.1. Search
