@@ -52,30 +52,26 @@
 #### 1.1.2. Authentication
 
 * **1.1.2.1. Sign Up**
-  * **1.1.2.1.1.** The users shall provide their necessary information to sign up, namely
-their name, surname, e-mail address, password, birthday.
-  * **1.1.2.1.2.** A password shall be chosen to sign up. Passwords shall be no shorter than 8 characters and include both non-numeric characters and numbers.
-  * **1.1.2.1.3.** A confirmation e-mail shall be sent to new users, they shall need to verify their accounts before they can use the functionalities.
-  * **1.1.2.1.4.** After signing up, favorite activity page should pop up and users can fill it to see relevant recommendations.
-  * **1.1.2.1.5.** Instead of providing e-mail, name, surname and birthday users shall be able to sign up via their Facebook account to provide this information.
+  * **1.1.2.1.1.** The users shall sign up by providing a unique username, e-mail address, birthday and password to the system.
+  * **1.1.2.1.2.** Users shall be able to Sign Up via their Facebook accounts.
+  * **1.1.2.1.3.** Passwords shall be no shorter than 8 characters and include both non-numeric characters and numbers.
+  * **1.1.2.1.4.** A confirmation e-mail shall be send to complete the sign up.
 
 * **1.1.2.2. Sign In**
-  * **1.1.2.2.1.** Users shall be able to sign in with email & password combination or Facebook account, whichever used in the sign up procedure.
-  * **1.1.2.2.2.** Users should be able to specify to be remembered or not to utilize automatic sign-in.
-
-* **1.1.2.3. Authentication Services**
-  * **1.1.2.3.1.** Users shall be able to reset password by using her email, _if email sign up used_.
-  * **1.1.2.3.2.** Users should be able to change her email, _if email sign up used_.
+  * **1.1.2.2.1.** Users shall enter their username and password to login to the system.
+  * **1.1.2.2.2.** Users shall have the option to Sign in via their Facebook account.
+  * **1.1.2.2.3.** System shall provide remember me option for username and password.
+  * **1.1.2.2.4.** Users shall have an option to reset their password.
 
 #### 1.1.3. Profile
 
-* **1.1.3.1. About**
-  * **1.1.3.1.1.** Users shall be able to save and edit personal information. (name, surname, date of birth, nationality)
-  * **1.1.3.1.2.** Users shall be able to save and change the activities they are interested in.
+* **1.1.3.1. Personal _(specification needed)_**
+  * **1.1.3.1.1.** Users shall have a profile which includes their information. (name, surname, date of birth, nationality)
+  * **1.1.3.1.2.** Users shall be able edit their interests.
 
 * **1.1.3.2. Settings**
   * **1.1.3.2.1.** Users should be able to select whether they want to take notification or not.
-  * **1.1.3.2.2.** Users should be able to configure their privacy settings
+  * **1.1.3.2.2.** Users should be able to configure their privacy settings.
     * **1.1.3.2.2.1.** Profile details can be seen by everyone (public)
     * **1.1.3.2.2.2.** Profile details can only be seen by the followers
 
