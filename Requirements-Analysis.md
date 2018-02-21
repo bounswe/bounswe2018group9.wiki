@@ -141,17 +141,47 @@ profiles and the event pages.
 #### 1.2.2. Recommendation 
 * **1.2.2.1.** The system shall recommend events to the users, based on the followed users, activity preferences and events attended.
 
-#### 1.2.3. Ranking
+#### 1.2.3 Ranking
 * **1.2.3.1.** The system shall provide a way for the user to see "Hot" or "Top Ranking" events.
 * **1.2.3.2.** The ranking procedure shall consider the number of attendees(number of users that have marked the event as "will attend"), votes of the event, number of views of the event, remaining time to the event.
 * **1.2.3.3.** The user should be able to filter the process. That is, the user should be able to see the top events ranked according to any non-empty subset of the parameters stated in **1.2.3.2.**
 
-#### 1.2.3. Admin Panel
+#### 1.2.4 Admin Panel
 * **1.2.3.1.** The system shall provide an admin panel for privileged rights
   * **1.2.3.1.1** Admin shall be able to delete or edit events when necessary
   * **1.2.3.1.1** Admin should be able to create roles with different rights
+#### 1.2.5 Annotations
+* Annotations shall be retrieved by the system when a page with annotaions is opened
+* Annotations shall be stored in the system
+* System shall test the annotations to assure validity.
 
+#### 1.2.6 Events
+* System shall store events attendance information
+* System shall store attendance information for passed events, either attended or not.
+* System shall store attendace information for incoming events
+    * It can be will attend
+    * It can be may attend
+    * It can be won’t attend.
+* System shall show events in a particular location. e.g in a city
 
+#### 1.2.7 Database
+* System shall store data in the database
+* System shall update data in the database
+* System should make integrity check once a week to prevent data loss.
+
+#### 1.2.7 Voting
+* System shall store voting data.
+* System shall retrieve voting data.
+* System shall track voting information of users, events and comments.
+
+#### 1.2.8 Notification
+* In profile page there shall be a part for notifications.
+* Notifications is sent under these circumstances
+    * System should send notification including incoming event information for the events which user indicates that he or she will attend.
+    * System should send notification to event owner if somebody comments on event page. 
+    * System should send notificaiton to users if somebody comments under their comment.
+* Mobile version shall send notifications to users from notifications panel.
+   
 ## 2. Nonfunctional Requirements:
 ### 2.1 Accessibility
 * **2.1.1.** The system shall be accessible on Android and web platforms.
