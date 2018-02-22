@@ -2,6 +2,8 @@
 
 **Admin**: A person who is responsible for the sustainability of the system.
 
+**Android**: Platform for mobile applications to be able to run on.
+
 **Annotation**: Explanatory content attached to an item.
 
 **Comment**:  A body of text contains user's opinions written by a registered user.
@@ -23,6 +25,10 @@
 **Interface**: The visual part of the system.
 
 **Item**: An article, an image or basically anything a user shares on the platform.
+
+**Location**: Place that events will be organized or a place around the user.
+
+**Mobile application**: A computer program designed to run on mobile phones.
 
 **Moderator**: A person who is responsible for the moderation of a group.
 
