@@ -1,42 +1,42 @@
 # **Glossary**
 
-**Community**: A number of people who share some goals, yet they have individual interests, talents, characteristics.
-
-**System**: The whole of web and Android platform on which the community interacts.
-
-**Guest**: A person who is not a member of the community but a visitor.
-
-**User**: A person who has an account on the community.
-
 **Admin**: A person who is responsible for the sustainability of the system.
 
-**Moderator**: A person who is responsible for the moderation of a group.
+**Annotation**: Explanatory content attached to an item.
+
+**Community**: A number of people who share some goals, yet they have individual interests, talents, characteristics.
+
+**Creator**: A person who creates an item or a group.
+
+**Database**: An organized collection of data.
+
+**Event**: A template that has a certain place and a specific time interval field.
 
 **Group**: A number of people who shares the same interest.
 
 **Group member**: A person who is a member of a group.
 
-**Template**: Group-specific post structure that enables specifying certain properties of an interest item.
-
-**Event**: A template that has a certain place and a specific time interval field.
-
-**Username**: A unique sequence of characters used to identify a user and allow access to the system.
-
-**Password**: A secret sequence of characters used by users to prove their right to enter the system.
-
-**Database**: An organized collection of data.
+**Guest**: A person who is not a member of the community but a visitor.
 
 **Interface**: The visual part of the system.
 
+**Item**: An article, an image or basically anything a user shares on the platform.
+
+**Moderator**: A person who is responsible for the moderation of a group.
+
+**Password**: A secret sequence of characters used by users to prove their right to enter the system.
+
 **Profile**: A number of specific information about a user.
+
+**System**: The whole of web and Android platform on which the community interacts.
 
 **Tag**: A descriptive word or phrase applied to an item.
 
-**Item**: An article, an image or basically anything a user shares on the platform.
+**Template**: Group-specific post structure that enables specifying certain properties of an interest item.
 
-**Annotation**: Explanatory content attached to an item.
+**User**: A person who has an account on the community.
 
-**Creator**: A person who creates an item or a group.
+**Username**: A unique sequence of characters used to identify a user and allow access to the system.
 
 # **Project Requirements**
 
