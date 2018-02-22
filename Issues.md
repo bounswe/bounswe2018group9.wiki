@@ -43,7 +43,7 @@ First of all, while you are trying open an issue;
 * `Type:Meeting`  A meeting about the project or the repository related part(s).
 * `Type:Question` A question about the project or the repository related part(s).
 
-## While Closing an Issue
+## How to close an Issue?
 Try to add your comments closing a issue for example**_"I am closing this issue ...................."_** then write your comment because we can reopen some issues again and again. 
 
 
