@@ -1,6 +1,6 @@
 Similar to how events build history in time, commits builds our software in time. As historians tries to understand specifics of a single event with great effort, we have all the opportunity to escape those efforts and help ourselves read our history a lot easier.
 
-## Commit Syntax
+## Syntax
 
 #### Format
 
@@ -55,4 +55,4 @@ Fixes #2310
 * Reference issues if needed as `Closes #234`, `Fixes #212`.
 * Breaking changes should be noted.
 
-## Commit Semantics
+## Semantics
