@@ -2,7 +2,7 @@ A team working towards the same goal, inevitably splits and shares the tasks req
 
 ### [Issues](https://github.com/bounswe/bounswe2018group9/wiki/Issues)
 
-* How to create a issue?
+* [How to open a issue?](https://github.com/bounswe/bounswe2018group9/wiki/Issues#how-to-open-an-issue?)
 * How to label a issue?
 * How to close a issue?
 
