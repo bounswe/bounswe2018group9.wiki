@@ -1,14 +1,5 @@
-# _**Issue Formatting**_ 
-## **Summary and Guide**
+## How to open an Issue?
 
-[GitHub Issues](https://guides.github.com/features/issues/)
-              
-[GitHub Developer Issues ](https://developer.github.com/v3/issues/)
-                     
-_**These links includes detailed format of issues.**_
-
-# **_Actopus Team Issue Usage Format_**
-## While Opening An Issues
 First of all, while you are trying open an issue;
 * Go to Issues button (head of the page behind the Code button)
 * Click the New Issue Button (it is green)
@@ -56,3 +47,8 @@ First of all, while you are trying open an issue;
 Try to add your comments closing a issue for example**_"I am closing this issue ...................."_** then write your comment because we can reopen some issues again and again. 
 
 
+## **Additional Resources**
+
+[GitHub Issues](https://guides.github.com/features/issues/)
+              
+[GitHub Developer Issues ](https://developer.github.com/v3/issues/)
