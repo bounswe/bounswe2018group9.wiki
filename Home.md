@@ -10,7 +10,7 @@ and notifications.
 ## [Project](https://github.com/bounswe/bounswe2018group9/wiki/Project)
 * [Requirements Analysis](https://github.com/bounswe/bounswe2018group9/wiki/Requirements-Analysis)
 * [Communication Plan](https://github.com/bounswe/bounswe2018group9/wiki/Communication-Plan)
-* [Customer Meeting #1](https://github.com/bounswe/bounswe2018group9/wiki/Customer-Meeting-%231)
+* [Project Plan](https://github.com/bounswe/bounswe2018group9/wiki/Project-Plan)
 
 ## [Resources](https://github.com/bounswe/bounswe2018group9/wiki/Resources)
 
