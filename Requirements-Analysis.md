@@ -4,7 +4,7 @@
 
 **Annotation**: Explanatory content attached to an item.
 
-**Comment**: Users's opinions.
+**Comment**:  A body of text contains user's opinions written by a registered user.
 
 **Community**: A number of people who share some goals, yet they have individual interests, talents, characteristics.
 
@@ -26,13 +26,15 @@
 
 **Moderator**: A person who is responsible for the moderation of a group.
 
+**Page**: A screen view of the application or web site which is exposed to the user. Contains text, media, and links for navigation within the app or web. Can be the homepage, sign-up page, profile page, concert page etc.
+
 **Password**: A secret sequence of characters used by users to prove their right to enter the system.
 
 **Profile**: A number of specific information about a user.
 
 **Rate**: User's ratings for an event.
 
-**Sign in**: egistered users login to the system via e-mail or username and password.
+**Sign in**: Registered users login to the system via e-mail or username and password.
 
 **Sign up**: Signing up with an username and password.
 
