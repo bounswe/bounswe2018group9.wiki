@@ -1,0 +1,1 @@
+When working with a team on a `Git` managed project, it’s important to make sure the team is all in agreement on how the flow of changes will be applied. A `Git Workflow` is a recipe or recommendation for how to use `Git` to accomplish work in a **consistent** and **productive** manner. Git workflows encourage users to leverage Git **effectively** and **consistently**.
