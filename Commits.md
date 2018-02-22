@@ -2,7 +2,7 @@ Similar to how events build history in time, commits builds our software in time
 
 ## Syntax
 
-#### Format
+### Format
 
 ```
 <type>(<scope>): <subject>
@@ -12,7 +12,7 @@ Similar to how events build history in time, commits builds our software in time
 <footer>
 ```
 
-#### Example
+### Example
 
 ```
 fix(middleware): ensure Range headers adhere more closely to RFC 2616
@@ -23,7 +23,7 @@ range. It is more well-tested in the wild.
 Fixes #2310
 ```
 
-#### Types
+### Types
 
 * feat (new feature for the user, not a new feature for build script)
 * fix (bug fix for the user, not a fix to a build script)
@@ -33,7 +33,7 @@ Fixes #2310
 * test (adding missing tests, refactoring tests; no production code change)
 * chore (updating grunt tasks etc; no production code change)
 
-#### Subject
+### Subject
 
 * The first line cannot be longer than 70 characters. (including type and scope)
 * The type and scope should always be lowercase as shown below. 
@@ -44,13 +44,13 @@ Fixes #2310
 * Refer files with fullname such as `README.md`
 * You can refer to issues _at the end_ such as `docs(templates): enumerate items of MEETING.md (#27)`
 
-#### Body
+### Body
 
 * The second line is always blank.
 * All other lines should be wrapped at 80 characters. 
 * Include motivation for the change and contrasts with previous behavior.
 
-#### Footer
+### Footer
 
 * Reference issues if needed as `Closes #234`, `Fixes #212`.
 * Breaking changes should be noted.
