@@ -10,7 +10,8 @@ First of all, while you are trying open an issue;
 * While you are doing this avoid opening duplicate issues. You will see a filter/search bar at the top of Issues section.
 * Write a clear and short title. 
 
-## **_Labels and Meanings_**
+## How to label an Issue?
+
 ### **Platform Labels**
 * `Platform: Documentation` This Issue represents to the Documentation parts of the project.
 * `Platform: Backend` The Issue represents to the backend parts of the project.
