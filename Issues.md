@@ -1,14 +1,11 @@
 ## How to open an Issue?
 
-First of all, while you are trying open an issue;
-* Go to Issues button (head of the page behind the Code button)
-* Click the New Issue Button (it is green)
-* Write your title (It should be clear and convenient)
-* Give details about issue and write understandable things in the description.
-* Behind title you will see Assignees,Labels,Projects and Mlestones buttons. Choose proper things.(Details are below)
-* While adding assignees do not add our costumers(@uskudarlı,@alpk,@cantunca,@mericturan)
+* Check if your issue is already opened, do not open duplicate issues!
+* Write your title clear and concise.
+* Write detailed and understandable details in the description.
+* Select appropriate assignees, labels, projects, milestones for the issue.
+* While adding assignees do not add our costumers(@uskudarlı,@alpk,@cantunca,@mericturan).
 * While you are doing this avoid opening duplicate issues. You will see a filter/search bar at the top of Issues section.
-* Write a clear and short title. 
 
 ## How to label an Issue?
 
@@ -45,8 +42,9 @@ First of all, while you are trying open an issue;
 * `Type:Question` A question about the project or the repository related part(s).
 
 ## How to close an Issue?
-Try to add your comments closing a issue for example**_"I am closing this issue ...................."_** then write your comment because we can reopen some issues again and again. 
-
+* Always close issues by giving an explanation.
+* Commenting on future considerations would be an optional good practice.
+* Summarizing the resolution of the issue would be an optional good practice.
 
 ## **Additional Resources**
 
