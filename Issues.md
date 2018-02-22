@@ -4,8 +4,6 @@
 * Write your title clear and concise.
 * Write detailed and understandable details in the description.
 * Select appropriate assignees, labels, projects, milestones for the issue.
-* While adding assignees do not add our costumers(@uskudarlı,@alpk,@cantunca,@mericturan).
-* While you are doing this avoid opening duplicate issues. You will see a filter/search bar at the top of Issues section.
 
 ## How to label an Issue?
 
