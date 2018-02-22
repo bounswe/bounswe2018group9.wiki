@@ -17,6 +17,8 @@
 * Galip Ümit Yolcu
 * Oğuz Kaan Yüksel
 
+![](https://lh3.googleusercontent.com/Eh4dZa0DCRLpdMMRZGLWY_hWM7ZlJ10Ag6MKWj2MXy5Eq7Jw_Ym5G9IgrRrHKyAqED_MGiVQ9Vnt)
+
 ## 2. Agenda
 
 * **2.1.** Discuss `Review of the Week` addition to the meeting template.
