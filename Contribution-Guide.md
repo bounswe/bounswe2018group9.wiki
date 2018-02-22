@@ -8,7 +8,7 @@ A team working towards the same goal, inevitably splits and shares the tasks req
 
 ### [Commits](https://github.com/bounswe/bounswe2018group9/wiki/Commits)
 
-* [How to format commit message?](https://github.com/bounswe/bounswe2018group9/wiki/Commits#Syntax)
+* [How to format commit message?](https://github.com/bounswe/bounswe2018group9/wiki/Commits#syntax)
 * [How to divide set of code changes into commits?](https://github.com/bounswe/bounswe2018group9/wiki/Commits#semantics)
 
 ### [Workflow](https://github.com/bounswe/bounswe2018group9/wiki/Workflow)
