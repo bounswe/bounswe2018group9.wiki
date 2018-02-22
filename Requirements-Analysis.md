@@ -4,6 +4,8 @@
 
 **Annotation**: Explanatory content attached to an item.
 
+**Comment**: Users's opinions.
+
 **Community**: A number of people who share some goals, yet they have individual interests, talents, characteristics.
 
 **Creator**: A person who creates an item or a group.
@@ -27,6 +29,12 @@
 **Password**: A secret sequence of characters used by users to prove their right to enter the system.
 
 **Profile**: A number of specific information about a user.
+
+**Rate**: User's ratings for an event.
+
+**Sign in**: egistered users login to the system via e-mail or username and password.
+
+**Sign up**: Signing up with an username and password.
 
 **System**: The whole of web and Android platform on which the community interacts.
 
