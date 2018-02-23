@@ -50,9 +50,8 @@
 
 **Rate**: User's ratings for an event.
 
-**Semantic search**: Search algorith which finds similar users and events based on the context information provided in the semantic tags.
-
-**Semantic tags**: Tags containing a subject. Example: Semantic Tag: Museum
+**Semantic search**: Search algorith which finds similar users and events based on the context information provided in the 
+tags.
 
 **Sign in**: Registered users login to the system via e-mail or username and password.
 
