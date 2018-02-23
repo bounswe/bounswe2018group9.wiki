@@ -6,6 +6,8 @@
 
 **Admin**: A person who is responsible for the sustainability of the system.
 
+**Admin panel**: The interface admin uses to interact with the system. 
+
 **Android**: Platform for mobile applications to be able to run on.
 
 **Annotation**: Explanatory content attached to an item.
