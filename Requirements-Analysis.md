@@ -6,6 +6,8 @@
 
 **Annotation**: Explanatory content attached to an item.
 
+**Attendee**: Number of users that have marked the event as "will attend".
+
 **Comment**:  A body of text contains user's opinions written by a registered user.
 
 **Community**: A number of people who share some goals, yet they have individual interests, talents, characteristics.
@@ -53,6 +55,8 @@
 **User**: A person who has an account on the community.
 
 **Username**: A unique sequence of characters used to identify a user and allow access to the system.
+
+**Vote**: Users' rating on events, users or comments. It is following for users, liking for events and comments.
 
 # **Project Requirements**
 
@@ -163,7 +167,7 @@ profiles and the event pages.
 
 #### 1.2.3 Ranking
 * **1.2.3.1.** The system shall provide a way for the user to see "Hot" or "Top Ranking" events.
-* **1.2.3.2.** The ranking procedure shall consider the number of attendees(number of users that have marked the event as "will attend"), votes of the event, number of views of the event, remaining time to the event.
+* **1.2.3.2.** The ranking procedure shall be calculated according to number of attendees, votes of an event, number of views of an event, and remaining time to an event.
 * **1.2.3.3.** The user should be able to filter the process. That is, the user should be able to see the top events ranked according to any non-empty subset of the parameters stated in **1.2.3.2.**
 
 #### 1.2.4 Admin Panel
