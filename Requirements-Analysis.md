@@ -38,8 +38,6 @@
 
 **Mobile application**: A computer program designed to run on mobile phones. In our case mobile version of our project.
 
-**Moderator**: A person who is responsible for the moderation of a group.
-
 **Page**: A screen view of the application or web site which is exposed to the user. Contains text, media, and links for navigation within the app or web. Can be the homepage, sign-up page, profile page, concert page etc.
 
 **Password**: A secret sequence of characters used by users to prove their right to enter the system.
