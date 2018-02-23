@@ -26,6 +26,8 @@
 
 **Friend request**: A prompt that user can either accept or reject requesting user. 
 
+**Google Maps API**: "The Google Maps APIs give developers several ways of embedding Google Maps into web pages or retrieving data from Google Maps, and allow for either simple use or extensive customization." Source: https://developers.google.com/maps/faq#whatis. Access time: 23.02.2018 10:42.
+
 **Group**: A number of people who shares the same interest.
 
 **Group member**: A person who is a member of a group.
