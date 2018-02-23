@@ -153,8 +153,10 @@ venue (location), the date, and the price of the event.
   * **1.1.6.4.2.** Comments should also be votable by the users.
 
 * **1.1.6.5. Annotation**
-  * **1.1.6.5.1.** Users shall be able to annotate the event information and multimedia that may have been added to an event page with explanations, questions, answers, geographical references, and links. 
-
+    * **1.1.6.5.1.** Users shall be able to annotate the event information and multimedia that may have been added to an event page.
+        * **1.1.6.5.1.1** It can be a text formatted file. and links. 
+        * **1.1.6.5.1.2** It can be geographical references which uses Google Maps API.
+        * **1.1.6.5.1.3** It can be links.
 #### 1.1.7. Searching _(specification needed)_
 * **1.1.7.1.** Users shall be able to search with _Semantic_, _Content_ and _Location_ options.
 * **1.1.7.2.** User should be able to filter the events in a city or district.
@@ -184,10 +186,13 @@ profiles and the event pages.
   * **1.2.3.1.1** Admin shall be able to delete or edit events when necessary
   * **1.2.3.1.1** Admin should be able to create roles with different rights
 #### 1.2.5 Annotations
-* **1.2.5.1** Annotations shall be retrieved by the system when a page with annotaions is opened
+* **1.2.5.1** Annotations shall be retrieved by the system when a page with annotations is opened
 * **1.2.5.2** Annotations shall be stored in the system
 * **1.2.5.3** System shall test the annotations to assure validity.
-
+    * **1.2.5.3.1** System shall allow text formatted annotation.
+    * **1.2.5.3.2** System shall allow image and a description message formatted annotation.
+    * **1.2.5.3.3** System shall geographical references using Google Map API.
+    * **1.2.5.3.4** System shall  allow links to another web pages.
 #### 1.2.6 Events
 * **1.2.6.1** System shall store events attendance information
 * **1.2.6.2** System shall store attendance information for passed events, either attended or not.
