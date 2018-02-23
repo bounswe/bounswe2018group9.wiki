@@ -175,18 +175,19 @@ venue (location), the date, and the price of the event.
 #### 1.2.1. Search
 * **1.2.1.1.** Searching process shall be done by using all the information available in the personal
 profiles and the event pages.
-* **1.2.1.2.** The application should also allow semantic search.
+* **1.2.1.2.** Search result should be sorted according to the criteria given in 1.2.3.
+* **1.2.1.3.** The application should also allow semantic search.
 
 #### 1.2.2. Recommendation 
 * **1.2.2.1.** The system shall recommend events to the users, based on the followed users, activity preferences and events attended.
 
 #### 1.2.3 Ranking
-* **1.2.3.1.** The system shall provide a way for the user to see "Hot" or "Top Ranking" events.
+* **1.2.3.1.** The system shall provide a way for the user to see "Hot", "Top Ranking" or "Trending" events.
 * **1.2.3.2.** The ranking procedure shall be calculated according to number of attendees, votes of an event, number of views of an event, and remaining time to an event.
 * **1.2.3.3.** The user should be able to filter the process. That is, the user should be able to see the top events ranked according to any non-empty subset of the parameters stated in **1.2.3.2.**
 
 #### 1.2.4 Admin Panel
-* **1.2.3.1.** The system shall provide an admin panel for privileged rights
+* **1.2.3.1.** The system shall provide an admin panel for admins with privileged rights
   * **1.2.3.1.1** Admin shall be able to delete or edit events when necessary
   * **1.2.3.1.1** Admin should be able to create roles with different rights
 #### 1.2.5 Annotations
@@ -196,7 +197,7 @@ profiles and the event pages.
     * **1.2.5.3.1** System shall allow text formatted annotation.
     * **1.2.5.3.2** System shall allow image and a description message formatted annotation.
     * **1.2.5.3.3** System shall geographical references using Google Map API.
-    * **1.2.5.3.4** System shall  allow links to another web pages.
+    * **1.2.5.3.4** System shall  allow links to other web pages.
 #### 1.2.6 Events
 * **1.2.6.1** System shall store events attendance information
 * **1.2.6.2** System shall store attendance information for passed events, either attended or not.
@@ -227,7 +228,7 @@ profiles and the event pages.
 #### 1.2.9 Notification
 * **1.2.9.1** In profile page there shall be a part for notifications.
 * **1.2.9.2** Notifications is sent under these circumstances
-     * **1.2.9.2.1** System should send notification including incoming event information for the events which user indicates that he or she will attend.
+     * **1.2.9.2.1** System should send notification including incoming event information of the events which a user has indicated that he or she will attend.
      * **1.2.9.2.2** System should send notification to event owner if somebody comments on event page. 
      * **1.2.9.2.3** System should send notification to users if somebody comments under their comment.
      * **1.2.9.2.4** System should send notification to users if somebody sends follow request to them.
