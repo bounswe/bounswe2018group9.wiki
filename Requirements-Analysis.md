@@ -50,6 +50,10 @@
 
 **Rate**: User's ratings for an event.
 
+**Semantic search**: Search algorith which finds similar users and events based on the context information provided in the semantic tags.
+
+**Semantic tags**: Tags containing a subject. Example: Semantic Tag: Museum
+
 **Sign in**: Registered users login to the system via e-mail or username and password.
 
 **Sign up**: Signing up with an username and password.
@@ -168,7 +172,7 @@ venue (location), the date, and the price of the event.
 #### 1.2.1. Search
 * **1.2.1.1.** Searching process shall be done by using all the information available in the personal
 profiles and the event pages.
-* **1.2.1.2.** The application should also allow a semantic search, which will try to find semantically similar users and events based on the context information provided in the semantic tags.
+* **1.2.1.2.** The application should also allow semantic search.
 
 #### 1.2.2. Recommendation 
 * **1.2.2.1.** The system shall recommend events to the users, based on the followed users, activity preferences and events attended.
