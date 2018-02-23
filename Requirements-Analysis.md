@@ -202,7 +202,7 @@ profiles and the event pages.
 #### 1.2.8 Voting
 * **1.2.8.1** System shall be able to store voting data.
 * **1.2.8.2** System shall be able to retrieve voting data.
-* **1.2.8.3** Followers/Follows
+* **1.2.8.3** Followers/Follows/Blocks Information
     * **1.2.8.3.1** System shall hide user information between the users if one of them blocks the other.
     * **1.2.8.3.2** System should be able to show the number followers and the number of users followed by the user.
     * **1.2.8.3.3** System should show number of followers of a user while searching.
