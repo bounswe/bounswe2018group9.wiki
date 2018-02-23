@@ -100,6 +100,7 @@ tags.
 * **1.1.3.1. Personal _(Review needed)_**
   * **1.1.3.1.1.** Users shall have a profile page which includes their information. (name, surname, date of birth, nationality)
   * **1.1.3.1.2.** Users shall be able edit their activity preferences.
+  * **1.1.3.1.3.** Users shall have the choice between showing the activities they will attend or that they have attended in their profile page.
 
 * **1.1.3.2. Settings**
   * **1.1.3.2.1.** Users should be able to select whether they want to take notification or not.
