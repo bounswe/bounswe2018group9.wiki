@@ -2,6 +2,8 @@
 
 **Activity preferences**: The choices a user made in his or her profile page about which activities he or she interests.
 
+**Account**: Interface which helps to process information individually for each person.
+
 **Admin**: A person who is responsible for the sustainability of the system.
 
 **Android**: Platform for mobile applications to be able to run on.
@@ -13,8 +15,6 @@
 **Application**: Used to mean "project" as a whole.
 
 **Comment**:  A body of text contains user's opinions written by a registered user.
-
-**Community**: A number of people who share some goals, yet they have individual interests, talents, characteristics.
 
 **Database**: An organized collection of data.
 
@@ -56,13 +56,13 @@
 
 **Sign up**: Signing up with an username and password.
 
-**System**: The whole of web and Android platform on which the community interacts.
+**System**: The whole project, including design and functionalities.
 
 **Tag**: A descriptive word or phrase applied to an item.
 
 **Template**: Group-specific post structure that enables specifying certain properties of an interest item.
 
-**User**: A person who has an account on the community.
+**User**: A person who has an account in the system.
 
 **Username**: A unique sequence of characters used to identify a user and allow access to the system.
 
