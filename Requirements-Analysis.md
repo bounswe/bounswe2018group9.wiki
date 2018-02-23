@@ -77,8 +77,9 @@ tags.
 
 #### 1.1.1. Guests
 * **1.1.1.1.** Guests shall be able to see events created by the members.
-* **1.1.1.2.** Guests shall not post any comments or create events.
-* **1.1.1.3.** Guests shall be able to search for public content. 
+* **1.1.1.2.** Guests shall not post any comments.
+* **1.1.1.3.** Guests shall not  create events.
+* **1.1.1.4.** Guests shall be able to search for public content. 
 
 #### 1.1.2. Authentication
 
