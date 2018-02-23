@@ -48,8 +48,6 @@
 
 **Public content**: Content or information in all nonprivate events and users.
 
-**Rate**: User's ratings for an event.
-
 **Semantic search**: Search algorith which finds similar users and events based on the context information provided in the 
 tags.
 
