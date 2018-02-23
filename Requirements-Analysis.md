@@ -65,7 +65,7 @@ tags.
 
 **Username**: A unique sequence of characters used to identify a user and allow access to the system.
 
-**Vote**: Users' rating on events, users or comments. To vote means to follow for users; to like or not to like for events and comments.
+**Vote**: Users' rating on events, users or comments. Rating means number of followers for users; number of likes for events and comments. Comments and events can disliked also.
 
 # **Project Requirements**
 
