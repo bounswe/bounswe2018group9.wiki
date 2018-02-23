@@ -60,7 +60,7 @@
 
 **Username**: A unique sequence of characters used to identify a user and allow access to the system.
 
-**Vote**: Users' rating on events, users or comments. To vote means to be friends for users; to like for events and comments.
+**Vote**: Users' rating on events, users or comments. To vote means to be friends for users; to like or not to like for events and comments.
 
 # **Project Requirements**
 
@@ -198,9 +198,17 @@ profiles and the event pages.
 *  **1.2.7.3** System should make integrity check once a week to prevent data loss.
 
 #### 1.2.8 Voting
-* **1.2.8.1** System shall store voting data.
-* **1.2.8.2** System shall retrieve voting data.
-* **1.2.8.3** System shall track voting information of users, events and comments.
+* **1.2.8.1** System shall be able to store voting data.
+* **1.2.8.2** System shall be able to retrieve voting data.
+* **1.2.8.3** Friends
+    * **1.2.8.3.1** System shall hide user information between the users who are not friends.
+    * **1.2.8.3.2** System should be able to show friends of a user.
+    * **1.2.8.3.3** System should show number of friends of a user while searching.
+* **1.2.8.4** Events
+    * **1.2.8.4.1** System shall sort searching results according to like numbers of the events.
+* **1.2.8.5** Comments
+    * **1.2.8.5.1** System should hide comments which are not liked by more than 10 users.
+
 
 #### 1.2.9 Notification
 * **1.2.9.1** In profile page there shall be a part for notifications.
