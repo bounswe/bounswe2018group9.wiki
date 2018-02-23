@@ -1,5 +1,7 @@
 # **Glossary**
 
+**Activity preferences**: The choices a user made in his or her profile page about which activities he or she interests.
+
 **Admin**: A person who is responsible for the sustainability of the system.
 
 **Android**: Platform for mobile applications to be able to run on.
@@ -99,7 +101,7 @@
 
 * **1.1.3.1. Personal _(Review needed)_**
   * **1.1.3.1.1.** Users shall have a profile page which includes their information. (name, surname, date of birth, nationality)
-  * **1.1.3.1.2.** Users shall be able edit their interests.
+  * **1.1.3.1.2.** Users shall be able edit their activity preferences.
 
 * **1.1.3.2. Settings**
   * **1.1.3.2.1.** Users should be able to select whether they want to take notification or not.
