@@ -242,24 +242,24 @@ profiles and the event pages.
 * **2.1.5.** The system will be accessible by native Turkish, English and French users.
 
 ### 2.2 Availability
-* **2.2.1.** The system will be available to users for 24 hours every day.(Except during maintenance or unexpected occurrence of events.)
+* **2.2.1.** The system will be available to users for 24 hours every day.(Except during maintenance or unexpected errors.)
 * **2.2.2.** The system should have a mean time to failure of at least 1 year.
 * **2.2.3.** The system shall achieve 99.5% uptime.
-* **2.2.4.** Starting of the maintenance hours, the system shall notify presents users about expected termination time of the maintenance.
-* **2.2.5.** The system is available to existing Facebook users.
+* **2.2.4.** Starting of the maintenance hours, the system shall notify present users about the expected termination time of maintenance.
+* **2.2.5.** The system should be available to existing Facebook users.
 
 ### 2.3 Reliability/Survivability
 * **2.3.1.** An update process of an item shall start all related updates again if any update fails to commit.
 * **2.3.2.** The system storage shall be checked regularly and should be increased whenever necessary in order for the system to continue storing new data without losing any of the old.
-* **2.3.3.** The system shall take regular backups of its database once in a two week.
-* **2.3.4.** The system shall produce a proper log file in any occurrence of an unexpected event for fixing and recovering purposes.
-* **2.3.5.** After each unexpected events, the system will be able to return back at least the latest database backup time.
+* **2.3.3.** The system shall take regular backups of its database every two weeks.
+* **2.3.4.** The system shall produce a proper log file in any occurrence of an unexpected error for fixing and recovering purposes.
+* **2.3.5.** After each unexpected error, the system should be able to return back at least the latest database backup time.
 * **2.3.6.** The system shall produce an occasional log file, once the 70% memory capacity threshold is exceeded.
 
 ### 2.4 Performance/Efficiency
 * **2.4.1.** The system shall respond to requests in 1 second.
 * **2.4.2.** The system should support up to 200 requests per second.
-* **2.4.3.** System restart cycle won't exceed 5 minutes.
+* **2.4.3.** System restart cycle shouldn't exceed 5 minutes.
 * **2.4.4.** Any interaction between user and interface will be last at most 3 seconds.
 * **2.4.5.** At least, %20 of the system's processing capacity will be available during peak load hours.
 * **2.4.6.** The Android client should be loaded and ready to use in at most 5 seconds.
@@ -268,11 +268,11 @@ profiles and the event pages.
 ### 2.5 Integrity
 * **2.5.1.** All numeric amounts shall be accurate to two decimal points.
 * **2.5.2.** Consistency between latest back-up and system will be checked once in a week.
-* **2.5.3.** In case of any inconsistency between incoming requests and database, the operation related to the request will be terminated, state of the database will be restored if any changes have been made. Moreover, an occasional log file will include the information about such events. 
+* **2.5.3.** In case of any inconsistency between incoming requests and database, the operation related to the request should be terminated, state of the database should be restored if any changes have been made. Moreover, an occasional log file should include the information about such events. 
 
 ### 2.6 Security
-* **2.6.1.** Users shall be forced to change their password every 1 year after signing up or latest password change.
-* **2.6.2.** After 5 unsuccessful login attempts, another try will be possible after 10 minutes has passed.
+* **2.6.1.** Users shall be forced to change their password each year after signing up or latest password change.
+* **2.6.2.** After 5 unsuccessful login attempts, another try should be possible after 10 minutes has passed.
 * **2.6.3.** The user will be notified via an e-mail about exceedance of 5 unsuccessful login attempts.
 * **2.6.4.** User shall be notified about changes of a profile, personal information and password via an e-mail.
 * **2.6.5.** The application is web-based, therefore it should have SSL certificate.
@@ -283,9 +283,9 @@ profiles and the event pages.
 
 ### 2.7 Privacy
 * **2.7.1.** The system shall guarantee the security of user data including personal information and passwords.
-* **2.7.2.** The password of user won't be viewable at any point in time. In case of password loss, the user will be provided a link which enables construct him/her to a new password.
+* **2.7.2.** The password of a user shall not be visible at any point in time. In case of password loss, the user shall be provided a link which enables construct him/her to a new password.
 * **2.7.3.** Against web bots, the system should have reCaptcha human verification tools.
-* **2.7.4.** In login page of the web and Android application, the password will not be visible unless the user chooses otherwise.
+* **2.7.4.** In login page of the web and Android application, the password shall not be visible unless the user chooses otherwise.
 
 
 ### 2.8 Database
@@ -306,4 +306,4 @@ profiles and the event pages.
 
 ### 2.11 Version
 * **2.11.1.** The application should be support XX or higher android version.
-* **2.11.2.** The application should be launched XX or higher android version
+* **2.11.2.** The application should be launched XX or higher android version.
