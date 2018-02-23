@@ -16,8 +16,6 @@
 
 **Community**: A number of people who share some goals, yet they have individual interests, talents, characteristics.
 
-**Creator**: A person who creates an item or a group.
-
 **Database**: An organized collection of data.
 
 **Event**: A template that has a certain place and a specific time interval field.
