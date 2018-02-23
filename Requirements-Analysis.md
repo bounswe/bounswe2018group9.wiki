@@ -34,7 +34,7 @@
 
 **Location**: Place that events will be organized or a place around the user.
 
-**Mobile application**: A computer program designed to run on mobile phones.
+**Mobile application**: A computer program designed to run on mobile phones. In our case mobile version of our project.
 
 **Moderator**: A person who is responsible for the moderation of a group.
 
