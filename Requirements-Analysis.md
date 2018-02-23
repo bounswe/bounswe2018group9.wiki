@@ -8,6 +8,8 @@
 
 **Attendee**: Number of users that have marked the event as "will attend".
 
+**Application**: Used to mean "project" as a whole.
+
 **Comment**:  A body of text contains user's opinions written by a registered user.
 
 **Community**: A number of people who share some goals, yet they have individual interests, talents, characteristics.
