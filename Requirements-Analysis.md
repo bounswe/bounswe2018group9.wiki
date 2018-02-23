@@ -84,7 +84,7 @@ tags.
 #### 1.1.2. Authentication
 
 * **1.1.2.1. Sign Up**
-  * **1.1.2.1.1.** The users shall sign up by providing a unique username, e-mail address, birthday and password to the system.
+  * **1.1.2.1.1.** The users shall sign up by providing a birthday, an appropriate password, an e-mail address and a unique username to the system.
   * **1.1.2.1.2.** Users shall be able to Sign Up via their Facebook accounts.
   * **1.1.2.1.3.** Passwords shall be no shorter than 8 characters and include both non-numeric characters and numbers.
   * **1.1.2.1.4.** A confirmation e-mail shall be send to complete the sign up.
