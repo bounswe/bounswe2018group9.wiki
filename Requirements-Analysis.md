@@ -14,13 +14,15 @@
 
 **Attendee**: Number of users that have marked the event as "will attend".
 
+**Attendence information**: Information of a user about attendence to an event. It can be "will attend", "may attend" or "won't attend".
+
 **Application**: Used to mean "project" as a whole.
 
 **Comment**:  A body of text contains user's opinions written by a registered user.
 
 **Database**: An organized collection of data.
 
-**Event**: A template that has a certain place and a specific time interval field.
+**Event**: An organization that has a certain place, attendance information and a specific time.
 
 **Friend request**: A prompt that user can either accept or reject requesting user. 
 
@@ -58,8 +60,6 @@ tags.
 **System**: The whole project, including design and functionalities.
 
 **Tag**: A descriptive word or phrase applied to an item.
-
-**Template**: Group-specific post structure that enables specifying certain properties of an interest item.
 
 **User**: A person who has an account in the system.
 
