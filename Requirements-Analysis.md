@@ -171,36 +171,36 @@ profiles and the event pages.
   * **1.2.3.1.1** Admin shall be able to delete or edit events when necessary
   * **1.2.3.1.1** Admin should be able to create roles with different rights
 #### 1.2.5 Annotations
-* Annotations shall be retrieved by the system when a page with annotaions is opened
-* Annotations shall be stored in the system
-* System shall test the annotations to assure validity.
+* **1.2.5.1** Annotations shall be retrieved by the system when a page with annotaions is opened
+* **1.2.5.2** Annotations shall be stored in the system
+* **1.2.5.3** System shall test the annotations to assure validity.
 
 #### 1.2.6 Events
-* System shall store events attendance information
-* System shall store attendance information for passed events, either attended or not.
-* System shall store attendace information for incoming events
-    * It can be will attend
-    * It can be may attend
-    * It can be won’t attend.
-* System shall show events in a particular location. e.g in a city
+* **1.2.6.1** System shall store events attendance information
+* **1.2.6.2** System shall store attendance information for passed events, either attended or not.
+* **1.2.6.3** System shall store attendace information for incoming events
+    * **1.2.6.3.1** It can be will attend
+    * **1.2.6.3.2** It can be may attend
+    * **1.2.6.3.3** It can be won’t attend.
+* **1.2.6.4**System shall show events in a particular location. e.g in a city
 
 #### 1.2.7 Database
-* System shall store data in the database
-* System shall update data in the database
-* System should make integrity check once a week to prevent data loss.
+*  **1.2.7.1** System shall store data in the database
+*  **1.2.7.2** System shall update data in the database
+*  **1.2.7.3** System should make integrity check once a week to prevent data loss.
 
-#### 1.2.7 Voting
-* System shall store voting data.
-* System shall retrieve voting data.
-* System shall track voting information of users, events and comments.
+#### 1.2.8 Voting
+* **1.2.8.1** System shall store voting data.
+* **1.2.8.2** System shall retrieve voting data.
+* **1.2.8.3** System shall track voting information of users, events and comments.
 
-#### 1.2.8 Notification
-* In profile page there shall be a part for notifications.
-* Notifications is sent under these circumstances
-    * System should send notification including incoming event information for the events which user indicates that he or she will attend.
-    * System should send notification to event owner if somebody comments on event page. 
-    * System should send notificaiton to users if somebody comments under their comment.
-* Mobile version shall send notifications to users from notifications panel.
+#### 1.2.9 Notification
+* **1.2.9.1** In profile page there shall be a part for notifications.
+* **1.2.9.2** Notifications is sent under these circumstances
+    **1.2.9.2.1** * System should send notification including incoming event information for the events which user indicates that he or she will attend.
+    **1.2.9.2.2** * System should send notification to event owner if somebody comments on event page. 
+    **1.2.9.2.3** * System should send notificaiton to users if somebody comments under their comment.
+*  **1.2.9.3** Mobile version shall send notifications to users from notifications panel.
    
 ## 2. Nonfunctional Requirements:
 ### 2.1 Accessibility
@@ -237,7 +237,7 @@ profiles and the event pages.
 ### 2.5 Integrity
 * **2.5.1.** All numeric amounts shall be accurate to two decimal points.
 * **2.5.2.** Consistency between latest back-up and system will be checked once in a week.
-* **2.5.3.** In case of any inconsistency between incoming requests and database, the operation related to the request will be terminated, state of the database will be restored if any changes have been made. Moreover, an occasional log file will include the information about such events.
+* **2.5.3.** In case of any inconsistency between incoming requests and database, the operation related to the request will be terminated, state of the database will be restored if any changes have been made. Moreover, an occasional log file will include the information about such events. 
 
 ### 2.6 Security
 * **2.6.1.** Users shall be forced to change their password every 1 year after signing up or latest password change.
