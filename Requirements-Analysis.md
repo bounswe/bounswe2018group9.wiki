@@ -38,7 +38,11 @@
 
 **Password**: A secret sequence of characters used by users to prove their right to enter the system.
 
+**Private content**: Either events which is specific to a group of users, or a user who doesn't want to publicise his or her information to all people. A user outside of this group cannot see event information. Users can only see their friends' private information.
+
 **Profile**: A number of specific information about a user.
+
+**Public content**: Content or information in all nonprivate events and users.
 
 **Rate**: User's ratings for an event.
 
@@ -56,7 +60,7 @@
 
 **Username**: A unique sequence of characters used to identify a user and allow access to the system.
 
-**Vote**: Users' rating on events, users or comments. To vote means to follow for users; to like for events and comments.
+**Vote**: Users' rating on events, users or comments. To vote means to be friends for users; to like for events and comments.
 
 # **Project Requirements**
 
@@ -67,7 +71,7 @@
 #### 1.1.1. Guests
 * **1.1.1.1.** Guests shall be able to see events created by the members.
 * **1.1.1.2.** Guests shall not post any comments or create events.
-* **1.1.1.3.** Guests shall be able to search for public content, meaning, other users and events in the same way as member users can do.
+* **1.1.1.3.** Guests shall be able to search for public content. 
 
 #### 1.1.2. Authentication
 
