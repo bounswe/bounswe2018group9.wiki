@@ -18,6 +18,8 @@
 
 **Event**: A template that has a certain place and a specific time interval field.
 
+**Friend request**: A prompt that user can either accept or reject requesting user. 
+
 **Group**: A number of people who shares the same interest.
 
 **Group member**: A person who is a member of a group.
@@ -38,7 +40,7 @@
 
 **Password**: A secret sequence of characters used by users to prove their right to enter the system.
 
-**Private content**: Either events which is specific to a group of users, or a user who doesn't want to publicise his or her information to all people. A user outside of this group cannot see event information. Users can only see their friends' private information.
+**Private content**: Either events which is specific to a group of users, or a user who doesn't want to publicise his or her information to all people. For events, a user outside of a private group cannot see event information. For users, they can only see a user's information if they do not block them.
 
 **Profile**: A number of specific information about a user.
 
@@ -60,7 +62,7 @@
 
 **Username**: A unique sequence of characters used to identify a user and allow access to the system.
 
-**Vote**: Users' rating on events, users or comments. To vote means to be friends for users; to like or not to like for events and comments.
+**Vote**: Users' rating on events, users or comments. To vote means to follow for users; to like or not to like for events and comments.
 
 # **Project Requirements**
 
@@ -200,10 +202,10 @@ profiles and the event pages.
 #### 1.2.8 Voting
 * **1.2.8.1** System shall be able to store voting data.
 * **1.2.8.2** System shall be able to retrieve voting data.
-* **1.2.8.3** Friends
-    * **1.2.8.3.1** System shall hide user information between the users who are not friends.
-    * **1.2.8.3.2** System should be able to show friends of a user.
-    * **1.2.8.3.3** System should show number of friends of a user while searching.
+* **1.2.8.3** Followers/Follows
+    * **1.2.8.3.1** System shall hide user information between the users if one of them blocks the other.
+    * **1.2.8.3.2** System should be able to show the number followers and the number of users followed by the user.
+    * **1.2.8.3.3** System should show number of followers of a user while searching.
 * **1.2.8.4** Events
     * **1.2.8.4.1** System shall sort searching results according to like numbers of the events.
 * **1.2.8.5** Comments
@@ -213,9 +215,10 @@ profiles and the event pages.
 #### 1.2.9 Notification
 * **1.2.9.1** In profile page there shall be a part for notifications.
 * **1.2.9.2** Notifications is sent under these circumstances
-    **1.2.9.2.1** * System should send notification including incoming event information for the events which user indicates that he or she will attend.
-    **1.2.9.2.2** * System should send notification to event owner if somebody comments on event page. 
-    **1.2.9.2.3** * System should send notificaiton to users if somebody comments under their comment.
+     * **1.2.9.2.1** System should send notification including incoming event information for the events which user indicates that he or she will attend.
+     * **1.2.9.2.2** System should send notification to event owner if somebody comments on event page. 
+     * **1.2.9.2.3** System should send notification to users if somebody comments under their comment.
+     * **1.2.9.2.4** System should send notification to users if somebody sends follow request to them.
 *  **1.2.9.3** Mobile version shall send notifications to users from notifications panel.
    
 ## 2. Nonfunctional Requirements:
