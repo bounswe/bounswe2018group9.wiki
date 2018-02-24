@@ -2,8 +2,6 @@
 
 ## Definitions
 
-**Activity preferences**: The choices a user made in his or her profile page about which activities he or she interests.
-
 * **Account**: A set of application related information individually for each person.
 
 * **Admin**: A person who is responsible for the management and sustainability of the system.
@@ -20,7 +18,7 @@
 
 * **Application**: The whole project as seen by guests,  members and users.
 
-* **Comment**: A body of text, image or links published by a user.
+* **Comment**: A body of text, image or links shared in response to a post by a user.
 
 * **Database**: An organized collection of data.
 
@@ -30,22 +28,25 @@
 
 * **Interface**: The visual part of the system.
 
-**Item**: An article, an image or basically anything a user shares on the platform.
-
 * **Location**: Place that an event will be organized or a place around the user.
 
 * **Member**: A person who is signed up to the system.
 
 * **Mobile application**: Part of the application running on mobile phones, tablets etc. 
 
-**Page**: A screen view of the application or web site which is exposed to the user. Contains text, media, and links for navigation within the app or web. Can be the homepage, sign-up page, profile page, concert page etc.
+* **Page**: A screen view of the application which is exposed to the users or guests.
 
 * **Password**: A secret sequence of characters used by users to prove their right to enter the system.
 
-**Profile**: A number of specific information about a user.
+* **Post**: A body of text, image, event or links shared by a user.
 
-**Semantic search**: Search algorith which finds similar users and events based on the context information provided in the 
-tags.
+* **Preferences**: The choices a user made about which kind of events he/she might be interested in.
+
+* **Profile**: A number of specific information about the user including all the posts shared by that user.
+
+* **Recommendation**: Suggesting to a user some events to participate or users to follow.
+
+* **Semantic search**: Search algorithm which finds similar users and events based on the context information provided in the tags.
 
 * **Sign in**: Member's process of entering the application.
 
@@ -53,13 +54,13 @@ tags.
 
 * **System**: The whole project, including design and functionalities.
 
-**Tag**: A descriptive word or phrase applied to an item.
+* **Tag**: A keyword that categorizes an event.
 
 * **User**: A person who is signed in to the system.
 
 * **Username**: A unique sequence of characters used to identify a user.
 
-**Vote**: Users' rating on events, users or comments. Rating means number of followers for users; number of likes for events and comments. Comments and events can disliked also.
+* **Vote**: Users' rating on events, other users or other users' comments. Rating means number of followers for users, number of likes for events and comments. Comments and events can also be disliked.
 
 ## Technical Terms
 
