@@ -187,7 +187,7 @@ profiles and the event pages.
 * **1.2.3.3.** The user should be able to filter the process. That is, the user should be able to see the top events ranked according to any non-empty subset of the parameters stated in **1.2.3.2.**
 
 #### 1.2.4 Admin Panel
-* **1.2.3.1.** The system shall provide an admin panel for admins with privileged rights
+* **1.2.4.1.** The system shall provide an admin panel for admins with privileged rights
   * **1.2.3.1.1** Admin shall be able to delete or edit events when necessary
   * **1.2.3.1.1** Admin should be able to create roles with different rights
 #### 1.2.5 Annotations
