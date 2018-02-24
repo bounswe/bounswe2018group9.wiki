@@ -5,7 +5,7 @@
 * Write detailed and understandable details in the description.
 * Select appropriate assignees, labels, projects, milestones for the issue.
 
-## How to label an Issue?
+## How to Label an Issue?
 
 ### **Platform Labels**
 * `Platform: Documentation` This Issue represents to the Documentation parts of the project.
@@ -39,7 +39,7 @@
 * `Type:Meeting`  A meeting about the project or the repository related part(s).
 * `Type:Question` A question about the project or the repository related part(s).
 
-## How to close an Issue?
+## How to Close an Issue?
 * Always close issues by giving an explanation.
 * Commenting on future considerations would be an optional good practice.
 * Summarizing the resolution of the issue would be an optional good practice.
