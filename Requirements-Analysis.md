@@ -67,6 +67,20 @@ tags.
 
 * [Google Maps API](https://developers.google.com/maps/)
 
+* [JSON-LD](https://json-ld.org/)
+
+* [reCaptcha](https://www.google.com/recaptcha/intro/android.html)
+
+* [SQL](https://docs.microsoft.com/en-us/sql/odbc/reference/structured-query-language-sql)
+
+* [SQL Injection](https://docs.microsoft.com/en-us/sql/relational-databases/security/sql-injection)
+
+* [SSL Certificate](https://www.globalsign.com/en/ssl-information-center/what-is-an-ssl-certificate/)
+
+* [Web Annotation Protocol](https://www.w3.org/TR/annotation-protocol/)
+
+* [XSS](https://www.owasp.org/index.php/Cross-site_Scripting_(XSS))
+
 # **Project Requirements**
 
 ## 1. Functional Requirements:
