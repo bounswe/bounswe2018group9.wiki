@@ -189,7 +189,7 @@ profiles and the event pages.
 #### 1.2.4 Admin Panel
 * **1.2.4.1.** The system shall provide an admin panel for admins with privileged rights
   * **1.2.4.1.1** Admin shall be able to delete or edit events when necessary
-  * **1.2.4.1.1** Admin should be able to create roles with different rights
+  * **1.2.4.1.2** Admin should be able to create roles with different rights
 #### 1.2.5 Annotations
 * **1.2.5.1** Annotations shall be retrieved by the system when a page with annotations is opened
 * **1.2.5.2** Annotations shall be stored in the system
