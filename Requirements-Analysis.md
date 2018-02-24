@@ -26,8 +26,6 @@
 
 **Friend request**: A prompt that user can either accept or reject requesting user. 
 
-**Google Maps API**: "The Google Maps APIs give developers several ways of embedding Google Maps into web pages or retrieving data from Google Maps, and allow for either simple use or extensive customization." Source: https://developers.google.com/maps/faq#whatis. Access time: 23.02.2018 10:42.
-
 **Group**: A number of people who shares the same interest.
 
 **Group member**: A person who is a member of a group.
@@ -39,6 +37,8 @@
 **Item**: An article, an image or basically anything a user shares on the platform.
 
 * **Location**: Place that events will be organized or a place around the user.
+
+* **Member**: A person who is signed up to the system.
 
 **Mobile application**: A computer program designed to run on mobile phones. In our case mobile version of our project.
 
@@ -63,7 +63,7 @@ tags.
 
 **Tag**: A descriptive word or phrase applied to an item.
 
-* **User**: A person who has an account in the system.
+* **User**: A person who is signed in to the system.
 
 * **Username**: A unique sequence of characters used to identify a user and allow access to the system.
 
