@@ -14,4 +14,4 @@ A team working towards the same goal, inevitably splits and shares the tasks req
 ### [Workflow](https://github.com/bounswe/bounswe2018group9/wiki/Workflow)
 
 * [Why and when I should create a branch?](https://github.com/bounswe/bounswe2018group9/wiki/Workflow#feature-branch-model)
-* [How to handle conflicts?](https://github.com/bounswe/bounswe2018group9/wiki/Workflow#rebase-merging)
+* [How to merge and handle conflicts?](https://github.com/bounswe/bounswe2018group9/wiki/Workflow#rebase-merging)
