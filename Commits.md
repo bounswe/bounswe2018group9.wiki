@@ -58,5 +58,5 @@ Fixes #2310
 ## Semantics
 
 * First of all remember that syntax style of commits devised to help you in semantics as well.
-* Try to be **modular**. For example, if you can't decide what the `type` of the commit is then you should divide it into seperate parts.
-* Make sure that every change in the commit is towards **a single goal**. Do not jumble two separate task related changes into one commit.
+* Try to be _**modular**_. For example, if you can't decide what the `type` of the commit is then you should divide it into seperate parts.
+* Make sure that every change in the commit is towards _**a single goal**_. Do not jumble two separate task related changes into one commit.
