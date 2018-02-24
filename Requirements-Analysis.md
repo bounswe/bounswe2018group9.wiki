@@ -26,10 +26,6 @@
 
 **Friend request**: A prompt that user can either accept or reject requesting user. 
 
-**Group**: A number of people who shares the same interest.
-
-**Group member**: A person who is a member of a group.
-
 * **Guest**: A person who is not signed in to the system.
 
 * **Interface**: The visual part of the system.
@@ -44,7 +40,7 @@
 
 **Page**: A screen view of the application or web site which is exposed to the user. Contains text, media, and links for navigation within the app or web. Can be the homepage, sign-up page, profile page, concert page etc.
 
-**Password**: A secret sequence of characters used by users to prove their right to enter the system.
+* **Password**: A secret sequence of characters used by users to prove their right to enter the system.
 
 **Private content**: Either events which is specific to a group of users, or a user who doesn't want to publicise his or her information to all people. For events, a user outside of a private group cannot see event information. For users, they can only see a user's information if they do not block them.
 
