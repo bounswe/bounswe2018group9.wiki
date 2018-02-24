@@ -8,4 +8,4 @@ When working with a team on a `Git` managed project, it’s important to make su
 
 ### Rebase Merging
 * Don't directly use `merge` command, **merge commits are now allowed**.
-* Rebase and then resolve conflicts in _your branch_, **changing master history is not allowed**.
+* `Rebase` and then resolve conflicts in _your branch_, **changing master history is not allowed**.
