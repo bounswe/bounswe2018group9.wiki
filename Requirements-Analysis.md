@@ -244,7 +244,7 @@ profiles and the event pages.
      * **1.2.9.2.1** System should send notification including incoming event information of the events which a user has indicated that he or she will attend.
      * **1.2.9.2.2** System should send notification to event owner if somebody comments on event page. 
      * **1.2.9.2.3** System should send notification to users if somebody comments under their comment.
-     * **1.2.9.2.4** System should send notification to users if somebody sends follow request to them.
+     * **1.2.9.2.4** System should send notification to users if somebody follows them.
 *  **1.2.9.3** Mobile version shall send notifications to users from notifications panel.
    
 ## 2. Nonfunctional Requirements:
