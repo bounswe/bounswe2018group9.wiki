@@ -18,11 +18,11 @@
 
 **Application**: Used to mean "project" as a whole.
 
-**Comment**: A body of text contains user's opinions written by a registered user.
+* **Comment**: A body of text, image or links published by a user.
 
 * **Database**: An organized collection of data.
 
-**Event**: An organization that has a certain place, attendance information and a specific time.
+* **Event**: An organization that has a certain place, attendance information and a specific time.
 
 **Friend request**: A prompt that user can either accept or reject requesting user. 
 
