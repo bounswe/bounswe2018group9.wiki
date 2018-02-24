@@ -4,27 +4,27 @@
 
 **Activity preferences**: The choices a user made in his or her profile page about which activities he or she interests.
 
-**Account**: Interface which helps to process information individually for each user.
+* **Account**: A set of application related information individually for each person.
 
 * **Admin**: A person who is responsible for the management and sustainability of the system.
 
 * **Admin panel**: The interface admin uses to interact with the system. 
 
-**Annotation**: Explanatory content attached to an item.
+* **Annotation**: Explanatory content attached to an item.
+  * Sub-item
+  * Sub-item
 
-**Attendee**: Number of users that have marked the event as "will attend".
+* **Attendee**: Number of users that have marked the event as "will attend".
 
-**Attendence information**: Information of a user about attendence to an event. It can be "will attend", "may attend" or "won't attend".
+* **Attendence information**: Information of a user about attendence to an event. It can be "will attend", "may attend", "won't attend", "attended" or "didn't attend".
 
-**Application**: Used to mean "project" as a whole.
+* **Application**: The whole project as seen by guests,  members and users.
 
 * **Comment**: A body of text, image or links published by a user.
 
 * **Database**: An organized collection of data.
 
 * **Event**: An organization that has a certain place, attendance information and a specific time.
-
-**Friend request**: A prompt that user can either accept or reject requesting user. 
 
 * **Guest**: A person who is not signed in to the system.
 
@@ -36,7 +36,7 @@
 
 * **Member**: A person who is signed up to the system.
 
-**Mobile application**: A computer program designed to run on mobile phones. In our case mobile version of our project.
+* **Mobile application**: Part of the application running on mobile phones, tablets etc. 
 
 **Page**: A screen view of the application or web site which is exposed to the user. Contains text, media, and links for navigation within the app or web. Can be the homepage, sign-up page, profile page, concert page etc.
 
@@ -51,9 +51,9 @@
 **Semantic search**: Search algorith which finds similar users and events based on the context information provided in the 
 tags.
 
-**Sign in**: Registered users login to the system via e-mail or username and password.
+* **Sign in**: Member's process of entering the application.
 
-**Sign up**: Signing up with an username and password.
+* **Sign up**: Creating an account to be a member of the application.
 
 * **System**: The whole project, including design and functionalities.
 
