@@ -9,8 +9,6 @@
 * **Admin panel**: The interface admin uses to interact with the system. 
 
 * **Annotation**: Explanatory content attached to an item.
-  * Sub-item
-  * Sub-item
 
 * **Attendee**: Number of users that have marked the event as "will attend".
 
