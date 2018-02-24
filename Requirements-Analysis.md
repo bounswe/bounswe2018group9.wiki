@@ -4,13 +4,13 @@
 
 **Account**: Interface which helps to process information individually for each person.
 
-**Admin**: A person who is responsible for the sustainability of the system.
+* **Admin**: A person who is responsible for the sustainability of the system.
 
-**Admin panel**: The interface admin uses to interact with the system. 
+* **Admin panel**: The interface admin uses to interact with the system. 
 
 **Android**: Platform for mobile applications to be able to run on.
 
-**Annotation**: Explanatory content attached to an item.
+* **Annotation**: Explanatory content attached to an item.
 
 **Attendee**: Number of users that have marked the event as "will attend".
 
@@ -20,7 +20,7 @@
 
 **Comment**:  A body of text contains user's opinions written by a registered user.
 
-**Database**: An organized collection of data.
+* **Database**: An organized collection of data.
 
 **Event**: An organization that has a certain place, attendance information and a specific time.
 
@@ -34,11 +34,11 @@
 
 **Guest**: A person who is not a member of the community but a visitor.
 
-**Interface**: The visual part of the system.
+* **Interface**: The visual part of the system.
 
 **Item**: An article, an image or basically anything a user shares on the platform.
 
-**Location**: Place that events will be organized or a place around the user.
+* **Location**: Place that events will be organized or a place around the user.
 
 **Mobile application**: A computer program designed to run on mobile phones. In our case mobile version of our project.
 
@@ -59,13 +59,13 @@ tags.
 
 **Sign up**: Signing up with an username and password.
 
-**System**: The whole project, including design and functionalities.
+* **System**: The whole project, including design and functionalities.
 
 **Tag**: A descriptive word or phrase applied to an item.
 
-**User**: A person who has an account in the system.
+* **User**: A person who has an account in the system.
 
-**Username**: A unique sequence of characters used to identify a user and allow access to the system.
+* **Username**: A unique sequence of characters used to identify a user and allow access to the system.
 
 **Vote**: Users' rating on events, users or comments. Rating means number of followers for users; number of likes for events and comments. Comments and events can disliked also.
 
