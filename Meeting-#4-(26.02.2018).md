@@ -11,8 +11,8 @@
 
 ## 2. Agenda
 
-* **2.1.** 
-* **2.2.** 
+* **2.1.** How to use ranking system? Will there be a "Trending" page. Ranking with search/recommendation?
+* **2.2.** While preparing requirements, where do we draw the line between things that are too obvious to include in the requirements? (Examples: 1.2.5.1/1.2.5.2/1.2.7.1/1.2.7.2 in the current document)
 
 
 ## 3. Discussion
