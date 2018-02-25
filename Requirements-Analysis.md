@@ -143,7 +143,7 @@ other.
 * **1.1.5.3.** Blocked users shall not be able to follow the user who blocks her/him.
 * **1.1.5.4.** Blocked users shall not be able to attend any activity organized by the blocker user.
 
-#### 1.1.6 Events _(restructure is needed)_
+#### 1.1.6 Events
 
 * **1.1.6.1. Contribution**
   * **1.1.6.1.1.** Users shall be able to create pages for already passed events.
@@ -161,8 +161,8 @@ other.
   * **1.1.6.2.2.** System shall be able to store the tag history of the user to be able to make recommendations in the future.
 
 * **1.1.6.3. Attendance**
-  * **1.1.6.3.1.** If the event is already passed, then the users should be able to mark it as attended.
-  * **1.1.6.3.2.** If not, they should be able to mark it as will attend, may attend, or won't attend.
+  * **1.1.6.3.1.** Users shall be able to mark already passed events as attended.
+  * **1.1.6.3.2.** Users shall be able to mark upcoming events as will attend, may attend or won't attend.
 
 * **1.1.6.4. Voting**
   * **1.1.6.4.1.** User shall be able to vote the events with 5 star rating system.
