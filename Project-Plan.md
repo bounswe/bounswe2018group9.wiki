@@ -1,3 +1,12 @@
+* According to your plan, where should us be in our project now? 
+    * According to the gantt chart we have prepared, we should have finished communication plan and started preparing first draft of project plan document. 
+* Where are we ?
+    * We have finished communication plan and we are about to finish first draft of project plan.
+* What is the difference? 
+    * We are at the stage where we should be. If we will able to finish first draft until 25.02.2018 23:59, we are punctual.
+* What are we planning to do to make up the difference?
+    * We are going to be fast to finish missing project plan items, such as milestones.
+
 # Milestones:
 * [Milestone #0 Initialization](https://github.com/bounswe/bounswe2018group9/wiki/Project-Plan#milestone-0-initialization)
 * [Milestone #1 Requirement Analysis](https://github.com/bounswe/bounswe2018group9/wiki/Project-Plan#milestone-1-requirement-analysis)
