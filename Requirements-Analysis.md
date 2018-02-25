@@ -206,10 +206,10 @@ profiles and the event pages.
 * **1.2.5.1** Annotations shall be retrieved by the system when a page with annotations is opened
 * **1.2.5.2** Annotations shall be stored in the system
 * **1.2.5.3** System shall test the annotations to assure validity.
-    * **1.2.5.3.1** System shall allow text formatted annotation.
-    * **1.2.5.3.2** System shall allow image and a description message formatted annotation.
-    * **1.2.5.3.3** System shall geographical references using Google Map API.
-    * **1.2.5.3.4** System shall  allow links to other web pages.
+* **1.2.5.4** System shall allow text formatted annotation.
+* **1.2.5.5** System shall allow image and a description message formatted annotation.
+* **1.2.5.6** System shall geographical references using Google Map API.
+* **1.2.5.7** System shall  allow links to other web pages.
 #### 1.2.6 Events
 * **1.2.6.1** System shall store events attendance information
 * **1.2.6.2** System shall store attendance information for passed events, either attended or not.
