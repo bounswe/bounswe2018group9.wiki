@@ -164,8 +164,9 @@ venue (location), the date, and the price of the event.
   * **1.1.6.3.2.** If not, they should be able to mark it as will attend, may attend, or won't attend.
 
 * **1.1.6.4. Voting**
-  * **1.1.6.4.1.** Both the users and the events should be able to be voted and commented on by the users.
-  * **1.1.6.4.2.** Comments should also be votable by the users.
+  * **1.1.6.4.1.** User shall be able to vote the events with 5 star rating system.
+  * **1.1.6.4.2.** Users shall be able to upvote/downvote the comments.
+  * **1.1.6.4.3.** Number of collected votes shall define the popularity of comments.
 
 * **1.1.6.5. Annotation**
     * **1.1.6.5.1.** Users shall be able to annotate the event information and multimedia that may have been added to an event page.
