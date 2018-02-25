@@ -280,7 +280,10 @@ profiles and the event pages.
 ### 2.5 Integrity
 * **2.5.1.** All numeric amounts shall be accurate to two decimal points.
 * **2.5.2.** Consistency between latest back-up and system will be checked once in a week.
-* **2.5.3.** In case of any inconsistency between incoming requests and database, the operation related to the request should be terminated, state of the database should be restored if any changes have been made. Moreover, an occasional log file should include the information about such events. 
+* **2.5.3.** In case of any inconsistency between incoming requests and database, the operation related to the request should be terminated.
+* **2.5.4.** After the termination of a request, state of the database should be restored in case of changes in databases.
+* **2.5.5.** An occasional log file should be generated once any inconsistency occurs.
+* **2.5.6.** All log files' syntax should be consistent with each other. Thereby not allowing any confusion.
 
 ### 2.6 Security
 * **2.6.1.** Users shall be forced to change their password each year after signing up or latest password change.
