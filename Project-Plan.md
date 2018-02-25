@@ -1,3 +1,9 @@
+# Milestones:
+* [Milestone #0 Initialization](https://github.com/bounswe/bounswe2018group9/wiki/Project-Plan#milestone-0-initialization)
+* [Milestone #1 Requirement Analysis](https://github.com/bounswe/bounswe2018group9/wiki/Project-Plan#milestone-1-requirement-analysis)
+* [Milestone #2 Project Planning](https://github.com/bounswe/bounswe2018group9/wiki/Project-Plan#milestone-2-project-planning)
+* [Milestone #3 Project Design](https://github.com/bounswe/bounswe2018group9/wiki/Project-Plan#milestone-3-project-design)
+
 ## Milestone #0 Initialization
 
 #### Timing: 11.02.2018 23:59
