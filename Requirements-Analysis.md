@@ -146,11 +146,12 @@ other.
 #### 1.1.6 Events _(restructure is needed)_
 
 * **1.1.6.1. Contribution**
-  * **1.1.6.1.1.** The users shall be able to create pages for both upcoming and already
-passed events.
-  * **1.1.6.1.2.** Pages shall include the information on the performing artist(s), the
-venue (location), the date, and the price of the event.
-  * **1.1.6.1.3.** The location of an event should be provided by Google Maps API.
+  * **1.1.6.1.1.** Users shall be able to create pages for already passed events.
+  * **1.1.6.1.2.** Users shall be able to create pages for future events.
+  * **1.1.6.1.3.** Users shall be able to add location, date,price and description info to the event.
+  * **1.1.6.1.4.** The location of an event should be provided by Google Maps API.
+     * **1.1.6.1.4.1** Android client of the system shall provide compatibility with Google Maps application.
+     * **1.1.6.1.4.2** Web client of the system shall embed a Map in its body.
 
 * **1.1.6.2. Tagging**
   * **1.1.6.2.1.** Users shall be able to attach a tag to the posts they created.
@@ -243,7 +244,7 @@ profiles and the event pages.
 #### 1.2.9 Notification
 * **1.2.9.1** In profile page there shall be a part for notifications.
 * **1.2.9.2** Notifications is sent under these circumstances
-     * **1.2.9.2.1** System should send notification including incoming event information of the events which a user has indicated that he or she will attend.
+     * **1.2.9.2.1** System should send notification including upcoming event information of the events which a user has indicated that he or she will attend.
      * **1.2.9.2.2** System should send notification to event owner if somebody comments on event page. 
      * **1.2.9.2.3** System should send notification to users if somebody comments under their comment.
      * **1.2.9.2.4** System should send notification to users if somebody follows them.
