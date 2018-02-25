@@ -202,6 +202,7 @@ profiles and the event pages.
 * **1.2.4.1.** The system shall provide an admin panel for admins with privileged rights
   * **1.2.4.1.1** Admin shall be able to delete or edit events when necessary
   * **1.2.4.1.2** Admin should be able to create roles with different rights
+
 #### 1.2.5 Annotations
 * **1.2.5.1** Annotations shall be retrieved by the system when a page with annotations is opened
 * **1.2.5.2** Annotations shall be stored in the system
@@ -210,14 +211,16 @@ profiles and the event pages.
 * **1.2.5.5** System shall allow image and a description message formatted annotation.
 * **1.2.5.6** System shall geographical references using Google Map API.
 * **1.2.5.7** System shall  allow links to other web pages.
+
 #### 1.2.6 Events
 * **1.2.6.1** System shall store events attendance information
 * **1.2.6.2** System shall store attendance information for passed events, either attended or not.
-* **1.2.6.3** System shall store attendace information for incoming events
-    * **1.2.6.3.1** It can be will attend
-    * **1.2.6.3.2** It can be may attend
-    * **1.2.6.3.3** It can be won’t attend.
-* **1.2.6.4**System shall show events in a particular location. e.g in a city
+* **1.2.6.3** System shall store attendance information for upcoming events.
+    * **1.2.6.3.1** It can be "will attend".
+    * **1.2.6.3.2** It can be "may attend".
+    * **1.2.6.3.3** It can be "won’t attend".
+* **1.2.6.4** System shall store attendance information for already passed events.
+    * **1.2.6.4.1** It can be "attended".
 
 #### 1.2.7 Database
 *  **1.2.7.1** System shall store data in the database
