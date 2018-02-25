@@ -5,11 +5,7 @@
 * [Communication Plan](https://github.com/bounswe/bounswe2018group9/wiki/Communication-Plan)
 * [Project Plan](https://github.com/bounswe/bounswe2018group9/wiki/Project-Plan)
 
-## Milestones
-* [Milestone #0 Initialization](https://github.com/bounswe/bounswe2018group9/wiki/Milestone-%230---Initialization)
-* [Milestone #1 Requirement Analysis](https://github.com/bounswe/bounswe2018group9/wiki/Milestone-%231---Requirement-Analysis)
-* [Milestone #2 Project Planning](https://github.com/bounswe/bounswe2018group9/wiki/Milestone-%232---Project-Planning)
-* [Milestone #3 Project Design](https://github.com/bounswe/bounswe2018group9/wiki/Milestone-%233---Project-Design)
+
 ## [Contribution Guide](https://github.com/bounswe/bounswe2018group9/wiki/Contribution-Guide)
 * [Issues](https://github.com/bounswe/bounswe2018group9/wiki/Issues)
 * [Commits](https://github.com/bounswe/bounswe2018group9/wiki/Commits)
