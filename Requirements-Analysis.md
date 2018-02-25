@@ -26,6 +26,8 @@
 
 * **Interface**: The visual part of the system.
 
+* **Localization**: Multilingual Support of the Platform
+
 * **Location**: Place that an event will be organized or a place around the user.
 
 * **Member**: A person who is signed up to the system.
