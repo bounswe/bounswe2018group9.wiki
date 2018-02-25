@@ -240,7 +240,6 @@ profiles and the event pages.
 * **1.2.8.5** Comments
     * **1.2.8.5.1** System should hide comments which are not liked by more than 10 users.
 
-
 #### 1.2.9 Notification
 * **1.2.9.1** In profile page there shall be a part for notifications.
 * **1.2.9.2** Notifications is sent under these circumstances
@@ -256,7 +255,7 @@ profiles and the event pages.
 * **2.1.2.** The system shall be compatible with popular Android devices and web browsers.
 * **2.1.3.** The web platform shall be responsive to screen sizes with various sizes.
 * **2.1.4.** The system's default theme shall be modifiable to night, day and color-blindness themes.
-* **2.1.5.** The system will be accessible by native Turkish, English and French users.
+
 
 ### 2.2 Availability
 * **2.2.1.** The system will be available to users for 24 hours every day.(Except during maintenance or unexpected errors.)
@@ -327,3 +326,6 @@ profiles and the event pages.
 ### 2.11 Version
 * **2.11.1.** The application should be support XX or higher android version.
 * **2.11.2.** The application should be launched XX or higher android version.
+
+### 2.12 Localization
+* **2.12.1.** The system will be accessible by native Turkish, English and French users.
