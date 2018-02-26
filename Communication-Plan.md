@@ -12,6 +12,7 @@
 | Team members    | Submission of project  materials                        | GitHub          | Web platform           | Every necessary moment  | Team members    |
 | Any team member | For urgent issues                                       | Phone call      | Mobile                 | Every necessary  moment | Any team member |
 | Team Members/ Customer | Customer's demands and Requirements elicitation                                       | Meeting / Piazza      | Classroom - Web Platform                 | Regularly and when necessary | Any team member |
+| Available Team Members | Reviewing the situation for the week in terms of completeness of the work| Online | Google Hangouts | Generally on Friday evenings | Any team members |
 
 ## Team Members
 
