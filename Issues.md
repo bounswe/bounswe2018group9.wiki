@@ -49,3 +49,5 @@
 [GitHub Issues](https://guides.github.com/features/issues/)
               
 [GitHub Developer Issues ](https://developer.github.com/v3/issues/)
+
+[Issue Formatting](https://help.github.com/articles/working-with-advanced-formatting/)
