@@ -32,5 +32,5 @@
    * **3.2.1** Project Libre project management tool is learned and used to create the project plan.
    * **3.2.2** Structure of the project plan is created. Plan is divided into two main pieces: 352 and 451 parts.
    * **3.2.3** Milestones are specified according to Requirements.
-* **3.3** Ranking System is discussed. Decided to use a simple ranking system.
+* **3.3** Ideas about the ranking system shared. We concluded that thinking too complex into the details of the ranking would not benefit us. Ranking system will be considered further on `Meeting #4`.
 * **3.4** Created project plan draft is shared with everyone.
