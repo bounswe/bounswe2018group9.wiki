@@ -1,6 +1,6 @@
 **Access our project plan [here](https://github.com/bounswe/bounswe2018group9/blob/planning/wiki/documents/Actopus.pdf).**
 
-
+25.02.2018: 
 * According to your plan, where should us be in our project now? 
     * According to the gantt chart we have prepared, we should have finished communication plan and started preparing first draft of project plan document. 
 * Where are we ?
@@ -22,24 +22,14 @@
 #### Objectives:
 * Introducing ourselves by organizing personal pages on wiki
 * Setting up repository
-    * Creating labels
     * Editing Readme.md to describe the project.
     * Preparing a good logo for our project.
-    * Arriving at a consensus about issue format.
-    * Arriving at a consensus about commit messages.
     * Setting up initial wiki page and adding useful information there.
-* Researching good repositories for inspiration.
-* Preparing git learning page for those who are not familiar with git system.
 * Meeting face-to-face
 #### Deliverables:
 * [Personal pages](https://github.com/bounswe/bounswe2018group9/wiki/Authors)
-* [Labels](https://github.com/bounswe/bounswe2018group9/labels)
 * [Readme](https://github.com/bounswe/bounswe2018group9/blob/master/README.md)
 * [Logo](https://raw.githubusercontent.com/bounswe/bounswe2018group9/master/wiki/images/logo.png)
-* [Issue Format](https://github.com/bounswe/bounswe2018group9/wiki/Issues)
-* [Commit Format](https://github.com/bounswe/bounswe2018group9/wiki/Commits)
-* [Learn git page](https://github.com/bounswe/bounswe2018group9/wiki/Learn-Git)
-* [Favorite Repos](https://github.com/bounswe/bounswe2018group9/wiki/Our-Favorite-Repositories)
 * [Meeting #1](https://github.com/bounswe/bounswe2018group9/wiki/Meeting-%231-(06.02.2018))
 
 ## Milestone #1 Requirement Analysis
@@ -68,12 +58,10 @@
     * Preparing a gantt chart using [Project Libre](https://www.projectlibre.com/).
 * Preparing project plan document
 * Meeting face-to-face.
-* Meeting via google hangouts.
 #### Deliverables:
 * [Project Plan](https://github.com/bounswe/bounswe2018group9/wiki/Project-Plan)
 * [Communication Plan](https://github.com/bounswe/bounswe2018group9/wiki/Communication-Plan)
 * [Meeting #3](https://github.com/bounswe/bounswe2018group9/wiki/Meeting-%233-(19.02.2018))
-* [Meeting #3.1(Hangouts)](https://github.com/bounswe/bounswe2018group9/wiki/Meeting-%233.1-(23.02.2018))
 
 ## Milestone #3 Project Design
 
