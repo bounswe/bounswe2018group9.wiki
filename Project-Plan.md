@@ -1,3 +1,6 @@
+**Access our project plan [here](https://github.com/bounswe/bounswe2018group9/blob/planning/wiki/documents/Actopus.pdf).**
+
+
 * According to your plan, where should us be in our project now? 
     * According to the gantt chart we have prepared, we should have finished communication plan and started preparing first draft of project plan document. 
 * Where are we ?
@@ -98,4 +101,3 @@
 * Use case diagram
 * Class diagram
 * Sequence diagram
-
