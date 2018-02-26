@@ -110,7 +110,7 @@
 
 #### 1.1.3. Profile
 
-* **1.1.3.1. Personal _(Review needed)_**
+* **1.1.3.1. Personal
   * **1.1.3.1.1.** Users shall have a profile page which includes their information. (name, surname, date of birth, nationality)
   * **1.1.3.1.2.** Users shall be able edit their activity preferences.
   * **1.1.3.1.3.** Users shall have the choice between showing the activities they will attend or that they have attended in their profile page.
@@ -176,13 +176,13 @@ other.
         * **1.1.6.5.1.1** Users shall be able to annotate text formatted files.
         * **1.1.6.5.1.1** Users shall be able to annotate links.
         * **1.1.6.5.1.2** Users shall be able to annotate geographical references/places.
-#### 1.1.7. Searching _(specification needed)_
+#### 1.1.7. Searching
 * **1.1.7.1.** Users shall be able to search with _Semantic_, _Content_ and _Location_ options.
 * **1.1.7.2.** User should be able to filter the events in a city or district.
     * **1.1.7.2.1.** Application should have "Top", "Semantic", "Content", and "Location" search options. The "Top" option provides results that are mixture of the other three options based on their popularity.
 * **1.1.7.3.** Users should be able to search for other users.
 
-#### 1.1.8. Verification _(specification needed)_
+#### 1.1.8. Verification
 * **1.1.8.1.** Famous people,groups or cooperations(teams,communities etc.) should be able to verify their accounts.
 
 ### 1.2. System Requirements
