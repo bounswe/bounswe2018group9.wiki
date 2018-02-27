@@ -1,4 +1,4 @@
-**Access our project plan [here](https://github.com/bounswe/bounswe2018group9/blob/planning/wiki/documents/Actopus.pdf).**
+**Access our project plan [here](https://prod.teamgantt.com/gantt/schedule/?ids=1068242&public_keys=FEDRISmQt6FI&zoom=d100&font_size=12&estimated_hours=0&assigned_resources=0&percent_complete=0&documents=0&comments=0&col_width=355&menu_view=1&resource_filter=1&name_in_bar=0&name_next_to_bar=0&resource_names=1#user=&company=&custom=&date_filter=&hide_completed=false&color_filter=&ids=1068242).**
 
 25.02.2018: 
 * According to your plan, where should us be in our project now? 
