@@ -38,7 +38,7 @@
 * **3.3.** Some changes about events are made.
   * **3.3.1.** Scope of the events decided to be restricted to only cultural activities. 
   * **3.3.2.** Events will have the option to require consent. In that case users shall have to take consent from event creators to attend the event.
-  * **3.3.1.** `If the event time changes, a notification shall be send to attenders.` requirement is decided to be added.
+  * **3.3.1.** `If the event time changes, a notification shall be send to attendees.` requirement is decided to be added.
 * **3.4.** This week's homework is discussed. (Create 3 User stories and full scenarios). There will be 3 teams for 3 personas.
   * **3.4.1.** Muhittin Çalışkan: Hardworking, asocial person who wants live a different life.
   * **3.4.2.** İremsu Türkmenoğlu: Rich, wants to be famous around her friends.
