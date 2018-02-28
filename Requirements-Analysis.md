@@ -93,6 +93,8 @@
 * **1.1.1.2.** Guests shall not post any comments.
 * **1.1.1.3.** Guests shall not  create events.
 * **1.1.1.4.** Guests shall be able to search for public content. 
+* **1.1.1.5.** Guests shall not be able to vote on anything.
+* **1.1.1.6.** Guests should see the Trending page instead of Feed page when they open the system.
 
 #### 1.1.2. Authentication
 
@@ -110,7 +112,7 @@
 
 #### 1.1.3. Profile
 
-* **1.1.3.1. Personal
+* **1.1.3.1. Personal**
   * **1.1.3.1.1.** Users shall have a profile page which includes their information. (name, surname, date of birth, nationality)
   * **1.1.3.1.2.** Users shall be able edit their activity preferences.
   * **1.1.3.1.3.** Users shall have the choice between showing the activities they will attend or that they have attended in their profile page.
