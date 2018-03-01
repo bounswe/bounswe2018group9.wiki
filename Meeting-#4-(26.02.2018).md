@@ -17,6 +17,8 @@
 * Galip Ümit Yolcu
 * Oğuz Kaan Yüksel
 
+![](https://lh3.googleusercontent.com/wR-3cCO2VpIWFfGstJadFZ3KfQ3raDmxHg6PV6qrZEW6Fz7Qq--1dC6lx6EULiqsgB23QDxKzvsG)
+
 ## 2. Agenda
 
 * **2.1.** How to use ranking system? Ranking with search/recommendation?
