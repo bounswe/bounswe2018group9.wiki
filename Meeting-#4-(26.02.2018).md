@@ -61,7 +61,7 @@
 | **4.3.** | Nazmican Çalık | Ask about database to Meriç | 02.03.2018 |
 | **4.4.** | Oğuz Kaan, Ümit, Nazmican | Create assigned user story and full scenario | 02.03.2018 |
 | **4.5.** | Özgür, Didem, İlyas | Create assigned user story and full scenario | 02.03.2018 |
-| **4.6.** | Serkan, Kemal, Yusuf, Kemal  | Create assigned user story and full scenario | 02.03.2018 |
+| **4.6.** | Serkan, Kemal, Yusuf, Gökhan  | Create assigned user story and full scenario | 02.03.2018 |
 | **4.7.** | Oğuz Kaan Yüksel | Transfer initial project plan from Project Libre to [TeamGantt](https://www.teamgantt.com/) | 02.03.2018 |
 
 ## 5. Resources
