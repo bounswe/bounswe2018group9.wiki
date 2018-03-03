@@ -5,7 +5,7 @@
 * [Communication Plan](https://github.com/bounswe/bounswe2018group9/wiki/Communication-Plan)
 * [Project Plan](https://github.com/bounswe/bounswe2018group9/wiki/Project-Plan)
 * [User Personas](https://github.com/bounswe/bounswe2018group9/wiki/User-Personas)
-* [User Scenarios](https://github.com/bounswe/bounswe2018group9/wiki/User-Scenarios)
+* [User Scenarios with Pictures](https://github.com/bounswe/bounswe2018group9/wiki/User-Scenarios)
 
 ## [Contribution Guide](https://github.com/bounswe/bounswe2018group9/wiki/Contribution-Guide)
 * [Issues](https://github.com/bounswe/bounswe2018group9/wiki/Issues)
