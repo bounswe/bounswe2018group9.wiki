@@ -11,8 +11,7 @@
 
 ## 2. Agenda
 
-* **2.1.** Goal 1
-* **2.2.** Goal 2
+* **2.1.** Organize `Git Command Manual` guide.
 
 ## 3. Discussion
 
