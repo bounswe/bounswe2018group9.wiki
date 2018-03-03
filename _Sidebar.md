@@ -1,12 +1,18 @@
 ## [Actopus Team](https://github.com/bounswe/bounswe2018group9/wiki)
 
 ## [Project](https://github.com/bounswe/bounswe2018group9/wiki/Project)
+
 **Description**
+
 * [Requirements Analysis](https://github.com/bounswe/bounswe2018group9/wiki/Requirements-Analysis)
+
 **Initial Plan**
+
 * [Communication Plan](https://github.com/bounswe/bounswe2018group9/wiki/Communication-Plan)
 * [Project Plan](https://github.com/bounswe/bounswe2018group9/wiki/Project-Plan)
+
 **Use Design**
+
 * [User Personas](https://github.com/bounswe/bounswe2018group9/wiki/User-Personas)
 * [User Scenarios (with Mockups)](https://github.com/bounswe/bounswe2018group9/wiki/User-Scenarios)
 
