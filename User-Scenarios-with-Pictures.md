@@ -1,3 +1,4 @@
+Here you can find scenario with pictures to illustrate what each user did in our app.
 # Şeyda Karagöz
  
 One day, Şeyda was sitting at their home, she was very bored and she was surfing on the internet. She has seen an advertisement which is about an application in which people share their cultural events and others can attend. The name of the application was "Actopus", she thought that this purple octopus could have long enough arms to bring interested people into Yalova. She thought in her mind: "I draw such good paintings that people can try to come to Yalova to see my paintings. By using this application, finally, I can make my dreams come true." Then she clicked that advertisement to go Actopus's website.
