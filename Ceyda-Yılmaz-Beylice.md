@@ -18,7 +18,7 @@
 - [ ] Be able to invite friends to the events (**1.1.5.**, _invite requirement is missing_)
 - [ ] Be able to display personal activity on events on profile page (**1.1.3.1.3.**, **1.1.3.3.**)
 
-## Scenario Mockup
+## Scenario
 
 You can read the _full scenario_ from [Persona](https://github.com/bounswe/bounswe2018group9/wiki/Ceyda-Yılmaz-Beylice#persona) section or below the mockups.
 
