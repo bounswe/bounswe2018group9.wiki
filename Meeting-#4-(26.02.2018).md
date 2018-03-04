@@ -66,4 +66,4 @@
 
 ## 5. Resources
 
-* **5.1.** (Xtensio)[https://app.xtensio.com]
+* **5.1.** [Xtensio](https://app.xtensio.com)
