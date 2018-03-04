@@ -21,14 +21,15 @@
 
 ## 2. Agenda
 
-* **2.1.** How to use ranking system? Ranking with search/recommendation?
-   * **2.1.1** Discuss `Trending` page.
-* **2.2.** Discuss requirement analysis detail level.
-* **2.3.** Announcement about wiki optional commit messages use.
-* **2.4.** Discuss activity vs event (i.e scope of the events created).
-   * **2.4.1** Will users can create non cultural event (i.e. football match) pages.
-* **2.5.** Discuss `User Stories` and `User Scenarios`
-
+* **2.1.** Emphasize importance of `Wiki commit messages`.
+* **2.2.** Discuss event system.
+  * **2.2.1.** Scope of the events created
+  * **2.2.2.** Participant-based `activities`
+* **2.3.** Discuss ranking system
+  * **2.3.1.** Trending page
+  * **2.3.2.** Usage of `Ranking` on search and recommendation systems
+* **2.4.** Discuss `Requirement Analysis` detail level.
+* **2.5.** Organize `User Stories & Scenarios` process.
 
 ## 3. Discussion
 
