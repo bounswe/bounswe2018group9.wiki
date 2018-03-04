@@ -162,7 +162,7 @@ other.
     * **1.1.6.2.1.1.** Some predetermined tags (i.e., rock music, musical theater) shall be provided by the system.
     * **1.1.6.2.1.2.** Users shall be able to create their own tag if they prefer.
     * **1.1.6.2.1.3.** Tags shall include genre, artists, country of origin.
-  * **1.1.6.2.2.** System shall be able to store event tags to sort sematic search results.
+  
 
 * **1.1.6.3. Attendance**
   * **1.1.6.3.1.** Users shall be able to mark already passed events as attended.
@@ -228,9 +228,10 @@ profiles and the event pages.
     * **1.2.6.4.1** It can be "attended".
 
 #### 1.2.7 Database
-*  **1.2.7.1** System shall store data in the database
-*  **1.2.7.2** System shall update data in the database
-*  **1.2.7.3** System should make integrity check once a week to prevent data loss.
+*  **1.2.7.1** System shall be able to store data in the database
+    * **1.2.7.1.1.** System shall be able to store event tags to sort sematic search results.
+*  **1.2.7.2** System shall be able to update data in the database
+*  **1.2.7.3** System should do an integrity check once a week to prevent data loss.
 
 #### 1.2.8 Voting
 * **1.2.8.1** System shall be able to store voting data.
