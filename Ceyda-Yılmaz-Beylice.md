@@ -21,3 +21,13 @@
 ## Scenario Mockup
 
 ![](https://github.com/bounswe/bounswe2018group9/blob/resources/wiki/images/android_mockup_final_gif.gif)
+
+Ceyda spends her time with her new friends from fashion society in İstanbul. They arrange meetings and have a good community. But in those meetings, Ceyda can't integrate to the new environment. Everyone speaks about art galleries, concerts, 'the new european movie that just came out' but Ceyda has trouble keeping up with the conversation.
+
+This frustrates her because she feels everyone is judging her intellectual level. She thinks they probably talk behind her back. One day she talks about this problem to an old friend of hers over the phone. Her friends tells her there is an application called 'Actopus' which could help her by showing her the newest and most popular cultural activities. Ceyda decides to give it a try. She downloads it.
+
+When she opens the app, she sees the signup page. She presses the "Connect with Facebook" option. The application asks her to select the kinds of activities she likes. She tries to remember the conversation between her friends. She chooses cinema, theatre and photography. She then sees the feed page where she sees upcoming theatre plays and movies.
+
+She notices that a movie by a famous european director is being shown in Taksim. She reads the comments and sees that everybody has liked the film, so she decides to invite her friends to this film in order to gain some respect in their eyes.
+
+Next evening, she calls her friends and they go to see the movie. They all like it. Ceyda thinks they only like it because it is a festival movie and not because they understand what the film is about, but she says nothing. After the movie, her friends thank her for inviting them to this awesome movie. Ceyda feels happy and accepted. They ask her how she heard about the movie. She tells them about the application. They ask her why she didn't tell them about it before. Then all her friends start using the application, commenting, voting events. Inviting each other to events. Soon it becomes a race. Everyone in the group tries to show off the activities they attended.
