@@ -36,4 +36,6 @@ After a week there were 10 people who are willing to attend and curious about th
 
 ![Profile Page](https://github.com/bounswe/bounswe2018group9/blob/resources/wiki/images/1%20-%20Profile%20page%20Seyda%20Karagoz.png)
 
+She creates an event from teh Actopus Event Creation Page without an effort.
+
 ![Event](https://github.com/bounswe/bounswe2018group9/blob/resources/wiki/images/Event%20Cration%20Page%20Seyda%20Karagoz.png)
