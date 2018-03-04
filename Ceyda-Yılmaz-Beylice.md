@@ -12,7 +12,7 @@
 - [ ] Be able to find _new_, _popular_, _trending_ events
 - [ ] Be able to sign in easily with `Facebook`
 - [ ] Be able to select interested event types
-- [ ] Be able to have recommendations on `hot` events
+- [ ] Be able to have recommendations on _hot_ events
 - [ ] Be able to see specific knowledge on events such as _director of the film_ or _location of the event_
 - [ ] Be able to see comments and votes on the events
 - [ ] Be able to invite friends to the events
