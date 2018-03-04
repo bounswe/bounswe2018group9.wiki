@@ -2,7 +2,7 @@
 
 * Location: Boğaziçi Northern Campus - BM, A5
 * Date: 26 February 2018
-* Time: 15:00 - 16:00
+* Time: 15:00 - 16:20
 
 ### Attendees
 
