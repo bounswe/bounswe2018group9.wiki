@@ -14,7 +14,6 @@
 #### Use Design
 
 * [User Personas & Scenarios](https://github.com/bounswe/bounswe2018group9/wiki/User-Personas-&-Scenarios)
-* [User Scenarios (with Mockups)](https://github.com/bounswe/bounswe2018group9/wiki/User-Scenarios)
 
 #### Interface Design
 
