@@ -14,4 +14,4 @@ Then, she created an event about her drawings' exhibition. She set up the date a
 
 After a week there were 10 people who are willing to attend and curious about this assertive event. Şeyda was very pleasant to see that many people in her first exhibition. People who attended her event were impressed by her talent, and because incoming people were fond of good drawings, some of them bought a few drawings from Şeyda.
 
-Here her event page 
+![](https://github.com/bounswe/bounswe2018group9/blob/resources/wiki/images/Event%20Cration%20Page%20Seyda%20Karagoz.png)
