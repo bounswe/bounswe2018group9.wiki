@@ -40,7 +40,7 @@ You can read the _full scenario_ from [Persona](https://github.com/bounswe/bouns
 
 ![](https://github.com/bounswe/bounswe2018group9/blob/resources/wiki/images/feed_android.png)
 
-* She thinks her friends may interest this event. She selects the `will attend` and go on to invite her friends.
+* She thinks her friends may like this event. She reads the comments and checks votes about the event. She selects the `will attend` and go on to invite her friends.
 
 ![](https://github.com/bounswe/bounswe2018group9/blob/resources/wiki/images/event_android.png)
 
