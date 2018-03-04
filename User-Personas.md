@@ -2,7 +2,7 @@ Every application has a specific set of users who are the targets of the applica
 
 ### [Şeyda Karagöz](https://github.com/bounswe/bounswe2018group9/wiki/Şeyda-Karagöz)
 
-Şeyda is a person who was born in Yalova. She still lives there. Her father is an official and mother is a  housewife. They have a decent budget sustaining their life. Even though Şeyda was not trained on painting,  she realized that she is quite talented at painting because everyone liked her paintings in their neighborhood. She has grown up practicing painting. Nowadays, she is looking for a media by which she can show her paintings to other people. 
+Şeyda is a person who was born in Yalova. She still lives there. Her father is an official and mother is a  housewife. They have a decent budget sustaining their life. Even though Şeyda was not trained on painting,  she realized that she is quite talented at painting because everyone liked her paintings in their neighborhood. Moreover, since she is not married, she needs money. In addition to that she is very lazy to work some job which is artless. Therefore, she has been practicing painting 10 years. Nowadays, she is looking for a media by which she can show her paintings to other people. 
 
 
 
