@@ -162,7 +162,7 @@ other.
     * **1.1.6.2.1.1.** Some predetermined tags (i.e., rock music, musical theater) shall be provided by the system.
     * **1.1.6.2.1.2.** Users shall be able to create their own tag if they prefer.
     * **1.1.6.2.1.3.** Tags shall include genre, artists, country of origin.
-  * **1.1.6.2.2.** System shall be able to store the tag history of the user to be able to make recommendations in the future.
+  * **1.1.6.2.2.** System shall be able to store event tags to sort sematic search results.
 
 * **1.1.6.3. Attendance**
   * **1.1.6.3.1.** Users shall be able to mark already passed events as attended.
