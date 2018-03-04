@@ -12,6 +12,9 @@
 ## 2. Agenda
 
 * **2.1.** Organize `Git Command Manual` guide.
+* **2.2.** Discuss `Meeting` flow.
+  * **2.2.1.** Timing
+  * **2.2.2.** Review of the last week
 
 ## 3. Discussion
 
