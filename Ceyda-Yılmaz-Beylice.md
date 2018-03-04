@@ -20,7 +20,31 @@
 
 ## Scenario Mockup
 
+You can read the _full scenario_ from [Persona](https://github.com/bounswe/bounswe2018group9/wiki/Ceyda-Yılmaz-Beylice#persona) section or below the mockups.
+
+### Mockup Animation
+
 ![](https://github.com/bounswe/bounswe2018group9/blob/resources/wiki/images/android_mockup_final_gif.gif)
+
+### Mockup Scenario (part by part)
+
+* Ceyda downloads and opens the `Actopus` app she heard from her friend. She sees the `Connect with Facebook` option and immediately clicks to sign in.
+
+![](https://github.com/bounswe/bounswe2018group9/blob/resources/wiki/images/signup_android.png)
+
+* An interest page is pop ups, she selects activities her new environment talks about.
+
+![](https://github.com/bounswe/bounswe2018group9/blob/resources/wiki/images/interest_pick_android.png)
+
+* A feed page filled with new and popular events according to the preferences of Ceyda is opened. She clicks the first event to see details.
+
+![](https://github.com/bounswe/bounswe2018group9/blob/resources/wiki/images/feed_android.png)
+
+* She thinks her friends may interest this event. She selects the `will attend` and go on to invite her friends.
+
+![](https://github.com/bounswe/bounswe2018group9/blob/resources/wiki/images/event_android.png)
+
+### Full Scenario
 
 Ceyda spends her time with her new friends from fashion society in İstanbul. They arrange meetings and have a good community. But in those meetings, Ceyda can't integrate to the new environment. Everyone speaks about art galleries, concerts, 'the new european movie that just came out' but Ceyda has trouble keeping up with the conversation.
 
