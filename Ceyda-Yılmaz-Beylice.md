@@ -17,3 +17,7 @@
 - [ ] Be able to see comments and votes on the events (**1.1.6.4.**)
 - [ ] Be able to invite friends to the events (**1.1.5.**, _invite requirement is missing_)
 - [ ] Be able to display personal activity on events on profile page (**1.1.3.1.3.**, **1.1.3.3.**)
+
+## Scenario Mockup
+
+![](https://github.com/bounswe/bounswe2018group9/blob/resources/wiki/images/android_mockup_final_gif.gif)
