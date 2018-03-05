@@ -4,13 +4,14 @@
 
 ## Story
 * As a person who wants to earn money without working hard, I can earn money from selling drawings so that I can avoid being a cleaner or a nurse.
-* As a person who is greedy, I can use Actopus so that I can be rich by selling my drawings.
-* As an ameteur artist, I can create my account in Actopus so that I can find be famous.
+* As a person who is greedy, I can use Actopus so that I can reach people easier and have drastic amount of customers, thanks to increasing internet usage.
+* As an ameteur artist, I can create my account in Actopus so that I can create my drawing collection on the web.
 * As an ameteur artist, I can find other drawings so that I can get inspired by them.
 
 ## Acceptance Criteria
 
 - [ ] Be able to add image to an event(**1.2.5.5**)
+- [ ] Be able to reach her previously uploaded events later on.(**1.2.7.1.2**)
 - [ ] Be able to select interested event types(**1.1.3.1.2.**)
 - [ ] Be able to see comments and votes on the events (**1.1.6.4.**)
 - [ ] Be able to invite friends to the events (**1.1.5.**, invite requirement is missing)
