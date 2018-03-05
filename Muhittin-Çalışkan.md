@@ -8,14 +8,18 @@ _rewrite story here to emphasize again_
 
 ## Acceptance Criteria
 
-- [ ] Criteria 1
-- [ ] Criteria 2
-- [ ] Criteria 3
+- [ ] Be able to have recommendations (**1.1.4.2.2.**, **1.2.2.**) 
+- [ ] Be able to see event attendee (**1.1.6.3.**)
+- [ ] Be able to see event locations (**1.1.6.1.3.**)
+- [ ] Be able to filter events to a specific location (**1.1.7.2.**)
 
 ## Scenario
 
 You can read the _full scenario_ from [Persona](https://github.com/bounswe/bounswe2018group9/wiki/Muhittin-Çalışkan#persona) section or below the mockups.
 
+### Mockup Scenario
+
+_will be available soon_
 
 ### Full Scenario
 
