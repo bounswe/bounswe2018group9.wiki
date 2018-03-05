@@ -56,5 +56,4 @@
 
 ## 5. Resources
 
-* **5.1.** Link 1
-* **5.2.** Link 2
+* **5.1.** (Collaborative Markdown Tool)[https://hackmd.io]
