@@ -101,4 +101,4 @@
 
 ## 5. Resources
 
-* **5.1.** (Collaborative Markdown Tool)[https://hackmd.io]
+* **5.1.** [Collaborative Markdown Tool](https://hackmd.io)
