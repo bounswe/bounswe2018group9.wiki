@@ -3,7 +3,7 @@
 ![](https://github.com/bounswe/bounswe2018group9/blob/resources/wiki/images/seyda-karagoz.png)
 
 ## Story
-* As a lazy person, I can earn money from selling drawings so that I can avoid working.
+* As a person who wants to earn money without working hard, I can earn money from selling drawings so that I can avoid being a cleaner or a nurse.
 * As a person who is greedy, I can use Actopus so that I can be rich by selling my drawings.
 * As an ameteur artist, I can create my account in Actopus so that I can find be famous.
 * As an ameteur artist, I can find other drawings so that I can get inspired by them.
