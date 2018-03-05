@@ -4,26 +4,27 @@
 
 ## Story
 * As a lazy person, I can earn money from selling drawings so that I can avoid working.
-* As a poor woman, I can use Actopus so that I can be rich by selling my drawings.
-* As an ameteur artist, I can create my account in Actopus so that I can find people who wants to attend my art exhibition.
-* As a actopus user, I can create new events so that my actual event can be seen on internet.
+* As a person who is greedy, I can use Actopus so that I can be rich by selling my drawings.
+* As an ameteur artist, I can create my account in Actopus so that I can find be famous.
 * As an ameteur artist, I can find other drawings so that I can get inspired by them.
 
 ## Acceptance Criteria
+
 - [ ] Be able to add image to an event(**1.2.5.5**)
 - [ ] Be able to select interested event types(**1.1.3.1.2.**)
 - [ ] Be able to see comments and votes on the events (**1.1.6.4.**)
 - [ ] Be able to invite friends to the events (**1.1.5.**, invite requirement is missing)
 - [ ] Be able to find related events at home page(**1.1.4.1**,**1.1.4.2.2**)
 - [ ] Be able to be followed by people(**1.1.5.1**)
-
+- [ ] Be able to view her profile page(**1.1.3.1.1**)
+- [ ] Be able to activate her account via clicking the link sent by an email(**1.1.2.1.4**)
 
 
 
 
 ## Scenario with Mockups
 
-One day, Şeyda was sitting at their home, she was very bored and she was surfing on the internet. She has seen an advertisement which is about an application in which people share their cultural events and others can attend. The name of the application was "Actopus", she thought that this purple octopus could have long enough arms to bring interested people into Yalova. She thought in her mind: "I draw such good paintings that people can try to come to Yalova to see my paintings. By using this application, finally, I can make my dreams come true." Then she clicked that advertisement to go Actopus's website.
+One day, Şeyda was at home and she was very bored, surfing on the internet. She has seen an advertisement about an application in which people share their cultural events and people can attend. She liked the name of the application,"Actopus", it was quite nice. She thought that this purple octopus could have long enough arms to bring interested people into Yalova. She thought to herself that her drawings so good that people could try to travel from various places of Turkey to Yalova and by using this application, finally, she could make my dreams come true. Then she clicked that advertisement to go Actopus's website. She found website quite easy to use. She signep up as artist_ressam and entered her email. She confirmed her account and finally she could log in.
 
 ![Sign ın](https://github.com/bounswe/bounswe2018group9/blob/resources/wiki/images/1%20-%20Home%20page%20Seyda%20Karagoz.png)
 
