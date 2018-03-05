@@ -24,7 +24,9 @@
 * **2.1.** Emphasize importance of `Wiki commit messages`.
 * **2.2.** Discuss event system.
   * **2.2.1.** Scope of the events created
-  * **2.2.2.** Participant-based `activities`
+  * **2.2.2.** Public events vs private events (can owner select who's going to participate?)
+  * **2.2.3.** Event repetition like _cinema movies_ or _art galleries_
+  * **2.2.4.** Same event with different locations
 * **2.3.** Discuss ranking system
   * **2.3.1.** Trending page
   * **2.3.2.** Usage of `Ranking` on search and recommendation systems
