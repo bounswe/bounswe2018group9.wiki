@@ -220,6 +220,7 @@ other.
 #### 1.2.7 Database
 *  **1.2.7.1** System shall be able to store data in the database
     * **1.2.7.1.1.** System shall be able to store event tags to sort sematic search results.
+    * **1.2.7.1.2** System shall be able to retrieve past event history of a user in events page.
 *  **1.2.7.2** System shall be able to update data in the database
 *  **1.2.7.3** System should do an integrity check once a week to prevent data loss.
 
