@@ -1,4 +1,4 @@
-## [Actopus Team](https://github.com/bounswe/bounswe2018group9/wiki)
+## [ :octopus: Actopus Team](https://github.com/bounswe/bounswe2018group9/wiki)
 
 ## [Project](https://github.com/bounswe/bounswe2018group9/wiki/Project)
 
