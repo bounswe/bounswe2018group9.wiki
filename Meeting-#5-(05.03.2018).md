@@ -1,20 +1,46 @@
 ## 1. Details
 
-* Location: Place
-* Date: Day Month Year
-* Time: HH::MM - HH::MM
+* Location: Boğaziçi Northern Campus - BM, A5
+* Date: 05 March 2018
+* Time: 15:10 - 16:20
 
 ### Attendees
 
-* Person 1
-* Person 2
+* Gökhan Tekel
+* Didem Öngü
+* Hamdi Özgür Akaoğlu
+* Nazmican Çalık
+* İlyas Demirkıran
+* Yusuf Kalaycı
+* Serkan Özel
+* Kemal Tulum
+* Galip Ümit Yolcu
+* Oğuz Kaan Yüksel
 
 ## 2. Agenda
 
-* **2.1.** Organize `Git Command Manual` guide.
-* **2.2.** Discuss `Meeting` flow.
-  * **2.2.1.** Timing
-  * **2.2.2.** Review of the last week
+* **2.1.** General overview of the team and the project.
+* **2.2.** Meeting overview
+  * **2.2.1.** Discuss `Status Update` add-on to meetings.
+  * **2.2.2.** Organize timing of the meetings.
+  * **2.2.3.** Review meeting documentation format.
+* **2.3.** Repository overview
+  * **2.3.1.** Organize `Git Command Manual` documentation process.
+  * **2.3.2.** Discuss `README.md` organization.
+  * **2.3.3.** Discuss `Wiki` organization.
+* **2.4.** Planning overview
+  * **2.4.1.** Review `Project Workflow`.
+  * **2.4.2.** Organize `Freezing` week.
+  * **2.4.3.** Discuss missed points on current `Project Plan`.
+* **2.5.** Requirements overview
+  * **2.5.1.** Organize `Requirements Analysis` review process.
+  * **2.5.2.** Finalize `Event System` missed requirements.
+* **2.6.** User Story & Scenario overview
+  * **2.6.1.** Organize `User Story & Scenario` review process.
+  * **2.6.2.** Organize missing scenario mockup for **User 2.**
+* **2.7.** Mockups overview
+  * **2.7.1.** Organize `Mockups` review process.
+  * **2.7.2.** Organize standalone `Mockups Page` process.
 
 ## 3. Discussion
 
