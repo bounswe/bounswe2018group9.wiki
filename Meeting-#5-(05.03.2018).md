@@ -51,8 +51,15 @@
 
 |    ID    | Who | What | Deadline |
 | :------: | :-: | :--: | :------: |
-| **4.1.** | --- | ---- | -------- |
-| **4.2.** | --- | ---- | -------- |
+| **4.1.** | **Everyone** | `Reflect & Review & Feedback` | - |
+| **4.2.** | Oğuz Kaan Yüksel | Update `Meeting` style and documentation format | 9 March 2018 - 23:59 |
+| **4.3.** | Nazmican Çalık & Oğuz Kaan Yüksel | `Git Command Manual` | 9 March 2018 - 23:59 |
+| **4.4.** | Didem Öngü & Yusuf Kalaycı | Reorganize repository | 9 March 2018 - 23:59 |
+| **4.5.** | Kemal Tulum & Galip Ümit Yolcu & Oğuz Kaan Yüksel | Review `Project Plan` | 9 March 2018 - 23:59 |
+| **4.6.** | Gökhan Tekel & Serkan Özel | Review `Requirements Analysis` | 9 March 2018 - 23:59 |
+| **4.7.** | Hamdi Özgür Akaoğlu | Review `User Stories & Scenarios` | 9 March 2018 - 23:59 |
+| **4.8.** | İlyas Demirkıran | Review `Mockups` | 9 March 2018 - 23:59 |
+
 
 ## 5. Resources
 
