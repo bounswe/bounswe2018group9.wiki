@@ -51,20 +51,23 @@
   * **3.5.1.** This page may serve guest users as a feed page since they can't pick any interests.
   * **3.5.1.** Trending events will be picked by rating system.
 * **3.6.** Project Plan is reviewed.
+  * **3.6.1.** Transfer initial project plan from Project Libre to [TeamGantt](https://www.teamgantt.com/) 
 * **3.7.** Database specifications are discussed.
 
 ## 4. Actions
 
 |    ID    | Who | What | Deadline |
 | :------: | :-: | :--: | :------: |
-| **4.1.** | Everyone | Don't forget to add messages when commiting. Default messages are not accepted. | - |
-| **4.2.** | Galip Ümit Yolcu | Correct Ranking System | 02.03.2018 |
-| **4.3.** | Nazmican Çalık | Ask about database to Meriç | 02.03.2018 |
-| **4.4.** | Oğuz Kaan, Ümit, Nazmican | Create assigned user story and full scenario | 02.03.2018 |
-| **4.5.** | Özgür, Didem, İlyas | Create assigned user story and full scenario | 02.03.2018 |
-| **4.6.** | Serkan, Kemal, Yusuf, Gökhan  | Create assigned user story and full scenario | 02.03.2018 |
-| **4.7.** | Oğuz Kaan Yüksel | Transfer initial project plan from Project Libre to [TeamGantt](https://www.teamgantt.com/) | 02.03.2018 |
+| **4.1.** | **Everyone** | Don't forget to write commit messages on `Wiki` | - |
+| **4.2.** | Galip Ümit Yolcu | Reorganize `Ranking System` | 2 March 2018 - 23:59 |
+| **4.3.** | Nazmican Çalık | Ask `Requirements Analysis` detail level to customer | 2 March 2018 - 23:59 |
+| **4.4.** | Serkan, Kemal, Yusuf, Gökhan  | `User Story & Scenario` - Team 1 | 4 March 2018 - 23:59 |
+| **4.5.** | Özgür, Didem, İlyas |  `User Story & Scenario` - Team 2 | 4 March 2018 - 23:59 |
+| **4.6.** | Oğuz Kaan Yüksel & Galip Ümit Yolcu & Nazmican Çalık | `User Story & Scenario` - Team 3 | 4 March 2018 - 23:59 |
+| **4.7.** | Oğuz Kaan Yüksel | Restructure `Project Plan` | 2 March 2018 - 23:59 |
+| **4.8.** | Nazmican Çalık & Oğuz Kaan Yüksel | Review `Project Workflow` | 28 February 2018 - 23:59 |
 
 ## 5. Resources
 
 * **5.1.** [Xtensio](https://app.xtensio.com)
+* **5.2.** [TeamGantt](https://www.teamgantt.com/)
