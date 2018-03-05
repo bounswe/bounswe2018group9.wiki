@@ -101,14 +101,12 @@
 * **1.1.2.1. Sign Up**
   * **1.1.2.1.1.** The users shall sign up by providing a birthday, an appropriate password, an e-mail address and a unique username to the system.
   * **1.1.2.1.2.** Users shall be able to Sign Up via their Facebook accounts.
-  * **1.1.2.1.3.** Passwords shall be no shorter than 8 characters and include both non-numeric characters and numbers.
-  * **1.1.2.1.4.** A confirmation e-mail shall be send to complete the sign up.
+
 
 * **1.1.2.2. Sign In**
   * **1.1.2.2.1.** Users shall enter their username and password to login to the system.
   * **1.1.2.2.2.** Users shall have the option to Sign in via their Facebook account.
-  * **1.1.2.2.3.** System shall provide remember me option for username and password.
-  * **1.1.2.2.4.** Users shall have an option to reset their password.
+  * **1.1.2.2.3.** Users shall have an option to reset their password.
 
 #### 1.1.3. Profile
 
@@ -119,9 +117,7 @@
 
 * **1.1.3.2. Settings**
   * **1.1.3.2.1.** Users should be able to select whether they want to take notification or not.
-  * **1.1.3.2.2.** Users should be able to configure their privacy settings. System shall provide two options.
-    * **1.1.3.2.2.1.** Profile details can be seen by everyone (public)
-    * **1.1.3.2.2.2.** Profile details can only be seen by the followers
+  * **1.1.3.2.2.** Users should be able to configure their privacy settings. 
 
 * **1.1.3.3. Timeline**
   * **1.1.3.3.1.** Users shall be able to create events by providing necessary inputs(date,description,type,tag etc).
@@ -133,12 +129,7 @@
 
 #### 1.1.4. Feed
   * **1.1.4.1.** Users shall come across first with the feed page when they open the web site or mobile application.
-  * **1.1.4.2.** The content of the feed shall depend on the owner account.
-    * **1.1.4.2.1** Feed shall include the approaching events created or attended by the users followed by the owner.
-    * **1.1.4.2.2** Feed should include the events that the owner might interest. (The details are under Recommendation)
-    * **1.1.4.2.3** Feed should include the events that are sponsored by verified users.(Paid advertising business model)
-  * **1.1.4.3.** Feed shall be updated whenever a new event is ready.
-  * **1.1.4.4.** Feed should shuffle its content in such a manner that the user can interact more with the application.
+  * **1.1.4.2.** Users can see recent created events in the feed section.
 
 #### 1.1.5. Communication
 * **1.1.5.1.** Users shall be able to follow and send a personal message to each
@@ -153,9 +144,7 @@ other.
   * **1.1.6.1.1.** Users shall be able to create pages for already passed events.
   * **1.1.6.1.2.** Users shall be able to create pages for future events.
   * **1.1.6.1.3.** Users shall be able to add location, date,price and description info to the event.
-  * **1.1.6.1.4.** The location of an event should be provided by Google Maps API.
-     * **1.1.6.1.4.1** Android application of the system shall provide compatibility with Google Maps application.
-     * **1.1.6.1.4.2** Web client of the system shall embed a Map in its body.
+
 
 * **1.1.6.2. Tagging**
   * **1.1.6.2.1.** Users shall be able to attach a tag to the posts they created.
@@ -171,7 +160,7 @@ other.
 * **1.1.6.4. Voting**
   * **1.1.6.4.1.** User shall be able to vote the events with 5 star rating system.
   * **1.1.6.4.2.** Users shall be able to upvote/downvote the comments.
-  * **1.1.6.4.3.** Number of collected votes shall define the popularity of comments.
+ 
 
 * **1.1.6.5. Annotation**
     * **1.1.6.5.1.** Users shall be able to annotate the event information and multimedia that may have been added to an event page. 
@@ -181,7 +170,6 @@ other.
 #### 1.1.7. Searching
 * **1.1.7.1.** Users shall be able to search with _Semantic_, _Content_ and _Location_ options.
 * **1.1.7.2.** User should be able to filter the events in a city or district.
-    * **1.1.7.2.1.** Application should have "Top", "Semantic", "Content", and "Location" search options. The "Top" option provides results that are mixture of the other three options based on their popularity.
 * **1.1.7.3.** Users should be able to search for other users.
 
 #### 1.1.8. Verification
@@ -190,10 +178,12 @@ other.
 ### 1.2. System Requirements
 
 #### 1.2.1. Search
-* **1.2.1.1.** Searching process shall be done by using all the information available in the personal
-profiles and the event pages.
-* **1.2.1.2.** Search result should be sorted according to the criteria given in 1.2.3.
-* **1.2.1.3.** The application should also allow semantic search.
+* **1.2.1.1.** System will search content based on search type
+    * **1.2.1.1.1** If semantic search is selected, system will bring related events depending on tags of events.
+    * **1.2.1.1.2** If content search is selected, system will bring exact matches in usernames and event names. 
+    * **1.2.1.1.3** If location search is selected, system will bring events which are in the location.
+    * **1.2.1.1.4** If top search is selected, System will search information that are mixture of the other three options based on their popularity.
+* **1.2.1.2.** System should sort search results according to the criteria given in 1.2.3.
 
 #### 1.2.2. Recommendation 
 * **1.2.2.1.** The system shall recommend events to the users, based on the followed users, activity preferences and events attended.
@@ -253,8 +243,23 @@ profiles and the event pages.
      * **1.2.9.2.3** System should send notification to users if somebody comments under their comment.
      * **1.2.9.2.4** System should send notification to users if somebody follows them.
 *  **1.2.9.3** Mobile version shall send notifications to users from notifications panel.
-   
+
+#### 1.2.10 Account
+* **1.2.10.1** A confirmation e-mail shall be send by system to complete the sign up.
+* **1.2.10.2** System shall provide remember me option for username and password.
+* **1.2.10.3** System hides users' information to other users if privacy activated.
+
+#### 1.2.11 Feed
+  * **1.2.11.1** Users shall come across first with the feed page when they open the web site or mobile application.
+  * **1.2.11.2** The content of the feed shall depend on the owner account.
+    * **1.2.11.2.1** Feed shall include the approaching events created or attended by the users followed by the owner.
+    * **1.2.11.2.2** Feed should include the events that the owner might interest. (The details are under Recommendation)
+    * **1.2.11.2.3** Feed should include the events that are sponsored by verified users.(Paid advertising business model)
+  * **1.2.11.3** Feed shall be updated  whenever a new event is ready.
+  * **1.2.11.4** Feed should bring new content when user presses a button in the feed page.
+
 ## 2. Nonfunctional Requirements:
+
 ### 2.1 Accessibility
 * **2.1.1.** The system shall be accessible on Android and web platforms.
 * **2.1.2.** The system shall be compatible with popular Android devices and web browsers.
@@ -268,6 +273,7 @@ profiles and the event pages.
 * **2.2.3.** The system shall achieve 99.5% uptime.
 * **2.2.4.** Starting of the maintenance hours, the system shall notify present users about the expected termination time of maintenance.
 * **2.2.5.** The system should be available to existing Facebook users.
+
 
 ### 2.3 Reliability/Survivability
 * **2.3.1.** An update process of an item shall start all related updates again if any update fails to commit.
@@ -304,12 +310,17 @@ profiles and the event pages.
 * **2.6.7.** The system shall escape any user-supplied input to prevent SQL Injection Attacks and XSS attacks.
 * **2.6.8.** Users shall be prevented to construct his/her password with well-known public pieces of information such as his name, birthday.
 * **2.6.9.** The system shall throw an inactivity timeout if no action is taken by the user for a specific time.
-
+* **2.6.10** Passwords shall not be shorter than 8 characters and include both non-numeric characters and numbers.
+ 
 ### 2.7 Privacy
 * **2.7.1.** The system shall guarantee the security of user data including personal information and passwords.
+    * **2.7.1.1** User privacy format can be in one of the two options.
+        * **2.7.1.1.1** Profile details can be seen by everyone (public)
+        * **2.7.1.1.2** Profile details can only be seen by the followers
 * **2.7.2.** The password of a user shall not be visible at any point in time. In case of password loss, the user shall be provided a link which enables construct him/her to a new password.
 * **2.7.3.** Against web bots, the system should have reCaptcha human verification tools.
 * **2.7.4.** In login page of the web and Android application, the password shall not be visible unless the user chooses otherwise.
+
 
 
 ### 2.8 Database
@@ -334,3 +345,11 @@ profiles and the event pages.
 
 ### 2.12 Localization
 * **2.12.1.** The system will be accessible by native Turkish, English and French users.
+
+### 2.13 Voting
+* **2.13.1** Number of collected votes shall define the popularity of comments.
+
+### 2.14 Location
+  * **2.14.1** The location of an event should be provided by Google Maps API.
+     * **2.14.1.1** Android application of the system shall provide compatibility with Google Maps application.
+     * **2.14.1.2** Web client of the system shall embed a Map in its body.
