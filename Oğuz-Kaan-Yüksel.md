@@ -43,3 +43,4 @@
 #### Contact
 - [GitHub](https://github.com/okyksl)
 - [Linkedin](https://www.linkedin.com/in/oğuz-kaan-yüksel-99154a14b/)
+- [Email](mailto:okyksl@gmail.com)
