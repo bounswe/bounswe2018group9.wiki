@@ -26,7 +26,7 @@ You can read the _full scenario_ from [Persona](https://github.com/bounswe/bouns
 
 ![](https://github.com/bounswe/bounswe2018group9/blob/resources/wiki/images/android_mockup_final_gif.gif)
 
-### Mockup Scenario (part by part)
+### Mockup Scenario
 
 * Ceyda downloads and opens the `Actopus` app she heard from her friend. She sees the `Connect with Facebook` option and immediately clicks to sign in.
 
