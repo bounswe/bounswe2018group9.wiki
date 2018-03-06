@@ -22,5 +22,7 @@ _We accumulated our favourite repositories here so that you can check them out!_
 As a group we adopt the phrase _"Bir elin nesi var, iki elin sesi var"_ which means _"Two heads are better than one"_. Since we have **10 heads**, we have to organize our workflow and information sharing. Thus, we regularly schedule meetings. You can checkout our [Habits](https://github.com/bounswe/bounswe2018group9/wiki/Meetings#habits), [Style](https://github.com/bounswe/bounswe2018group9/wiki/Meetings#style) and [Archive](https://github.com/bounswe/bounswe2018group9/wiki/Meetings#archive) of our meetings.
 
 ## [ :mortar_board: Authors](https://github.com/bounswe/bounswe2018group9/wiki/Authors)
+
 ![](https://lh3.googleusercontent.com/Eh4dZa0DCRLpdMMRZGLWY_hWM7ZlJ10Ag6MKWj2MXy5Eq7Jw_Ym5G9IgrRrHKyAqED_MGiVQ9Vnt)
+
 We are all Computer Engineering students at Boğaziçi University. This team is formed for the course `CmpE 352 - Fundamentals of Software Engineering`. You can check our individual profiles [here](https://github.com/bounswe/bounswe2018group9/wiki/Authors).
