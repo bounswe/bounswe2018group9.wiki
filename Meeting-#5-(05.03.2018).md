@@ -17,6 +17,8 @@
 * Galip Ümit Yolcu
 * Oğuz Kaan Yüksel
 
+![](https://lh3.googleusercontent.com/80nzs91FRjGFVj6yi6R7ia4ayfmJuT2NaPSwhf0zaOJZmc4o0vPQC0WhFoczJdVvWYWszqGsvJzy)
+
 ## 2. Agenda
 
 * **2.1.** General overview of the team and the project.
