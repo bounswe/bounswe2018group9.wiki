@@ -4,7 +4,7 @@
 
 #### Description
 
-* [Requirements Analysis](https://github.com/bounswe/bounswe2018group9/wiki/Requirements-Analysis)
+* [ :clipboard: Requirements Analysis](https://github.com/bounswe/bounswe2018group9/wiki/Requirements-Analysis)
 
 #### Initial Plan
 
@@ -20,7 +20,7 @@
 * [ :computer: Web Mockups](https://github.com/bounswe/bounswe2018group9/wiki/Web-Mockups)
 * [ :iphone: Mobile Mockups](https://github.com/bounswe/bounswe2018group9/wiki/Mobile-Mockups)
 
-## [Contribution Guide](https://github.com/bounswe/bounswe2018group9/wiki/Contribution-Guide)
+## [ :information_source: Contribution Guide](https://github.com/bounswe/bounswe2018group9/wiki/Contribution-Guide)
 * [Issues](https://github.com/bounswe/bounswe2018group9/wiki/Issues)
 * [Commits](https://github.com/bounswe/bounswe2018group9/wiki/Commits)
 * [Workflow](https://github.com/bounswe/bounswe2018group9/wiki/Workflow)
