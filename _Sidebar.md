@@ -1,6 +1,6 @@
 ## [ :octopus: Actopus Team](https://github.com/bounswe/bounswe2018group9/wiki)
 
-## [Project](https://github.com/bounswe/bounswe2018group9/wiki/Project)
+## [ :computer:	 Project](https://github.com/bounswe/bounswe2018group9/wiki/Project)
 
 #### Description
 
@@ -8,12 +8,12 @@
 
 #### Initial Plan
 
-* [Communication Plan](https://github.com/bounswe/bounswe2018group9/wiki/Communication-Plan)
-* [Project Plan](https://github.com/bounswe/bounswe2018group9/wiki/Project-Plan)
+* [ :telephone: Communication Plan](https://github.com/bounswe/bounswe2018group9/wiki/Communication-Plan)
+* [ :bar_chart: Project Plan](https://github.com/bounswe/bounswe2018group9/wiki/Project-Plan)
 
 #### Use Design
 
-* [User Personas & Scenarios](https://github.com/bounswe/bounswe2018group9/wiki/User-Personas-&-Scenarios)
+* [ :girl: User Personas & Scenarios](https://github.com/bounswe/bounswe2018group9/wiki/User-Personas-&-Scenarios)
 
 #### Interface Design
 
