@@ -17,19 +17,19 @@
 
 #### Interface Design
 
-* [Web Mockups](https://github.com/bounswe/bounswe2018group9/wiki/Web-Mockups)
-* [Mobile Mockups](https://github.com/bounswe/bounswe2018group9/wiki/Mobile-Mockups)
+* [ :computer: Web Mockups](https://github.com/bounswe/bounswe2018group9/wiki/Web-Mockups)
+* [ :iphone: Mobile Mockups](https://github.com/bounswe/bounswe2018group9/wiki/Mobile-Mockups)
 
 ## [Contribution Guide](https://github.com/bounswe/bounswe2018group9/wiki/Contribution-Guide)
 * [Issues](https://github.com/bounswe/bounswe2018group9/wiki/Issues)
 * [Commits](https://github.com/bounswe/bounswe2018group9/wiki/Commits)
 * [Workflow](https://github.com/bounswe/bounswe2018group9/wiki/Workflow)
 
-## [Resources](https://github.com/bounswe/bounswe2018group9/wiki/Resources)
+## [ :books: Resources](https://github.com/bounswe/bounswe2018group9/wiki/Resources)
 * [Learn Git](https://github.com/bounswe/bounswe2018group9/wiki/Learn-Git)
 * [Our Favourite Repositories](https://github.com/bounswe/bounswe2018group9/wiki/Our-Favorite-Repositories)
 
-## [Meetings](https://github.com/bounswe/bounswe2018group9/wiki/Meetings)
+## [ :two_men_holding_hands:	 Meetings](https://github.com/bounswe/bounswe2018group9/wiki/Meetings)
 
 ### Regular Meetings
 * [Meeting #1 (06.02.2018)](https://github.com/bounswe/bounswe2018group9/wiki/Meeting-%231-(06.02.2018))
@@ -42,7 +42,7 @@
 ### Customer Meetings
 * [Customer Meeting #1 (15.02.2018)](https://github.com/bounswe/bounswe2018group9/wiki/Customer-Meeting-%231-(15.02.2018))
 
-## [Authors](https://github.com/bounswe/bounswe2018group9/wiki/Authors)
+## [ :mortar_board: Authors](https://github.com/bounswe/bounswe2018group9/wiki/Authors)
 * [Gökhan Tekel](https://github.com/bounswe/bounswe2018group9/wiki/Gökhan-Tekel)
 * [Didem Öngü](https://github.com/bounswe/bounswe2018group9/wiki/Didem-Öngü)
 * [Hamdi Özgür Akaoğlu](https://github.com/bounswe/bounswe2018group9/wiki/Hamdi-Özgür-Akaoğlu)
