@@ -84,12 +84,17 @@
 
 # **Project Requirements**
 
-<details>
+<ol>
+  <li><details>
 
-<summary>1. Functional Requirements:</h2></summary>
+<summary>Functional Requirements
+</summary>
 
 <details>
 <summary>1.1. User Requirements</summary>
+
+
+
 
 #### 1.1.1. Guests
 * **1.1.1.1.** Guests shall be able to see events created by the members.
@@ -273,9 +278,9 @@ other.
 
 
 </details>
-
-<details>
-<summary>2. Nonfunctional Requirements</summary>
+</li>
+  <li><details>
+<summary>Nonfunctional Requirements</summary>
 
 ### 2.1 Accessibility
 * **2.1.1.** The system shall be accessible on Android and web platforms.
@@ -372,5 +377,9 @@ other.
      * **2.14.1.2** Web client of the system shall embed a Map in its body.
 
 </details>
+
+
+</li>
+</ol>
 
 
