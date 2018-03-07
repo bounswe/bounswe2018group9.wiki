@@ -84,9 +84,12 @@
 
 # **Project Requirements**
 
-## 1. Functional Requirements:
+<details>
 
-### 1.1. User Requirements:
+<summary>1. Functional Requirements:</h2></summary>
+
+<details>
+<summary>1.1. User Requirements</summary>
 
 #### 1.1.1. Guests
 * **1.1.1.1.** Guests shall be able to see events created by the members.
@@ -175,7 +178,11 @@ other.
 #### 1.1.8. Verification
 * **1.1.8.1.** Famous people,groups or cooperations(teams,communities etc.) should be able to verify their accounts.
 
-### 1.2. System Requirements
+</details>
+
+
+<details>
+<summary>1.2. System Requirements</summary>
 
 #### 1.2.1. Search
 * **1.2.1.1.** System will search content based on search type
@@ -259,7 +266,16 @@ other.
   * **1.2.11.3** Feed shall be updated  whenever a new event is ready.
   * **1.2.11.4** Feed should bring new content when user presses a button in the feed page.
 
-## 2. Nonfunctional Requirements:
+</details>
+
+
+
+
+
+</details>
+
+<details>
+<summary>2. Nonfunctional Requirements</summary>
 
 ### 2.1 Accessibility
 * **2.1.1.** The system shall be accessible on Android and web platforms.
@@ -354,3 +370,7 @@ other.
   * **2.14.1** The location of an event should be provided by Google Maps API.
      * **2.14.1.1** Android application of the system shall provide compatibility with Google Maps application.
      * **2.14.1.2** Web client of the system shall embed a Map in its body.
+
+</details>
+
+
