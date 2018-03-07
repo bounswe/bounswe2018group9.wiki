@@ -1,4 +1,4 @@
-## [ :octopus: Actopus Team](https://github.com/bounswe/bounswe2018group9/wiki)
+## [ :octopus: Actopus Team :copyright: ](https://github.com/bounswe/bounswe2018group9/wiki)
 
 ## [ :computer:	 Project](https://github.com/bounswe/bounswe2018group9/wiki/Project)
 
@@ -15,10 +15,10 @@
 
 * [ User Personas & Scenarios](https://github.com/bounswe/bounswe2018group9/wiki/User-Personas-&-Scenarios)
 
-#### Interface Design
+####  :file_folder: Interface Design
 
-* [ :computer: Web Mockups](https://github.com/bounswe/bounswe2018group9/wiki/Web-Mockups)
-* [ :iphone: Mobile Mockups](https://github.com/bounswe/bounswe2018group9/wiki/Mobile-Mockups)
+* [ Web Mockups](https://github.com/bounswe/bounswe2018group9/wiki/Web-Mockups)
+* [ Mobile Mockups](https://github.com/bounswe/bounswe2018group9/wiki/Mobile-Mockups)
 
 ## [ :information_source: Contribution Guide](https://github.com/bounswe/bounswe2018group9/wiki/Contribution-Guide)
 * [Issues](https://github.com/bounswe/bounswe2018group9/wiki/Issues)
