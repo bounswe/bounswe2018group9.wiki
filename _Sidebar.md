@@ -6,10 +6,10 @@
 
 * [ :clipboard: Requirements Analysis](https://github.com/bounswe/bounswe2018group9/wiki/Requirements-Analysis)
 
-#### Initial Plan
+####  :bar_chart: Initial Plan
 
-* [ :telephone: Communication Plan](https://github.com/bounswe/bounswe2018group9/wiki/Communication-Plan)
-* [ :bar_chart: Project Plan](https://github.com/bounswe/bounswe2018group9/wiki/Project-Plan)
+* [ Communication Plan](https://github.com/bounswe/bounswe2018group9/wiki/Communication-Plan)
+* [ Project Plan](https://github.com/bounswe/bounswe2018group9/wiki/Project-Plan)
 
 #### Use Design
 
