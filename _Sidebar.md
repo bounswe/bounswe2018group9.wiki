@@ -2,18 +2,18 @@
 
 ## [ :computer:	 Project](https://github.com/bounswe/bounswe2018group9/wiki/Project)
 
-#### Description
+#### :clipboard: Description
 
-* [ :clipboard: Requirements Analysis](https://github.com/bounswe/bounswe2018group9/wiki/Requirements-Analysis)
+* [ Requirements Analysis](https://github.com/bounswe/bounswe2018group9/wiki/Requirements-Analysis)
 
 ####  :bar_chart: Initial Plan
 
 * [ Communication Plan](https://github.com/bounswe/bounswe2018group9/wiki/Communication-Plan)
 * [ Project Plan](https://github.com/bounswe/bounswe2018group9/wiki/Project-Plan)
 
-#### Use Design
+#### :girl: Use Design
 
-* [ :girl: User Personas & Scenarios](https://github.com/bounswe/bounswe2018group9/wiki/User-Personas-&-Scenarios)
+* [ User Personas & Scenarios](https://github.com/bounswe/bounswe2018group9/wiki/User-Personas-&-Scenarios)
 
 #### Interface Design
 
