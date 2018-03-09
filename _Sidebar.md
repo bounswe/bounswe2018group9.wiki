@@ -16,7 +16,7 @@
 * [ User Personas & Scenarios](https://github.com/bounswe/bounswe2018group9/wiki/User-Personas-&-Scenarios)
 
 ####  :file_folder: Interface Design
-
+* [Mockups(Both)](https://github.com/bounswe/bounswe2018group9/wiki/Mockups(Both))
 * [ Web Mockups](https://github.com/bounswe/bounswe2018group9/wiki/Web-Mockups)
 * [ Mobile Mockups](https://github.com/bounswe/bounswe2018group9/wiki/Mobile-Mockups)
 
