@@ -3,10 +3,10 @@
 ![](https://github.com/bounswe/bounswe2018group9/blob/resources/wiki/images/seyda-karagoz.png)
 
 ## Story
-* As a person who wants to earn money without working hard, I can earn money from selling drawings so that I can avoid being a cleaner or a nurse.
-* As a person who is greedy, I can use Actopus so that I can reach people easier and have drastic amount of customers, thanks to increasing internet usage.
-* As an ameteur artist, I can create my account in Actopus so that I can create my drawing collection on the web.
-* As an ameteur artist, I can find other drawings so that I can get inspired by them.
+* As a person who wants to earn money without working hard, I want to earn money from selling drawings so that I can avoid being a cleaner or a nurse.
+* As a person who is greedy, I want to make use of the increasing internet usage so that I can reach people easier and have drastic amount of customers.
+* As an amateur artist, I want to create my drawing collection on the web so that I can present them to the public.
+* As an amateur artist, I want to find other drawings so that I can get inspired by them.
 
 ## Acceptance Criteria
 
