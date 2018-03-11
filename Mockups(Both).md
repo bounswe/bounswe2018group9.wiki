@@ -21,3 +21,6 @@
 
 ![](https://github.com/bounswe/bounswe2018group9/blob/resources/wiki/images/settings_android.png)
 
+![](https://github.com/bounswe/bounswe2018group9/blob/resources/wiki/images/signup.png)
+![](https://github.com/bounswe/bounswe2018group9/blob/resources/wiki/images/muhittin_recommendations.png)
+![](https://github.com/bounswe/bounswe2018group9/blob/resources/wiki/images/muhittin_location.png)
