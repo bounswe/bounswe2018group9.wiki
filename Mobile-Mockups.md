@@ -6,4 +6,6 @@
 
 ![](https://github.com/bounswe/bounswe2018group9/blob/resources/wiki/images/feed_android.png)
 
-![](https://github.com/bounswe/bounswe2018group9/blob/resources/wiki/images/event_android.png)
+![](https://github.com/bounswe/bounswe2018group9/blob/resources/wiki/images/event_details_android.png)
+
+![](https://github.com/bounswe/bounswe2018group9/blob/resources/wiki/images/settings_android.png)
