@@ -161,8 +161,7 @@ other.
   
 
 * **1.1.6.3. Attendance**
-  * **1.1.6.3.1.** Users shall be able to mark already passed events as attended.
-  * **1.1.6.3.2.** Users shall be able to mark upcoming events as will attend, may attend or won't attend.
+  * **1.1.6.3.1.** Users shall be able to mark upcoming events as will attend, may attend or won't attend.
 
 * **1.1.6.4. Voting**
   * **1.1.6.4.1.** User shall be able to vote the events with 5 star rating system.
