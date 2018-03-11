@@ -1,4 +1,4 @@
-# Git and GitHub
+# Detailed Info About Git and Github
 A programmer creates programs. The process of creation is not a one-step process. That is, having a complete and correctly working program needs more steps. You'll try to keep track of your changes to your program. When you reach a point where your program correctly runs but it is not complete, at that point you will have a copy of the things that you did until this point. In that case, you will have versions of your program. You will work on the newly-created duplicate of your program. And if you like it, you will continue with it. However, those are  the things that you do manually and it gets complicated if you work on a big project.
 
 
@@ -52,16 +52,7 @@ GitHub allows you to look back on code you wrote in the past. You’re able to l
 
 GitHub is a great way to get noticed — Show off your code and your projects! Especially if you’re a self taught developer, GitHub provides you a way to prove to recruiters and companies that you can program.
 
-**7. You’re gonna need it anyway**
-
-Companies and Technologies around the world use Git: Amazon, Facebook, LinkedIn, Yahoo, Microsoft, Netflix, Rails, Android, Linux and Zendesk — just to name a few. Learn Git and become more hire-able. 
-
 ***
-
-# How to learn Git and GitHub?
-
-There are some courses that can be freely taken. Links of some of the courses are in the resources part of the page. If those videos make you get bored, I may suggest you to watch the playlist made by Daniel Shiffman who is absolutely a funny and briliant teacher.
-
 
 # Resources
 * [Atlassian Git Course](https://www.atlassian.com/git/tutorials/learn-git-with-bitbucket-cloud)
