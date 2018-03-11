@@ -20,8 +20,16 @@
 You can read the _full scenario_ from [Persona](https://github.com/bounswe/bounswe2018group9/wiki/Muhittin-Çalışkan#persona) section or below the mockups.
 
 ### Mockup Scenario
+Muhittin was thinking what he will do on the weekend because he does not want to waste his precious weekends without doing any remarkable activity. While searching the Internet, an application came up and he decides to give it a try!
 
-_will be available soon_
+![](https://github.com/bounswe/bounswe2018group9/blob/resources/wiki/images/signup.png)
+
+After signing up, some recommendations are coming up. He examines one of the events but it was too far away from where he lives Istanbul so he Ignores the event and decided search events himself.
+![](https://github.com/bounswe/bounswe2018group9/blob/resources/wiki/images/muhittin_recommendations.png)
+
+He decided to go cinema but he wanted to see the events that are in Istanbul Only so he selected the location of the event and luckily one event is found near him, he joins the event without hesitation.
+![](https://github.com/bounswe/bounswe2018group9/blob/resources/wiki/images/muhittin_location.png)
+
 
 ### Full Scenario
 
