@@ -1,10 +1,12 @@
 ## Persona
 
-![](https://github.com/bounswe/bounswe2018group9/blob/resources/wiki/images/muhittin-caliskan.png)
+![](https://github.com/bounswe/bounswe2018group9/blob/resources/wiki/images/muhittin_caliskan_v3.png)
 
 ## Story
 
-_rewrite story here to emphasize again_
+* As a lonely and introvert person, I can meet new people so that I might have lots of friends, I can do some activities with.
+* As a person who has boring and ordinary life, I can access various activities so that I can attend them with my friends.
+* As a person who lives Istanbul, I can filter the activities according to Location so that I can see activities which I am able to attend.
 
 ## Acceptance Criteria
 
