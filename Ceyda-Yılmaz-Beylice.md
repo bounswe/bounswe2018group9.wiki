@@ -1,6 +1,6 @@
 ## Persona
 
-![](https://github.com/bounswe/bounswe2018group9/blob/resources/wiki/images/ceyda-yilmaz-beylice.png)
+![](https://github.com/bounswe/bounswe2018group9/blob/resources/wiki/images/ceyda_yilmaz_beylice_v3.3.png)
 
 ## Story
 * As a member of high society, I want to find upcoming cultural activities so that members of the society appreciate me.
