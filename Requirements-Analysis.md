@@ -151,7 +151,6 @@ other.
 * **1.1.6.1. Contribution**
   * **1.1.6.1.1.** Users shall be able to create pages for already passed events.
   * **1.1.6.1.2.** Users shall be able to create pages for future events.
-  * **1.1.6.1.3.** Users shall be able to add location, date,price and description info to the event.
 
 
 * **1.1.6.2. Tagging**
