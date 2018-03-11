@@ -107,7 +107,7 @@
 #### 1.1.2. Authentication
 
 * **1.1.2.1. Sign Up**
-  * **1.1.2.1.1.** The users shall sign up by providing a birthday, an appropriate password, an e-mail address and a unique username to the system.
+  * **1.1.2.1.1.** The users shall sign up by providing an appropriate password, an e-mail address and a unique username to the system.
   * **1.1.2.1.2.** Users shall be able to Sign Up via their Facebook accounts.
 
 
