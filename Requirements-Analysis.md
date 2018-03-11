@@ -261,13 +261,12 @@ other.
 * **1.2.10.3** System hides users' information to other users if privacy activated.
 
 #### 1.2.11 Feed
-  * **1.2.11.1** Users shall come across first with the feed page when they open the web site or mobile application.
-  * **1.2.11.2** The content of the feed shall depend on the owner account.
-    * **1.2.11.2.1** Feed shall include the approaching events created or attended by the users followed by the owner.
-    * **1.2.11.2.2** Feed should include the events that the owner might interest. (The details are under Recommendation)
-    * **1.2.11.2.3** Feed should include the events that are sponsored by verified users.(Paid advertising business model)
-  * **1.2.11.3** Feed shall be updated  whenever a new event is ready.
-  * **1.2.11.4** Feed should bring new content when user presses a button in the feed page.
+  * **1.2.11.1** The content of the feed shall depend on the owner account.
+    * **1.2.11.1.1** Feed shall include the approaching events created or attended by the users followed by the owner.
+    * **1.2.11.1.2** Feed should include the events that the owner might interest. (The details are under Recommendation)
+    * **1.2.11.1.3** Feed should include the events that are sponsored by verified users.(Paid advertising business model)
+  * **1.2.11.2** Feed shall be updated  whenever a new event is ready.
+  * **1.2.11.3** Feed should bring new content when user presses a button in the feed page.
 
 </details>
 
