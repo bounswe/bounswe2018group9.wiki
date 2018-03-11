@@ -201,7 +201,7 @@ other.
 #### 1.2.3 Ranking
 * **1.2.3.1.** The system shall provide a way for the user to see "Trending" events.
 * **1.2.3.2.** The ranking procedure shall be calculated according to number of attendees, votes of an event, number of views of an event, and remaining time to an event.
-* **1.2.3.3.** The user should be able to filter the process. That is, the user should be able to see the top events ranked according to any non-empty subset of the parameters stated in **1.2.3.2.**
+* **1.2.3.3.** The user should be able to filter the process. That is, the user should be able to see the top events ranked according to any non-empty subset of the parameters stated in 
 
 #### 1.2.4 Admin Panel
 * **1.2.4.1.** The system shall provide an admin panel for admins with privileged rights
