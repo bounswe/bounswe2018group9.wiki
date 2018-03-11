@@ -158,7 +158,7 @@ other.
     * **1.1.6.2.1.1.** Some predetermined tags shall be provided by the system.
         * **1.1.6.2.1.1.1** The predetermined tags are art, technology, culture, music, sport and speech.
     * **1.1.6.2.1.2.** Users shall be able to create their own tag if they prefer.
-    * **1.1.6.2.1.3.** Tags shall include genre, artists, country of origin.
+    
   
 
 * **1.1.6.3. Attendance**
