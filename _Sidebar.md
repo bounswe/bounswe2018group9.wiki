@@ -26,6 +26,7 @@
 * [Workflow](https://github.com/bounswe/bounswe2018group9/wiki/Workflow)
 
 ## [ :books: Resources](https://github.com/bounswe/bounswe2018group9/wiki/Resources)
+* [Git Cheat Sheet](https://github.com/bounswe/bounswe2018group9/wiki/Git-Cheat-Sheet)
 * [Learn Git](https://github.com/bounswe/bounswe2018group9/wiki/Learn-Git)
 * [Our Favourite Repositories](https://github.com/bounswe/bounswe2018group9/wiki/Our-Favorite-Repositories)
 
