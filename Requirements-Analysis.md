@@ -244,7 +244,7 @@ other.
 * **1.2.8.4** Events
     * **1.2.8.4.1** System shall sort searching results according to like numbers of the events.
 * **1.2.8.5** Comments
-    * **1.2.8.5.1** System should hide comments which are not liked by more than 10 users.
+    * **1.2.8.5.1** System should hide comments which are disliked by more than 10 users.
 
 #### 1.2.9 Notification
 * **1.2.9.1** In profile page there shall be a part for notifications.
