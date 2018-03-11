@@ -199,7 +199,7 @@ other.
 * **1.2.2.1.** The system shall recommend events to the users, based on the followed users, activity preferences and events attended.
 
 #### 1.2.3 Ranking
-* **1.2.3.1.** The system shall provide a way for the user to see "Hot", "Top Ranking" or "Trending" events.
+* **1.2.3.1.** The system shall provide a way for the user to see "Trending" events.
 * **1.2.3.2.** The ranking procedure shall be calculated according to number of attendees, votes of an event, number of views of an event, and remaining time to an event.
 * **1.2.3.3.** The user should be able to filter the process. That is, the user should be able to see the top events ranked according to any non-empty subset of the parameters stated in **1.2.3.2.**
 
