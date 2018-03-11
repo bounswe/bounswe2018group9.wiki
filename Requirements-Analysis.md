@@ -134,13 +134,14 @@
   * **1.1.3.3.4.** Users shall be able to share particular events.
   * **1.1.3.3.5.** Users shall be able to post photos by tagging certain events.
   * **1.1.3.3.6.** Users shall be able to get notifications from certain events.
+ 
 
 #### 1.1.4. Feed
   * **1.1.4.1.** Users shall come across first with the feed page when they open the web site or mobile application.
   * **1.1.4.2.** Users can see recent created events in the feed section.
 
 #### 1.1.5. Communication
-* **1.1.5.1.** Users shall be able to follow and send a personal message to each
+* **1.1.5.1.** Users shall be able to follow to vote a user and send a personal message to each
 other.
 * **1.1.5.2.** Users shall be able to block other people. 
 * **1.1.5.3.** Blocked users shall not be able to follow the user who blocks her/him.
@@ -167,7 +168,7 @@ other.
 
 * **1.1.6.4. Voting**
   * **1.1.6.4.1.** User shall be able to vote the events with 5 star rating system.
-  * **1.1.6.4.2.** Users shall be able to upvote/downvote the comments.
+
  
 
 * **1.1.6.5. Annotation**
@@ -192,6 +193,8 @@ other.
 #### 1.1.8. Verification
 * **1.1.8.1.** Famous people,groups or cooperations(teams,communities etc.) should be able to verify their accounts.
 
+#### 1.1.9 Comments
+  * **1.1.9.1** Users shall be able to upvote/downvote the comments.
 </details>
 
 
