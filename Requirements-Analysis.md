@@ -258,7 +258,7 @@ other.
     * **1.2.8.5.1** System should hide comments which are disliked by more than 10 users.
 
 #### 1.2.9 Notification
-* **1.2.9.1** In profile page there shall be a part for notifications.
+* **1.2.9.1** In home page there shall be a part for notifications.
 * **1.2.9.2** Notifications is sent under these circumstances
      * **1.2.9.2.1** System should send notification including upcoming event information of the events which a user has indicated that he or she will attend.
      * **1.2.9.2.2** System should send notification to event owner if somebody comments on event page. 
