@@ -161,7 +161,8 @@ other.
   
 
 * **1.1.6.3. Attendance**
-  * **1.1.6.3.1.** Users shall be able to mark upcoming events as will attend, may attend or won't attend.
+    * **1.1.6.3.1.** Users shall be able to mark upcoming events as will attend, may attend or won't attend.
+    * **1.1.6.3.2.** Multiple people can attend an event using one account by selecting attendance number at event page.
 
 * **1.1.6.4. Voting**
   * **1.1.6.4.1.** User shall be able to vote the events with 5 star rating system.
@@ -173,6 +174,15 @@ other.
         * **1.1.6.5.1.1** Users shall be able to annotate text formatted files.
         * **1.1.6.5.1.1** Users shall be able to annotate links.
         * **1.1.6.5.1.2** Users shall be able to annotate geographical references/places.
+
+* **1.1.6.6. Pricing** 
+    * **1.1.6.6.1** Users shall be able to see the price of every event.
+
+* **1.1.6.7 Location and Time** 
+    * **1.1.6.7.1** Location supported by the Google Maps API shall be included in every event.
+    * **1.1.6.7.2** Time of the event shall be very strict and definite in terms of date, hour and minutes.
+    * **1.1.6.7.3** Users can set duration of the event.
+
 #### 1.1.7. Searching
 * **1.1.7.1.** Users shall be able to search with _Semantic_, _Content_ and _Location_ options.
 * **1.1.7.2.** User should be able to filter the events in a city or district.
