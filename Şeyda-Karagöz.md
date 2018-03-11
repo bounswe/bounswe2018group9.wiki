@@ -1,6 +1,6 @@
 ## Persona
 
-![](https://github.com/bounswe/bounswe2018group9/blob/resources/wiki/images/seyda-karagoz.png)
+![](https://github.com/bounswe/bounswe2018group9/blob/resources/wiki/images/seyda_karagoz_v3.png)
 
 ## Story
 * As a person who wants to earn money without working hard, I want to earn money from selling drawings so that I can avoid being a cleaner or a nurse.
