@@ -1,6 +1,6 @@
-# Resource Usage
+## Resource Usage
 
-## Week 5
+### Week 5
 
 | Resource | Task | Log | Workload |
 | :------: | :--: | :-: | :------: |
@@ -13,4 +13,4 @@
 | - | **4.7.** | - | - | - | - |
 | - | **4.8.** | - | - | - | - |
 
-## Week 6
+### Week 6
