@@ -101,6 +101,20 @@
 | **4.7.** | Hamdi Özgür Akaoğlu | Review `User Stories & Scenarios` | 9 March 2018 - 23:59 |
 | **4.8.** | İlyas Demirkıran | Review `Mockups` | 9 March 2018 - 23:59 |
 
-## 5. Resources
+## 5. Status
 
-* **5.1.** [Collaborative Markdown Tool](https://hackmd.io)
+|    ID    | Deadline | Finished on | Status | Workload |
+| :------: | :------: | :---------: | :----: | :------: |
+| **4.1.** | 9 March 2018 - 23:59 | - | - | - |
+| **4.2.** | 9 March 2018 - 23:59 | - | - | - |
+| **4.3.** | 9 March 2018 - 23:59 | - | - | - |
+| **4.4.** | 9 March 2018 - 23:59 | - | - | - |
+| **4.5.** | 9 March 2018 - 23:59 | - | - | - |
+| **4.6.** | 9 March 2018 - 23:59 | - | - | - |
+| **4.7.** | 9 March 2018 - 23:59 | - | - | - |
+| **4.8.** | 9 March 2018 - 23:59 | - | - | - |
+
+
+## 6. Resources
+
+* **6.1.** [Collaborative Markdown Tool](https://hackmd.io)
