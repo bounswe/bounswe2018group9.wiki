@@ -1,16 +1,8 @@
-**Access our project plan [here](https://prod.teamgantt.com/gantt/schedule/?ids=1068242&public_keys=FEDRISmQt6FI&zoom=d100&font_size=12&estimated_hours=0&assigned_resources=0&percent_complete=0&documents=0&comments=0&col_width=355&menu_view=1&resource_filter=1&name_in_bar=0&name_next_to_bar=0&resource_names=1#user=&company=&custom=&date_filter=&hide_completed=false&color_filter=&ids=1068242).**
+## Project Plan
+### Access our project plan [here](https://prod.teamgantt.com/gantt/schedule/?ids=1068242&public_keys=FEDRISmQt6FI&zoom=d100&font_size=12&estimated_hours=0&assigned_resources=0&percent_complete=0&documents=0&comments=0&col_width=355&menu_view=1&resource_filter=1&name_in_bar=0&name_next_to_bar=0&resource_names=1#user=&company=&custom=&date_filter=&hide_completed=false&color_filter=&ids=1068242).
+### Access our worklog page [here](https://github.com/bounswe/bounswe2018group9/wiki/Worklog)
 
-25.02.2018: 
-* According to your plan, where should we be in our project now? 
-    * According to the gantt chart we have prepared, we should have finished communication plan and started preparing first draft of project plan document. 
-* Where are we ?
-    * We have finished communication plan and we are about to finish first draft of project plan.
-* What is the difference? 
-    * We are at the stage where we should be. If we will able to finish first draft until 25.02.2018 23:59, we are punctual.
-* What are we planning to do to make up the difference?
-    * We are going to be fast to finish missing project plan items, such as milestones.
-
-# Milestones:
+## Milestones:
 * [Milestone #0 Initialization](https://github.com/bounswe/bounswe2018group9/wiki/Project-Plan#milestone-0-initialization)
 * [Milestone #1 Requirement Analysis](https://github.com/bounswe/bounswe2018group9/wiki/Project-Plan#milestone-1-requirement-analysis)
 * [Milestone #2 Project Planning](https://github.com/bounswe/bounswe2018group9/wiki/Project-Plan#milestone-2-project-planning)
