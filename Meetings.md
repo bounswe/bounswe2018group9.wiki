@@ -13,6 +13,13 @@ Our team constantly communicates and shares information to achieve effective and
 
 If you like our meeting style, [you can download](https://github.com/bounswe/bounswe2018group9/blob/master/templates/MEETING.md) our `Meeting Template` from our repository or **checkout the meetings** we had below.
 
+### Flow
+
+* 10 mins `Status Update`
+* 5 mins `Agenda Review`
+* 35 mins `Discussion of Agenda`
+* 10 mins `Recap`
+
 ### Archive
 * [Meeting #1 (06.02.2018)](https://github.com/bounswe/bounswe2018group9/wiki/Meeting-%231-(06.02.2018))
 * [Meeting #2 (12.02.2018)](https://github.com/bounswe/bounswe2018group9/wiki/Meeting-%232-(12.02.2018))
