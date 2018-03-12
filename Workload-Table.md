@@ -1,5 +1,7 @@
-The number of hours for any work is x hours
+The number of hours for any work is x hours  
 The total man/hour resource we have 10 * x per week
+
+**Goal**: Fair allocation of tasks among team members
 
 | Who | Man/hour |
 | :-: | :----: |
