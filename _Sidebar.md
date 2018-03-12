@@ -10,7 +10,7 @@
 
 * [ Communication Plan](https://github.com/bounswe/bounswe2018group9/wiki/Communication-Plan)
 * [ Project Plan](https://github.com/bounswe/bounswe2018group9/wiki/Project-Plan)
-* [ Workload Table] (https://github.com/bounswe/bounswe2018group9/wiki/Workload-Table)
+* [ Workload Table](https://github.com/bounswe/bounswe2018group9/wiki/Workload-Table)
 
 #### :girl: Use Design
 
