@@ -60,6 +60,7 @@
 |    ID    | Deadline | Finished on | Status | Workload |
 | :------: | :------: | :---------: | :----: | :------: |
 | **4.1.** | 16 March Friday 23:59 | 13 March Tuesday | Remaining Android mockup pages are added. | 3.5 Hours |
+| **4.1.** | 18 March Friday 23:59 | 13 March Tuesday | First Android mockup review with requirements | 1 Hours |
 | **4.2.** | -------- | ----------- | ------ | -------- |
 
 * **5.1.** Status 1
