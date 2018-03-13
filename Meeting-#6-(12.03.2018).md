@@ -61,7 +61,7 @@
 | :------: | :------: | :---------: | :----: | :------: |
 | **4.1.** | 16 March Friday 23:59 | 13 March Tuesday | Remaining Android mockup pages are added. | 3.5 Hours |
 | **4.1.** | 18 March Friday 23:59 | 13 March Tuesday | First Android mockup review with requirements | 1 Hour |
-| **4.2.** | -------- | ----------- | ------ | -------- |
+| **4.2.3** | 14 March Wednesday 10:00 | 13 March Tuesday 02:16 | First draft of Class Diagram | 4 Hour |
 
 * **5.1.** Status 1
 * **5.2.** Status 2
