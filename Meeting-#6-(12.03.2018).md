@@ -27,10 +27,7 @@
 * *3.1.* We had some critics from team members about our cooperation
   * *3.1.0.* The work assigned to the members should be more specific so that each member has a clear idea what s/he does until the next meeting ( or deadline).
   * *3.1.1.* Determined the missing points on mockups. 
-    * *3.1.1.1.* Nazmican -> Android
-    * *3.1.1.2.* İlyas -> Web
-    * *3.1.1.3.* Ümit -> Review
-    * *3.1.1.4.* Scenario Mockupsda update
+    * *3.1.1.4.* Synchronization between mockups and user scenarios is discussed
 * *3.2.* Review class instructions about the `System Design`.
   * *3.2.1.* Review the tools that can be used in the homework. Kemal and Yusuf have suggestions. (Look them under resources)
   * *3.2.2.* Nazmican told us the important points mentioned in the PS
@@ -51,7 +48,7 @@
 | **4.1.** | İlyas | Web Mockups | 16 March Friday 23:59 | ------------------ |
 | **4.1.** | Ümit | Review the mockups (integrity with requirements) | 18 March Sunday 23:59 | ------------------ |
 | **4.2.3.** | Yusuf & Özgür | Class Diagrams (First Version) | 14 March Wednesday 10:00 | ------------------ |
-| **4.2.*3.* | Yusuf & Özgür | Class Diagrams (Final Version) | 18 March Sunday 10:00 | ------------------ |
+| **4.2.3.** | Yusuf & Özgür | Class Diagrams (Final Version) | 18 March Sunday 10:00 | ------------------ |
 | **4.2.4.** | Gökhan & Didem & Kemal | Sequence Diagrams (First Version) | 15 March Thursday 20:00 | ------------------ |
 | **4.2.4.** | Gökhan & Didem & Kemal | Sequence Diagrams (Final Version) | 17 March Saturday 10:00 | ------------------ |
 | **4.2.5.** | Oğuz & Serkan | Class, Sequence & Requirements synchronization (First Version Review) | 15 March Thursday 10:00 | ------------------ |
