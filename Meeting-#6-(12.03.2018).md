@@ -39,7 +39,7 @@
     * *3.2.4.1.* Sequence scenarios will be discussed in the following few days
   * *3.2.5.* Discussed the need for synchronization
     * *3.2.5.1.* Class, Sequence & Requirements synchronization will be reviewed two team members
-
+* *3.3.* Discussed the structure of the man-hour document structure and its weekly updates
 ## 4. Actions
 
 |    ID    | Who | What | Deadline | Estimated Workload |
@@ -53,6 +53,8 @@
 | **4.2.4.** | Gökhan & Didem & Kemal | Sequence Diagrams (Final Version) | 17 March Saturday 10:00 | ------------------ |
 | **4.2.5.** | Oğuz & Serkan | Class, Sequence & Requirements synchronization (First Version Review) | 15 March Thursday 10:00 | ------------------ |
 | **4.2.5.** | Oğuz & Serkan | Class, Sequence & Requirements synchronization (Final Version Review) | 18 March Sunday 10:00 | ------------------ |
+| **4.3.** | Kemal | Worklog Documentation | 14 March Wednesday 10:00 | ------------------ |
+
 ## 5. Status
 
 |    ID    | Deadline | Finished on | Status | Workload |
