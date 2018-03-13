@@ -29,12 +29,11 @@ Fair allocation of tasks among team members
 
 ### Week 6
 
-| Resource | Task | Log | Workload |
+| Resource | Task | Log | Workload (hour)|
 | :------: | :--: | :-: | :------: |
-| Kemal Tulum | **4.x.1.** | Update Worklog Structure | - | - | - |
 | - | **4.2.** | - | - | - | - |
-| - | **4.3.** | - | - | - | - |
-| - | **4.4.** | - | - | - | - |
+| Kemal Tulum | **4.3.1.** | Update Worklog Structure | 0.5 | - | - |
+| Kemal Tulum | **4.4.** | Meeting Notes | 1 | - | - |
 | - | **4.5.** | - | - | - | - |
 | - | **4.6.** | - | - | - | - |
 | - | **4.7.** | - | - | - | - |
