@@ -1,8 +1,8 @@
 ## 1. Details
 
 * Location: Boğaziçi Northern Campus - BM, A5
-* Date: 05 March 2018
-* Time: 15:10 - 16:20
+* Date: 12 March 2018
+* Time: 15:10 - 16:15
 
 ### Attendees
 
@@ -32,31 +32,30 @@
     * *3.1.1.3.* Ümit -> Review
     * *3.1.1.4.* Scenario Mockupsda update
 * *3.2.* Review class instructions about the `System Design`.
-  * *3.2.1.* XMind and tool reviews
-  * *3.2.2.* Learning process
-  * *3.2.3.* Yusuf, Özgür -> Class Diagram
-    * *3.2.3.1.* Çarşamba sabah 10:00 Genel classlar
-    * *3.2.3.2.* Pazar sabah 10:00 First draft
-    * *3.2.3.3.* Çarşamba sabah 10:00 First version
-  * *3.2.4.* Gökhan, Didem, Kemal -> Sequence Diagram
-    * *3.2.4.1.* Perşembe gece 20:00 Genel sequencelar
-    * *3.2.4.2.* Çarşamba sabah 10:00 First draft
-    * *3.2.4.3.* Cumartesi sabah 10:00 Final version
-  * *3.2.5.* Oğuz, Serkan -> Class, Sequence & Requirements synchronization
-    * *3.2.5.1.* Perşembe gece 23:59 Genel class structure & architecture
-    * *3.2.5.2.* Pazar gece 10:00 Class review & Sequence review
-    * *3.2.5.3.* Perşembe sabah 10:00 First drafları review
-    * *3.2.5.4.* Pazar sabah 10:00 Final review
+  * *3.2.1.* Review the tools that can be used in the homework. Kemal and Yusuf have suggestions. (Look them under resources)
+  * *3.2.2.* Nazmican told us the important points mentioned in the PS
+  * *3.2.3.* Discussed the workflow for `Class Diagrams`
+    * *3.2.3.1.* Class diagrams should be completed within few days, since sequence diagrams somewhat dependent on them
+    * *3.2.3.2.* Wednesday morning is determined as the deadline for the first version of the diagram
+    * *3.2.3.3.* Assignments are made considering the points mentioned above.
+  * *3.2.4.* Discuss the workflow for `Sequence Diagrams`
+    * *3.2.4.1.* Sequence scenarios will be discussed in the following few days
+  * *3.2.5.* Discussed the need for synchronization
+    * *3.2.5.1.* Class, Sequence & Requirements synchronization will be reviewed two team members
 
 ## 4. Actions
 
 |    ID    | Who | What | Deadline | Estimated Workload |
 | :------: | :-: | :--: | :------: | :----------------: |
-| **4.1.** | Nazmican | Android Mockups | -------- | ------------------ |
-| **4.1.** | İlyas | Web Mockups | -------- | ------------------ |
-| **4.1.** | Ümit | ---- | -------- | ------------------ |
-| **4.2.** | --- | ---- | -------- | ------------------ |
-
+| **4.1.** | Nazmican | Android Mockups | 16 March Friday 23:59 | ------------------ |
+| **4.1.** | İlyas | Web Mockups | 16 March Friday 23:59 | ------------------ |
+| **4.1.** | Ümit | Review the mockups (integrity with requirements) | 18 March Sunday 23:59 | ------------------ |
+| **4.2.3.** | Yusuf & Özgür | Class Diagrams (First Version) | 14 March Wednesday 10:00 | ------------------ |
+| **4.2.*3.* | Yusuf & Özgür | Class Diagrams (Final Version) | 18 March Sunday 10:00 | ------------------ |
+| **4.2.4.** | Gökhan & Didem & Kemal | Sequence Diagrams (First Version) | 15 March Thursday 20:00 | ------------------ |
+| **4.2.4.** | Gökhan & Didem & Kemal | Sequence Diagrams (Final Version) | 17 March Saturday 10:00 | ------------------ |
+| **4.2.5.** | Oğuz & Serkan | Class, Sequence & Requirements synchronization (First Version Review) | 15 March Thursday 10:00 | ------------------ |
+| **4.2.5.** | Oğuz & Serkan | Class, Sequence & Requirements synchronization (Final Version Review) | 18 March Sunday 10:00 | ------------------ |
 ## 5. Status
 
 |    ID    | Deadline | Finished on | Status | Workload |
@@ -69,5 +68,5 @@
 
 ## 6. Resources
 
-* **6.1.** Link 1
-* **6.2.** Link 2
+* **6.1.** [XMind](http://www.xmind.net/)
+* **6.2.** [MermaidJS for Sequence Diagram](https://mermaidjs.github.io/sequenceDiagram.html)
