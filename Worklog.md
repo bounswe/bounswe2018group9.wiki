@@ -31,7 +31,7 @@ Fair allocation of tasks among team members
 
 | Resource | Task | Log | Workload (hour)|
 | :------: | :--: | :-: | :------: |
-| - | **4.2.** | - | - | - | - |
+| Özgür Akaoğlu | **4.2.3** | First Draft of Class Diagram | 4 | - | - |
 | Kemal Tulum | **4.3.1.** | Update Worklog Structure | 0.5 | - | - |
 | Kemal Tulum | **4.4.** | Meeting Notes | 1 | - | - |
 | - | **4.5.** | - | - | - | - |
