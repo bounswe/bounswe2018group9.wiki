@@ -16,6 +16,8 @@
 * Galip Ümit Yolcu
 * Oğuz Kaan Yüksel
 
+![](https://lh3.googleusercontent.com/hGufQ3asGOn6LKU2o2-haYpFiUO1DL_8Y9laTYWLh0p3OiWdanKKjXP6Xi8N8dDlhJRYNJzQHbnc)
+
 ## 2. Agenda
 
 * *2.1.* Status update. Review what we have done so far.
