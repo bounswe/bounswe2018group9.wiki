@@ -211,6 +211,7 @@ other.
 
 #### 1.2.2. Recommendation 
 * **1.2.2.1.** The system shall recommend events to the users, based on the followed users, activity preferences and events attended.
+* **
 
 #### 1.2.3 Ranking
 * **1.2.3.1.** The system shall provide a way for the user to see "Trending" events.
@@ -219,9 +220,16 @@ other.
 
 #### 1.2.4 Admin Panel
 * **1.2.4.1.** The system shall provide an admin panel for admins with privileged rights
-  * **1.2.4.1.1** Admin shall be able to delete or edit events when necessary
-  * **1.2.4.1.2** Admin should be able to create roles with different rights
-
+  * **1.2.4.1.1** An admin shall be able to delete or edit events.
+      * **1.2.4.1.1.1** An event shall be deleted when it contains illegal contents in 1.2.4.1.2.2.
+      * **1.2.4.1.1.2** An event shall be deleted when it is not an actual event but used for another purpose like advertisement.
+      * **1.2.4.1.1.3** An event should be blocked for a day when it contains illegal contents in 1.2.4.1.2.2. This is for user to change the content without removing the event.
+  * **1.2.4.1.2** An admin shall be able to block a user from logging a specific amount time.
+      * **1.2.4.1.2.1** A member user shall be blocked for a day when he or she spams messages and disturbs other users.
+      * **1.2.4.1.2.2** A member user shall be blocked for an appropriate time based on what he or she has done when he or she sends illegal contents like pornography, criminal activities.
+  * **1.2.4.1.3** An admin shall be able to view emails came from users. 
+       * **1.2.4.1.4** An admin shall be able to respond the emails. The admin shall respond in 2 days.
+  
 #### 1.2.5 Annotations
 * **1.2.5.1** Annotations shall be retrieved by the system when a page with annotations is opened
 * **1.2.5.2** Annotations shall be stored in the system
