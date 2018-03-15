@@ -14,11 +14,16 @@
 #### :girl: Use Design
 
 * [ User Personas & Scenarios](https://github.com/bounswe/bounswe2018group9/wiki/User-Personas-&-Scenarios)
+* [Use Case Diagrams](https://github.com/bounswe/bounswe2018group9/wiki/Use-Case-Diagrams)
 
 ####  :file_folder: Interface Design
 * [Mockups(Both)](https://github.com/bounswe/bounswe2018group9/wiki/Mockups(Both))
 * [ Web Mockups](https://github.com/bounswe/bounswe2018group9/wiki/Web-Mockups)
 * [ Mobile Mockups](https://github.com/bounswe/bounswe2018group9/wiki/Mobile-Mockups)
+
+### Architecture Design
+* [Class Diagrams](https://github.com/bounswe/bounswe2018group9/wiki/Class-Diagrams)
+* [Sequence Diagrams](https://github.com/bounswe/bounswe2018group9/wiki/Sequence-Diagrams)
 
 ## [ :information_source: Contribution Guide](https://github.com/bounswe/bounswe2018group9/wiki/Contribution-Guide)
 * [Issues](https://github.com/bounswe/bounswe2018group9/wiki/Issues)
