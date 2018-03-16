@@ -31,6 +31,10 @@ Fair allocation of tasks among team members
 
 | Resource | Task | Log | Workload (hour)|
 | :------: | :--: | :-: | :------: |
+| Nazmican Çalık | **4.1.** | Remaining Mockup Pages | 3.5 |
+| Galip Ümit Yolcu | **4.1.** | Android Mockup Review (Integrity with requirements) | 1 |
+| Galip Ümit Yolcu | **4.1.** | Updates on Android Mockups after Review | 1.5 |
+| Galip Ümit Yolcu | **4.1.** | Web Mockup Review (Integrity with requirements) | 0.67 |
 | Özgür Akaoğlu | **4.2.3** | First Draft of Class Diagram | 4 | - | - |
 | Kemal Tulum | **4.3.1.** | Update Worklog Structure | 0.5 | - | - |
 | Kemal Tulum | **4.4.** | Meeting Notes | 1 | - | - |
