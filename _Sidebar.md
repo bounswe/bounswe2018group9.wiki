@@ -21,7 +21,7 @@
 * [ Web Mockups](https://github.com/bounswe/bounswe2018group9/wiki/Web-Mockups)
 * [ Mobile Mockups](https://github.com/bounswe/bounswe2018group9/wiki/Mobile-Mockups)
 
-### Architecture Design
+### :wrench:  Architecture Design
 * [Class Diagrams](https://github.com/bounswe/bounswe2018group9/wiki/Class-Diagrams)
 * [Sequence Diagrams](https://github.com/bounswe/bounswe2018group9/wiki/Sequence-Diagrams)
 
