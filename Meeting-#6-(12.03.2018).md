@@ -66,7 +66,6 @@
 | **4.1.** | 18 March Sunday 23:59 | 14 March Wednesday 23:00 | Updates on Android Mockups | 1.5 Hours |
 | **4.1.** | 18 March Sunday 23:59 | 15 March Thursday 19:00 | First Web Mockup Review | 40 minutes |
 | **4.2.3** | 14 March Wednesday 10:00 | 13 March Tuesday 02:16 | First draft of Class Diagram | 4 Hour |
-| **4.2.5** | 15 March Thursday 10.00 | 15 March Thursday 11.30 | Editing requirements & Review  | 1 hour |
 * **5.1.** Status 1
 * **5.2.** Status 2
 
