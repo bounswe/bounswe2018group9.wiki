@@ -1,11 +1,15 @@
 Status: Not Complete.
-
+Most of the requirements were included I start to check from the beginning. The format of the information will be same after I am done.
+#### Checked Parts of Requirements (You can use them)
+* 1.1.1
+* 1.1.2
+* 1.1.3
 ---
 
 ### User(**type:** Abstract Class, **inherits:** None):
 #### Properties:
 * ##### None
-##### Methods:
+#### Methods:
 * ##### getTrending() (**Req: 1.1.1.6**)
 * ##### search() (Req: **1.1.1.4**)
 * ##### getUserEvents(signedUser) (Req: **1.1.1.1**)
@@ -26,12 +30,13 @@ Status: Not Complete.
 * ##### location (Req: **1.1.3.1.1**)
 * ##### nationality (Req: **1.1.3.1.1**)
 * ##### dateOfBirth (Req: **1.1.3.1.1**)
-* ##### profile(Object) (Req: **1.1.3.1.1.**)
-* ##### settings(Object)
+* ##### activityPreferencesList (Req: **1.1.3.1.2**)
+* ##### is_allowed_to_show_previous_activities (Req: **1.1.3.1.3**)
+* ##### settings(Object) (Req: **1.1.3.2.1**)
 * ##### followers ( signedUser array. Requirements **1.2.8.3.1**)
 * ##### feed (Object: Every signedUser will have a feed based on type of the user.)
 * ##### lastPasswordChange (Date. Requirement **2.6.1**)
-### Methods:
+#### Methods:
 * ##### changePassword(oldPassword) (Requirements **1.1.2.2.3**)
 * ##### getFollowers(signedUser array. Requirements **1.2.8.3.1**)
 * ##### follow()  (Requirements **1.2.8.3.1**)
@@ -91,7 +96,7 @@ createPage()(Requirenment 1.1.6.1.1.)
 * commentList
 * voteList
 ### Method:
-create()
+create(eventInfo) (Req: **1.1.3.3.1**)
 delete()
 edit()
 
@@ -119,20 +124,13 @@ edit()
 
 ## Settings(Class)
 ### Properties:
-isPrivate (boolean for private profiles. Requirement: **1.2.10.3**, **2.7.1.1** )
+isPrivate (Req: **1.1.3.2.2**, **1.2.10.3**, **2.7.1.1** )
 theme(Requirement: **2.1.4** )
 language (Requirement: **2.12.1**)
 ### Methods:
 changeTheme() (Requirement **2.1.4** )
 changePrivate() (Requirement: **1.2.10.3** )
 changeLanguage() (Requirement: **2.12.1**)
-
----
-
-## Profile (Class)
-## Tag(Class)
-### Properties:
-* name
 
 ---
 
