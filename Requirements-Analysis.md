@@ -230,7 +230,7 @@ other.
       * **1.2.4.1.2.2** A member user shall be blocked for an appropriate time based on what he or she has done when he or she sends illegal contents like pornography, criminal activities.
   * **1.2.4.1.3** An admin shall be able to view emails came from users. 
        * **1.2.4.1.4** An admin shall be able to respond the emails. The admin shall respond in 2 days.
-  
+  * **1.2.4.1.4** Admins shall be able to verify celebrities and well known users.
 #### 1.2.5 Annotations
 * **1.2.5.1** Annotations shall be retrieved by the system when a page with annotations is opened
 * **1.2.5.2** Annotations shall be stored in the system
