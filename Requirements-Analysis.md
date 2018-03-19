@@ -197,17 +197,17 @@ other.
 #### 1.1.9 Comments
   * **1.1.9.1** Users shall be able to upvote/downvote the comments.
 #### 1.1.10 Admin Panel
-* **1.1.10.1.** The system shall provide an admin panel for admins with privileged rights
-  * **1.1.10.1.1** An admin shall be able to delete or edit events.
-      * **1.1.10.1.1.1** An event shall be deleted when it contains illegal contents in 1.1.10.1.2.2.
-      * **1.1.10.1.1.2** An event shall be deleted when it is not an actual event but used for another purpose like advertisement.
+* **1.1.10.1.** The system should provide an admin panel for admins with privileged rights
+  * **1.1.10.1.1** An admin should be able to delete or edit events.
+      * **1.1.10.1.1.1** An event should be deleted when it contains illegal contents in 1.1.10.1.2.2.
+      * **1.1.10.1.1.2** An event should be deleted when it is not an actual event but used for another purpose like advertisement.
       * **1.1.10.1.1.3** An event should be blocked for a day when it contains illegal contents in 1.1.10.1.2.2. This is for user to change the content without removing the event.
-  * **1.1.10.1.2** An admin shall be able to block a user from logging a specific amount time.
-      * **1.1.10.1.2.1** A member user shall be blocked for a day when he or she spams messages and disturbs other users.
-      * **1.1.10.1.2.2** A member user shall be blocked for an appropriate time based on what he or she has done when he or she sends illegal contents like pornography, criminal activities.
-  * **1.1.10.1.3** An admin shall be able to view emails came from users. 
-       * **1.1.10.1.4** An admin shall be able to respond the emails. The admin shall respond in 2 days.
-  * **1.1.10.1.4** Admins shall be able to verify celebrities and well known users.
+  * **1.1.10.1.2** An admin should be able to block a user from logging a specific amount time.
+      * **1.1.10.1.2.1** A member user should be blocked for a day when he or she spams messages and disturbs other users.
+      * **1.1.10.1.2.2** A member user should be blocked for an appropriate time based on what he or she has done when he or she sends illegal contents like pornography, criminal activities.
+  * **1.1.10.1.3** An admin should be able to view emails came from users. 
+       * **1.1.10.1.4** An admin should be able to respond the emails. The admin shall respond in 2 days.
+  * **1.1.10.1.4** Admins should be able to verify celebrities and well known users.
 </details>
 
 
