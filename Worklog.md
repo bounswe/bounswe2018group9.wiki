@@ -6,13 +6,13 @@
 | Galip Ümit Yolcu | **4.1.** | Android Mockup Review (Integrity with requirements) | 1 |
 | Galip Ümit Yolcu | **4.1.** | Updates on Android Mockups after Review | 1.5 |
 | Galip Ümit Yolcu | **4.1.** | Web Mockup Review (Integrity with requirements) | 0.67 |
-| Özgür Akaoğlu | **4.2.3** | First Draft of Class Diagram | 4 | - | - |
-| Kemal Tulum | **4.3.1.** | Update Worklog Structure | 0.5 | - | - |
-| Kemal Tulum | **4.4.** | Meeting Notes | 1 | - | - |
-| Serkan Özel | **4.5.2** | Editing Requirements & Reviewing | 1 | - | - |
-| Serkan Özel | **4.0.** | Reflect & Review & Feedback | 0.5 | - | - |
-| - | **4.7.** | - | - | - | - |
-| - | **4.8.** | - | - | - | - |
+| Özgür Akaoğlu | **4.2.3** | First Draft of Class Diagram | 4 |
+| Kemal Tulum | **4.3.1.** | Update Worklog Structure | 0.5 |
+| Kemal Tulum | **4.4.** | Meeting Notes | 1 |
+| Serkan Özel | **4.5.2** | Editing Requirements & Reviewing | 1 |
+| Serkan Özel | **4.0.** | Reflect & Review & Feedback | 0.5 |
+| - | **4.7.** | - | - |
+| - | **4.8.** | - | - |
 
 ### Week 7
 
