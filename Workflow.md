@@ -7,5 +7,5 @@ When working with a team on a `Git` managed project, it’s important to make su
 * Use pull requests to submit final changes.
 
 ### Rebase Merging
-* Don't directly use `merge` command, **merge commits are now allowed**.
+* Don't directly use `merge` command, **merge commits are not allowed**.
 * `Rebase` and then resolve conflicts in _your branch_, **changing master history is not allowed**.
