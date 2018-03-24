@@ -55,7 +55,11 @@ GitHub is a great way to get noticed — Show off your code and your project
 ***
 
 # Resources
-* [Atlassian Git Course](https://www.atlassian.com/git/tutorials/learn-git-with-bitbucket-cloud)
+* [Atlassian Git Course](https://www.atlassian.com/git/tutorials)
+  * [What is Git?](https://www.atlassian.com/git/tutorials/what-is-version-control)
+  * [Getting Started](https://www.atlassian.com/git/tutorials/setting-up-a-repository)
+  * [Collaborating](https://www.atlassian.com/git/tutorials/syncing)
+  * [Advanced](https://www.atlassian.com/git/tutorials/advanced-overview)
 * [Codecademy Git Course](https://www.codecademy.com/learn/learn-git)
 * [GitHub Guide](https://guides.github.com)
 * [Brian Yu - CS50 Seminar](https://www.youtube.com/watch?v=MJUJ4wbFm_A)
