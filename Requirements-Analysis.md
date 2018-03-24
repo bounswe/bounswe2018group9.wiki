@@ -84,19 +84,15 @@
 
 # **Project Requirements**
 
-<ol>
-  <li><details>
+## 1. Functional Requirements
 
-<summary>Functional Requirements
-</summary>
+### 1.1. User Requirements
 
+<ul>
 <details>
-<summary>1.1. User Requirements</summary>
+<summary> <strong>1.1.1. Guests</strong> </summary>
+<br>
 
-
-
-
-#### 1.1.1. Guests
 * **1.1.1.1.** Guests shall be able to see events created by the members.
 * **1.1.1.2.** Guests shall not post any comments.
 * **1.1.1.3.** Guests shall not  create events.
@@ -105,7 +101,10 @@
 * **1.1.1.6.** Guests should see the Trending page instead of Feed page when they open the system.
 * **1.1.1.7.** Guests shall not be able to mark attendance information about events.
 
-#### 1.1.2. Authentication
+</details>
+<br>
+<details>
+<summary> <strong>1.1.2. Authentication</strong> </summary>
 
 * **1.1.2.1. Sign Up**
   * **1.1.2.1.1.** The users shall sign up by providing an appropriate password, an e-mail address and a unique username to the system.
@@ -117,7 +116,10 @@
   * **1.1.2.2.2.** Users shall have the option to Sign in via their Facebook account.
   * **1.1.2.2.3.** Users shall have an option to reset their password.
 
-#### 1.1.3. Profile
+</details>
+<br>
+<details>
+<summary> <strong>1.1.3. Profile</strong> </summary>
 
 * **1.1.3.1. Personal**
   * **1.1.3.1.1.** Users shall have a profile page which includes their information. (name, surname, date of birth, nationality)
@@ -136,19 +138,31 @@
   * **1.1.3.3.5.** Users shall be able to post photos by tagging certain events.
   * **1.1.3.3.6.** Users shall be able to get notifications from certain events.
  
+</details>
+<br>
+<details>
+<summary> <strong>1.1.4. Feed</strong> </summary>
+<br>
 
-#### 1.1.4. Feed
-  * **1.1.4.1.** Users shall come across first with the feed page when they open the web site or mobile application.
-  * **1.1.4.2.** Users can see recent created events in the feed section.
+* **1.1.4.1.** Users shall come across first with the feed page when they open the web site or mobile application.
+* **1.1.4.2.** Users can see recent created events in the feed section.
 
-#### 1.1.5. Communication
+</details>
+<br>
+<details>
+<summary> <strong>1.1.5. Communication</strong> </summary>
+<br>
+
 * **1.1.5.1.** Users shall be able to follow to vote a user and send a personal message to each
 other.
 * **1.1.5.2.** Users shall be able to block other people. 
 * **1.1.5.3.** Blocked users shall not be able to follow the user who blocks her/him.
 * **1.1.5.4.** Blocked users shall not be able to attend any activity organized by the blocker user.
 
-#### 1.1.6 Events
+</details>
+<br>
+<details>
+<summary> <strong>1.1.6. Events</strong> </summary>
 
 * **1.1.6.1. Contribution**
   * **1.1.6.1.1.** Users shall be able to create pages for already passed events.
@@ -186,17 +200,38 @@ other.
     * **1.1.6.7.2** Time of the event shall be very strict and definite in terms of date, hour and minutes.
     * **1.1.6.7.3** Users can set duration of the event.
 
-#### 1.1.7. Searching
+</details>
+<br>
+<details>
+<summary> <strong>1.1.7. Searching</strong> </summary>
+<br>
+
 * **1.1.7.1.** Users shall be able to search with _Semantic_, _Content_ and _Location_ options.
 * **1.1.7.2.** User should be able to filter the events in a city or district.
 * **1.1.7.3.** Users should be able to search for other users.
 
-#### 1.1.8. Verification
+</details>
+<br>
+<details>
+<summary> <strong>1.1.8. Verification</strong> </summary>
+<br>
+
 * **1.1.8.1.** Famous people,groups or cooperations(teams,communities etc.) should be able to verify their accounts.
 
-#### 1.1.9 Comments
-  * **1.1.9.1** Users shall be able to upvote/downvote the comments.
-#### 1.1.10 Admin Panel
+</details>
+<br>
+<details>
+<summary> <strong>1.1.9. Comments</strong> </summary>
+<br>
+
+* **1.1.9.1** Users shall be able to upvote/downvote the comments.
+
+</details>
+<br>
+<details>
+<summary> <strong>1.1.10. Admin Panel</strong> </summary>
+<br>
+
 * **1.1.10.1.** The system should provide an admin panel for admins with privileged rights
   * **1.1.10.1.1** An admin should be able to delete or edit events.
       * **1.1.10.1.1.1** An event should be deleted when it contains illegal contents in 1.1.10.1.2.2.
@@ -208,13 +243,17 @@ other.
   * **1.1.10.1.3** An admin should be able to view emails came from users. 
        * **1.1.10.1.4** An admin should be able to respond the emails. The admin shall respond in 2 days.
   * **1.1.10.1.4** Admins should be able to verify celebrities and well known users.
+
 </details>
+</ul>
 
+### 1.2. System Requirements
 
+<ul>
 <details>
-<summary>1.2. System Requirements</summary>
+<summary> <strong>1.2.1. Search</strong> </summary>
+<br>
 
-#### 1.2.1. Search
 * **1.2.1.1.** System will search content based on search type
     * **1.2.1.1.1** If semantic search is selected, system will bring related events depending on tags of events.
     * **1.2.1.1.2** If content search is selected, system will bring exact matches in usernames and event names. 
@@ -222,19 +261,39 @@ other.
     * **1.2.1.1.4** If top search is selected, System will search information that are mixture of the other three options based on their popularity.
 * **1.2.1.2.** System should sort search results according to the criteria given in 1.2.3.
 
+</details>
+<br>
+<details>
+<summary> <strong>1.2.2. Recommendation</strong> </summary>
+<br>
+
 #### 1.2.2. Recommendation 
 * **1.2.2.1.** The system shall recommend events to the users, based on the followed users, activity preferences and events attended.
-* **
 
-#### 1.2.3 Ranking
+</details>
+<br>
+<details>
+<summary> <strong>1.2.3. Ranking</strong> </summary>
+<br>
+
 * **1.2.3.1.** The system shall provide a way for the user to see "Trending" events.
 * **1.2.3.2.** The ranking procedure shall be calculated according to number of attendees, votes of an event, number of views of an event, and remaining time to an event.
 * **1.2.3.3.** The user should be able to filter the process. That is, the user should be able to see the top events ranked according to any non-empty subset of the parameters stated in 
 
-#### 1.2.4 Admin Feature
+</details>
+<br>
+<details>
+<summary> <strong>1.2.4. Admin Feature</strong> </summary>
+<br>
+
 * **1.2.4.1** System shall be able to handle all operations stated in 1.1.10.
 
-#### 1.2.5 Annotations
+</details>
+<br>
+<details>
+<summary> <strong>1.2.5. Annotations</strong> </summary>
+<br>
+
 * **1.2.5.1** Annotations shall be retrieved by the system when a page with annotations is opened
 * **1.2.5.2** Annotations shall be stored in the system
 * **1.2.5.3** System shall test the annotations to assure validity.
@@ -243,7 +302,12 @@ other.
 * **1.2.5.6** System shall geographical references using Google Map API.
 * **1.2.5.7** System shall  allow links to other web pages.
 
-#### 1.2.6 Events
+</details>
+<br>
+<details>
+<summary> <strong>1.2.6. Events</strong> </summary>
+<br>
+
 * **1.2.6.1** System shall store events attendance information
 * **1.2.6.2** System shall store attendance information for passed events, either attended or not.
 * **1.2.6.3** System shall store attendance information for upcoming events.
@@ -253,14 +317,24 @@ other.
 * **1.2.6.4** System shall store attendance information for already passed events.
     * **1.2.6.4.1** It can be "attended".
 
-#### 1.2.7 Database
+</details>
+<br>
+<details>
+<summary> <strong>1.2.7. Database</strong> </summary>
+<br>
+
 *  **1.2.7.1** System shall be able to store data in the database
     * **1.2.7.1.1.** System shall be able to store event tags to sort sematic search results.
     * **1.2.7.1.2** System shall be able to retrieve past event history of a user in events page.
 *  **1.2.7.2** System shall be able to update data in the database
 *  **1.2.7.3** System should do an integrity check once a week to prevent data loss.
 
-#### 1.2.8 Voting
+</details>
+<br>
+<details>
+<summary> <strong>1.2.8. Voting</strong> </summary>
+<br>
+
 * **1.2.8.1** System shall be able to store voting data.
 * **1.2.8.2** System shall be able to retrieve voting data.
 * **1.2.8.3** Followers/Follows/Blocks Information
@@ -272,7 +346,12 @@ other.
 * **1.2.8.5** Comments
     * **1.2.8.5.1** System should hide comments which are disliked by more than 10 users.
 
-#### 1.2.9 Notification
+</details>
+<br>
+<details>
+<summary> <strong>1.2.9. Notification</strong> </summary>
+<br>
+
 * **1.2.9.1** In home page there shall be a part for notifications.
 * **1.2.9.2** Notifications is sent under these circumstances
      * **1.2.9.2.1** System should send notification including upcoming event information of the events which a user has indicated that he or she will attend.
@@ -281,46 +360,62 @@ other.
      * **1.2.9.2.4** System should send notification to users if somebody follows them.
 *  **1.2.9.3** Mobile version shall send notifications to users from notifications panel.
 
-#### 1.2.10 Account
+</details>
+<br>
+<details>
+<summary> <strong>1.2.10. Account</strong> </summary>
+<br>
+
 * **1.2.10.1** A confirmation e-mail shall be send by system to complete the sign up.
 * **1.2.10.2** System shall provide remember me option for username and password.
 * **1.2.10.3** System hides users' information to other users if privacy activated.
 
-#### 1.2.11 Feed
-  * **1.2.11.1** The content of the feed shall depend on the owner account.
-    * **1.2.11.1.1** Feed shall include the approaching events created or attended by the users followed by the owner.
-    * **1.2.11.1.2** Feed should include the events that the owner might interest. (The details are under Recommendation)
-    * **1.2.11.1.3** Feed should include the events that are sponsored by verified users.(Paid advertising business model)
-  * **1.2.11.2** Feed shall be updated  whenever a new event is ready.
-  * **1.2.11.3** Feed should bring new content when user presses a button in the feed page.
+</details>
+<br>
+<details>
+<summary> <strong>1.2.11. Feed</strong> </summary>
+<br>
+
+* **1.2.11.1** The content of the feed shall depend on the owner account.
+  * **1.2.11.1.1** Feed shall include the approaching events created or attended by the users followed by the owner.
+  * **1.2.11.1.2** Feed should include the events that the owner might interest. (The details are under Recommendation)
+  * **1.2.11.1.3** Feed should include the events that are sponsored by verified users.(Paid advertising business model)
+* **1.2.11.2** Feed shall be updated  whenever a new event is ready.
+* **1.2.11.3** Feed should bring new content when user presses a button in the feed page.
 
 </details>
+</ul>
 
+## 2. Nonfunctional Requirements
 
+<ul>
+<details>
+<summary> <strong>2.1. Accessibility</strong> </summary>
+<br>
 
-
-
-</details>
-</li>
-  <li><details>
-<summary>Nonfunctional Requirements</summary>
-
-### 2.1 Accessibility
 * **2.1.1.** The system shall be accessible on Android and web platforms.
 * **2.1.2.** The system shall be compatible with popular Android devices and web browsers.
 * **2.1.3.** The web platform shall be responsive to screen sizes with various sizes.
 * **2.1.4.** The system's default theme shall be modifiable to night, day and color-blindness themes.
 
+</details>
+<br>
+<details>
+<summary> <strong>2.2. Availability</strong> </summary>
+<br>
 
-### 2.2 Availability
 * **2.2.1.** The system will be available to users for 24 hours every day.(Except during maintenance or unexpected errors.)
 * **2.2.2.** The system should have a mean time to failure of at least 1 year.
 * **2.2.3.** The system shall achieve 99.5% uptime.
 * **2.2.4.** Starting of the maintenance hours, the system shall notify present users about the expected termination time of maintenance.
 * **2.2.5.** The system should be available to existing Facebook users.
 
+</details>
+<br>
+<details>
+<summary> <strong>2.3. Reliability/Survivability</strong> </summary>
+<br>
 
-### 2.3 Reliability/Survivability
 * **2.3.1.** An update process of an item shall start all related updates again if any update fails to commit.
 * **2.3.2.** The system storage shall be checked regularly and should be increased whenever necessary in order for the system to continue storing new data without losing any of the old.
 * **2.3.3.** The system shall take regular backups of its database every two weeks.
@@ -328,7 +423,12 @@ other.
 * **2.3.5.** After each unexpected error, the system should be able to return back at least the latest database backup time.
 * **2.3.6.** The system shall produce an occasional log file, once the 70% memory capacity threshold is exceeded.
 
-### 2.4 Performance/Efficiency
+</details>
+<br>
+<details>
+<summary> <strong>2.4. Performance/Efficiency</strong> </summary>
+<br>
+
 * **2.4.1.** The system shall respond to requests in 1 second.
 * **2.4.2.** The system should support up to 200 requests per second.
 * **2.4.3.** System restart cycle shouldn't exceed 5 minutes.
@@ -337,7 +437,12 @@ other.
 * **2.4.6.** The Android client should be loaded and ready to use in at most 5 seconds.
 * **2.4.7.** The system should be able to serve up to 1000 concurrent users.
 
-### 2.5 Integrity
+</details>
+<br>
+<details>
+<summary> <strong>2.5. Integrity</strong> </summary>
+<br>
+
 * **2.5.1.** All numeric amounts shall be accurate to two decimal points.
 * **2.5.2.** Consistency between latest back-up and system will be checked once in a week.
 * **2.5.3.** In case of any inconsistency between incoming requests and database, the operation related to the request should be terminated.
@@ -345,7 +450,12 @@ other.
 * **2.5.5.** An occasional log file should be generated once any inconsistency occurs.
 * **2.5.6.** All log files' syntax should be consistent with each other. Thereby not allowing any confusion.
 
-### 2.6 Security
+</details>
+<br>
+<details>
+<summary> <strong>2.6. Security</strong> </summary>
+<br>
+
 * **2.6.1.** Users shall be forced to change their password each year after signing up or latest password change.
 * **2.6.2.** After 5 unsuccessful login attempts, another try should be possible after 10 minutes has passed.
 * **2.6.3.** The user will be notified via an e-mail about exceedance of 5 unsuccessful login attempts.
@@ -357,7 +467,12 @@ other.
 * **2.6.9.** The system shall throw an inactivity timeout if no action is taken by the user for a specific time.
 * **2.6.10** Passwords shall not be shorter than 8 characters and include both non-numeric characters and numbers.
  
-### 2.7 Privacy
+</details>
+<br>
+<details>
+<summary> <strong>2.7. Privacy</strong> </summary>
+<br>
+
 * **2.7.1.** The system shall guarantee the security of user data including personal information and passwords.
     * **2.7.1.1** User privacy format can be in one of the two options.
         * **2.7.1.1.1** Profile details can be seen by everyone (public)
@@ -366,43 +481,71 @@ other.
 * **2.7.3.** Against web bots, the system should have reCaptcha human verification tools.
 * **2.7.4.** In login page of the web and Android application, the password shall not be visible unless the user chooses otherwise.
 
+</details>
+<br>
+<details>
+<summary> <strong>2.8. Database</strong> </summary>
+<br>
 
-
-### 2.8 Database
 * **2.8.1.** Any password of personal information about a user shall be encrypted before being put in the database.
 * **2.8.2.** Database architecture should allow fast operations to reduce latency.
 * **2.8.3.** Periodic backups shall be taken to ensure data is safe and sound.
 
-### 2.9 Annotations
+</details>
+<br>
+<details>
+<summary> <strong>2.9. Annotations</strong> </summary>
+<br>
+
 * **2.9.1.** The W3C Web Annotation Protocol shall be used to store annotations.
 * **2.9.2.** The annotations should be stored and retrieved in accordance with the protocol
 * **2.9.3.** Annotations shall be stored and retrieved with an API that is compliant with the standard
 * **2.9.4.** The annotations should be tested to assure validity. 
 * **2.9.5.** JSON-LD should be used for annotation representation as described in the W3C documentation.
 
-### 2.10 Robustness
+</details>
+<br>
+<details>
+<summary> <strong>2.10. Robustness</strong> </summary>
+<br>
+
 * **2.10.1.** In case of failure, the system should have a recovery time of at most 30 minutes.
 * **2.10.2.** Any errors and exceptions encountered will be handled if possible. Proper error message shall be produced for each occurrence of such events.
 
-### 2.11 Version
+</details>
+<br>
+<details>
+<summary> <strong>2.11. Version</strong> </summary>
+<br>
+
 * **2.11.1.** The application should be support XX or higher android version.
 * **2.11.2.** The application should be launched XX or higher android version.
 
-### 2.12 Localization
+</details>
+<br>
+<details>
+<summary> <strong>2.12. Localization</strong> </summary>
+<br>
+
 * **2.12.1.** The system will be accessible by native Turkish, English and French users.
 
-### 2.13 Voting
+</details>
+<br>
+<details>
+<summary> <strong>2.13. Voting</strong> </summary>
+<br>
+
 * **2.13.1** Number of collected votes shall define the popularity of comments.
 
-### 2.14 Location
-  * **2.14.1** The location of an event should be provided by Google Maps API.
-     * **2.14.1.1** Android application of the system shall provide compatibility with Google Maps application.
-     * **2.14.1.2** Web client of the system shall embed a Map in its body.
+</details>
+<br>
+<details>
+<summary> <strong>2.14. Location</strong> </summary>
+<br>
+
+* **2.14.1** The location of an event should be provided by Google Maps API.
+   * **2.14.1.1** Android application of the system shall provide compatibility with Google Maps application.
+   * **2.14.1.2** Web client of the system shall embed a Map in its body.
 
 </details>
-
-
-</li>
-</ol>
-
-
+</ul>
