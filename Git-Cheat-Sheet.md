@@ -1,4 +1,6 @@
-This page contains the mostly used git commands and their usage areas. Please refer to [Learn Git](https://github.com/bounswe/bounswe2018group9/wiki/Learn-Git) page for detailed info.
+This page contains the mostly used git commands and their usage areas.
+
+Please refer to [Learn Git](https://github.com/bounswe/bounswe2018group9/wiki/Learn-Git) page and **resources suggested** there for detailed info.
 
 ## Configure Your Git Profile 
 |    Usage      |     Command     |
