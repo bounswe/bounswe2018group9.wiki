@@ -44,17 +44,17 @@ This page contains the mostly used git commands and their usage areas. Please re
 * Save your changes
   * `git commit`
 
-## Work in isolation
+## Create isolation
 * Create a new branch
    * `git branch <branch>`
 * Switch to the newly created branch
    * `git checkout <branch>`
-* Make your changes
+* [Work in local](https://github.com/bounswe/bounswe2018group9/wiki/Git-Cheat-Sheet#work-in-local)
 
 ## Work together
 * Pull changes
   * `git pull <branch>`
-* Make your changes
+* [Work in local](https://github.com/bounswe/bounswe2018group9/wiki/Git-Cheat-Sheet#work-in-local)
 * Submit your changes
   * `git push <branch>`
 
@@ -63,7 +63,5 @@ This page contains the mostly used git commands and their usage areas. Please re
   * `git fetch <branch>`
 * Rebase new content to start of your branch
   * `git rebase <remote>/<branch>`
-* Continue your work
-
 * **Or one liner:**
   * `git pull --rebase <remote> <branch>`
