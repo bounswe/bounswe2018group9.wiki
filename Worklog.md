@@ -18,8 +18,8 @@
 
 | Resource | Task | Log | Workload (hour)|
 | :------: | :--: | :-: | :------: |
-| Oğuz Kaan Yüksel | **4.0.** |  Revision `Project Plan` | 1 hour 15 mins |
-
+| Oğuz Kaan Yüksel | **4.0.** | Revision `Project Plan` | 1 hour 15 mins |
+| Oğuz Kaan Yüksel | **4.0.** | Revision `Git Cheat Sheet` | 1 hour 15 mins |
 
 ## Resource Usage
 Fair allocation of tasks among team members
