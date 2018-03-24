@@ -24,6 +24,7 @@
 | Oğuz Kaan Yüksel | **4.0.** | Revision `Requirements Analysis` style | 1 hour 15 mins |
 | H.Özgür Akaoğlu | **4.2.3** | Drawing of the Class Diagram | 2 hours 30 mins |
 | Yusuf Kalaycı | **4.2.3** | Drawing of the Class Diagram | 3 hours |
+| Nazmican Çalık | **4.2.3** | Drawing of the Class Diagram | 3 hours |
 
 ## Resource Usage
 Fair allocation of tasks among team members
