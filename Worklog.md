@@ -7,6 +7,7 @@
 | Galip Ümit Yolcu | **4.1.** | Updates on Android Mockups after Review | 1.5 |
 | Galip Ümit Yolcu | **4.1.** | Web Mockup Review (Integrity with requirements) | 0.67 |
 | Özgür Akaoğlu | **4.2.3** | First Draft of Class Diagram | 4 |
+| Yusuf Kalaycı| **4.2.3** | First Draft of Class Diagram | 3.5 |
 | Kemal Tulum | **4.3.1.** | Update Worklog Structure | 0.5 |
 | Kemal Tulum | **4.4.** | Meeting Notes | 1 |
 | Serkan Özel | **4.5.2** | Editing Requirements & Reviewing | 1 |
@@ -22,6 +23,7 @@
 | Oğuz Kaan Yüksel | **4.0.** | Revision `Git Cheat Sheet` | 1 hour 15 mins |
 | Oğuz Kaan Yüksel | **4.0.** | Revision `Requirements Analysis` style | 1 hour 15 mins |
 | H.Özgür Akaoğlu | **4.2.3** | Drawing of the Class Diagram | 2 hours 30 mins |
+| Yusuf Kalaycı | **4.2.3** | Drawing of the Class Diagram | 3 hours |
 
 ## Resource Usage
 Fair allocation of tasks among team members
