@@ -1,19 +1,3 @@
-## Resource Usage
-Fair allocation of tasks among team members
-
-| Who | Man/hour |
-| :-: | :----: |
-| Nazmican Çalık | x hours |
-| Gökhan Tekel | x hours |
-| Didem Öngü | x hours |
-| Hamdi Özgür Akaoğlu | x hours |
-| İlyas Demirkıran | x hours |
-| Yusuf Kalaycı | x hours |
-| Serkan Özel | x hours |
-| Kemal Tulum | x hours |
-| Galip Ümit Yolcu | x hours |
-| Oğuz Kaan Yüksel | x hours |
-
 ### Week 5
 
 | Resource | Task | Log | Workload |
@@ -42,3 +26,25 @@ Fair allocation of tasks among team members
 | Serkan Özel | **4.0.** | Reflect & Review & Feedback | 0.5 | - | - |
 | - | **4.7.** | - | - | - | - |
 | - | **4.8.** | - | - | - | - |
+
+### Week 7
+
+| Resource | Task | Log | Workload (hour)|
+| :------: | :--: | :-: | :------: |
+
+
+## Resource Usage
+Fair allocation of tasks among team members
+
+| Who | Man/hour |
+| :-: | :----: |
+| Nazmican Çalık | x hours |
+| Gökhan Tekel | x hours |
+| Didem Öngü | x hours |
+| Hamdi Özgür Akaoğlu | x hours |
+| İlyas Demirkıran | x hours |
+| Yusuf Kalaycı | x hours |
+| Serkan Özel | x hours |
+| Kemal Tulum | x hours |
+| Galip Ümit Yolcu | x hours |
+| Oğuz Kaan Yüksel | x hours |
