@@ -1,6 +1,8 @@
 This page contains the mostly used git commands and their usage areas.
 
-Please refer to [Learn Git](https://github.com/bounswe/bounswe2018group9/wiki/Learn-Git) page and **resources suggested** there for detailed info.
+Please refer to [Learn Git](https://github.com/bounswe/bounswe2018group9/wiki/Learn-Git) page and [resources suggested](https://github.com/bounswe/bounswe2018group9/wiki/Learn-Git#resources) there for detailed info.
+
+For a more comprehensive cheatsheet, checkout [Atlassian Cheatsheet](https://www.atlassian.com/git/tutorials/atlassian-git-cheatsheet).
 
 ## Cheatsheet
 
