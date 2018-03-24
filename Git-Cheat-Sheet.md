@@ -33,7 +33,7 @@ This page contains the mostly used git commands and their usage areas. Please re
 | Show the differences between the given branches | git diff [first-branch]...[second-branch]|
 
 # How to's
-Follow actions below in correspondence with our [Contribution Guide](https://github.com/bounswe/bounswe2018group9/wiki/Contribution-Guide)
+Follow actions below in correspondence with our [Contribution Guide](https://github.com/bounswe/bounswe2018group9/wiki/Contribution-Guide).
 
 ## Work in local
 * Make your changes
