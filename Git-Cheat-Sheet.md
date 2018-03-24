@@ -2,19 +2,21 @@ This page contains the mostly used git commands and their usage areas.
 
 Please refer to [Learn Git](https://github.com/bounswe/bounswe2018group9/wiki/Learn-Git) page and **resources suggested** there for detailed info.
 
-## Configure Your Git Profile 
+## Cheatsheet
+
+### Configure Your Git Profile 
 |    Usage      |     Command     |
 | :---------------------: | :--------------------------: | 
 | Set your name | git config --global user.name "[name]" |
 | Set your e-mail | git config --global user.email "[email address]" |
 
-## Create Repositories 
+### Create Repositories 
 |    Usage      |     Command     |
 | :---------------------: | :--------------------------: | 
 | Initialize a repository | git init|
 | Clone a repository | git clone |
 
-## Make Changes  
+### Make Changes  
 |    Usage      |     Command     |
 | :---------------------: | :--------------------------: | 
 | Lists all new or modified files to be committed | git status|
@@ -24,7 +26,7 @@ Please refer to [Learn Git](https://github.com/bounswe/bounswe2018group9/wiki/Le
 | Unstage a file | git reset [file]|
 | Show the file differences | git diff [path]|
 
-## Group Changes/Branches
+### Group Changes/Branches
 |    Usage      |     Command     |
 | :---------------------: | :--------------------------: | 
 | List all local branches | git branch|
@@ -34,10 +36,10 @@ Please refer to [Learn Git](https://github.com/bounswe/bounswe2018group9/wiki/Le
 | Delete the given branch | git branch -d [branch-name]|
 | Show the differences between the given branches | git diff [first-branch]...[second-branch]|
 
-# How to's
+## How to's
 Follow actions below in correspondence with our [Contribution Guide](https://github.com/bounswe/bounswe2018group9/wiki/Contribution-Guide).
 
-## Work in local
+### Work in local
 * Make your changes
 * Add your changes to staging area by (_multiple directory or file_): 
   * `git add <file>`
@@ -46,21 +48,21 @@ Follow actions below in correspondence with our [Contribution Guide](https://git
 * Save your changes
   * `git commit`
 
-## Create isolation
+### Create isolation
 * Create a new branch
    * `git branch <branch>`
 * Switch to the newly created branch
    * `git checkout <branch>`
 * [Work in local](https://github.com/bounswe/bounswe2018group9/wiki/Git-Cheat-Sheet#work-in-local)
 
-## Work together
+### Work together
 * Pull changes
   * `git pull <branch>`
 * [Work in local](https://github.com/bounswe/bounswe2018group9/wiki/Git-Cheat-Sheet#work-in-local)
 * Submit your changes
   * `git push <branch>`
 
-## Handle conflicts
+### Handle conflicts
 * Retrieve new content
   * `git fetch <branch>`
 * Rebase new content to start of your branch
