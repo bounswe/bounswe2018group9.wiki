@@ -33,27 +33,37 @@ This page contains the mostly used git commands and their usage areas. Please re
 | Show the differences between the given branches | git diff [first-branch]...[second-branch]|
 
 # How to's
+
+
+## Work in local
+* Make your changes
+* Add your changes to staging area by (_multiple directory or file_): 
+  * `git add <file>`
+* Reset unwanted changes from staging
+  * `git reset <file>`
+* Save your changes
+  * `git commit`
+
 ## Work in isolation
-* First you should create a new local branch for your work e.g clang-tests.
-   * `git branch "your-branch-name"`
+* Create a new branch
+   * `git branch <branch>`
 * Switch to the newly created branch
-   * `git checkout "your-branch-name"`
-* Make your changes.
-* For merging with master branch, checkout to master branch.
-   * `git checkout master`
-* Sync your local master with remote master.
-   * `git pull origin master`
-* Merge your branch with `master`
-   * `git merge "your-branch-name"`
-   * In the case of a conflict:
-      * Open your text editor, and navigate to the file that has merge conflicts.
-      * To see the beginning of the merge conflict in your file, search the file for the conflict marker `<<<<<<<`.
-      * When you open the file in your text editor, you'll see the changes from the HEAD or base branch after the line `<<<<<<< HEAD`
-      * Next, you'll see `=======`, which divides your changes from the changes in the other branch, followed by `>>>>>>> BRANCH-NAME`
-      * Decide if you want to keep only your branch's changes, keep only the other branch's changes, or make a brand new change, which may incorporate changes from both branches. 
-      * Delete the conflict markers `<<<<<<<, =======, >>>>>>> ` and make the changes you want in the final merge.
-      * Finally add your changes and commit. `git add .` & `git commit -m "Resolved merge conflict by..."` 
-* Finally push your changes to remote repository.
-   * `git add .`
-   * `git commit -m "Message"`
-   * `git push origin master`
+   * `git checkout <branch>`
+* Make your changes
+
+## Work together
+* Pull changes
+  * `git pull <branch>`
+* Make your changes
+* Submit your changes
+  * `git push <branch>`
+
+## Handle conflicts
+* Retrieve new content
+  * `git fetch <branch>`
+* Rebase new content to start of your branch
+  * `git rebase <remote>/<branch>`
+* Continue your work
+
+* **Or one liner:**
+  * `git pull --rebase <remote> <branch>`
