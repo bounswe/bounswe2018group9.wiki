@@ -25,6 +25,8 @@
 | H.Özgür Akaoğlu | **4.2.3** | Drawing of the Class Diagram | 2 hours 30 mins |
 | Yusuf Kalaycı | **4.2.3** | Drawing of the Class Diagram | 3 hours |
 | Nazmican Çalık | **4.2.3** | Drawing of the Class Diagram | 3 hours |
+| Serkan Özel | **4.0** | Reflect & Review on Issues | 2 hours
+| Serkan Özel | **4.3?** | Review on Sequence Diagrams | 1.5 hours
 
 ## Resource Usage
 Fair allocation of tasks among team members
