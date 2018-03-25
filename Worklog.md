@@ -22,16 +22,18 @@
 
 | Resource | Task | Log | Workload (hour)|
 | :------: | :--: | :-: | :------: |
-| Oğuz Kaan Yüksel | **4.0.** | Revision `Project Plan` | 1 hour 15 mins |
-| Oğuz Kaan Yüksel | **4.0.** | Revision `Git Cheat Sheet` | 1 hour 15 mins |
-| Oğuz Kaan Yüksel | **4.0.** | Revision `Requirements Analysis` style | 1 hour 15 mins |
 | H.Özgür Akaoğlu | **4.2.3** | Drawing of the Class Diagram | 2 hours 30 mins |
 | Yusuf Kalaycı | **4.2.3** | Drawing of the Class Diagram | 3 hours |
 | Nazmican Çalık | **4.2.3** | Drawing of the Class Diagram | 3 hours |
-| Serkan Özel | **4.0** | Reflect & Review on Issues | 2 hours
-| Serkan Özel | **4.2.5** | Review on Sequence Diagrams | 1.5 hours
-| Galip Ümit Yolcu | **4.0** | Reflect & Review on Issues | 1 hour
-| Galip Ümit Yolcu | **** | Drawing Sequence Diagrams | 2.5 hours
+| Serkan Özel | **4.0** | Reflect & Review on Issues | 2 hours |
+| Serkan Özel | **4.2.5** | Review on Sequence Diagrams | 1.5 hours |
+| Galip Ümit Yolcu | **4.0** | Reflect & Review on Issues | 1 hour |
+| Galip Ümit Yolcu | **** | Drawing Sequence Diagrams | 2.5 hours |
+| Oğuz Kaan Yüksel | **4.0.** | Document `Meeting #7` | 1 hour |
+| Oğuz Kaan Yüksel | **4.0.** | Revision `Project Plan` | 1 hour 15 mins |
+| Oğuz Kaan Yüksel | **4.0.** | Revision `Git Cheat Sheet` | 1 hour 15 mins |
+| Oğuz Kaan Yüksel | **4.0.** | Revision `Requirements Analysis` style | 1 hour 15 mins |
+| Oğuz Kaan Yüksel | **4.5.** | Research on `Class and Sequence Diagrams` | 2 hours |
 
 ## Resource Usage
 Fair allocation of tasks among team members
