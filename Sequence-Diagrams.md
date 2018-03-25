@@ -11,4 +11,4 @@
 ![Vote Event](https://github.com/bounswe/bounswe2018group9/blob/resources/wiki/images/sequence_diagram_voteevent.png)
 
 **Trending Page**
-![Trending Page](https://github.com/bounswe/bounswe2018group9/blob/resources/wiki/images/sequence_diagram_trendingpage.pngup
+![Trending Page](https://github.com/bounswe/bounswe2018group9/blob/resources/wiki/images/sequence_diagram_trendingpage.png)
