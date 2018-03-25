@@ -1,6 +1,3 @@
-Status: Not complete (%80 Complete)
-This is not the complete Class Diagram, finished version will be added soon. 
-
 # Class Diagram
 <br/>
 
