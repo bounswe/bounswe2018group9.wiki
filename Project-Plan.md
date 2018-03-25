@@ -6,82 +6,16 @@ Project plan is the high level overview of our workflow of the project.
 
 Worklog holds the information such as _resource utilization and task workload_.
 
-## Milestones:
-* [Milestone #0 Initialization](https://github.com/bounswe/bounswe2018group9/wiki/Project-Plan#milestone-0-initialization)
-* [Milestone #1 Requirement Analysis](https://github.com/bounswe/bounswe2018group9/wiki/Project-Plan#milestone-1-requirement-analysis)
-* [Milestone #2 Project Planning](https://github.com/bounswe/bounswe2018group9/wiki/Project-Plan#milestone-2-project-planning)
-* [Milestone #3 Project Design](https://github.com/bounswe/bounswe2018group9/wiki/Project-Plan#milestone-3-project-design)
+### Milestones:
+* [Milestone #1 Meetup](https://github.com/bounswe/bounswe2018group9/wiki/Project-Plan#milestone-1-meetup)
+* [Milestone #2 Project Plan](https://github.com/bounswe/bounswe2018group9/wiki/Project-Plan#milestone-2-project-plan)
+* [Milestone #3 Project Analysis](https://github.com/bounswe/bounswe2018group9/wiki/Project-Plan#milestone-3-project-analysis)
+* [Milestone #4 Project Design](https://github.com/bounswe/bounswe2018group9/wiki/Project-Plan#milestone-4-project-design)
 
-## Milestone #0 Initialization
+#### Milestone #1 Meetup
 
-#### Timing: 11.02.2018 23:59
-#### Objectives:
-* Introducing ourselves by organizing personal pages on wiki
-* Setting up repository
-    * Editing Readme.md to describe the project.
-    * Preparing a good logo for our project.
-    * Setting up initial wiki page and adding useful information there.
-* Meeting face-to-face
-#### Deliverables:
-* [Personal pages](https://github.com/bounswe/bounswe2018group9/wiki/Authors)
-* [Readme](https://github.com/bounswe/bounswe2018group9/blob/master/README.md)
-* [Logo](https://raw.githubusercontent.com/bounswe/bounswe2018group9/master/wiki/images/logo.png)
-* [Meeting #1](https://github.com/bounswe/bounswe2018group9/wiki/Meeting-%231-(06.02.2018))
+#### Milestone #2 Project Plan
 
-## Milestone #1 Requirement Analysis
+#### Milestone #3 Project Analysis
 
-#### Timing: 25.02.2018 23:59
-#### Objectives:
-* Completing requirements analysis document.
-    * Documenting functional requirements
-        * Documenting user requirements
-        * Documenting system requirements
-    * Documenting nonfunctional requirements
-    * Meeting with the customer to get feedback
-    * Adding glossary part to requirements analysis.
-* Meeting face-to-face
-#### Deliverables:
-* [Requirements Analysis](https://github.com/bounswe/bounswe2018group9/wiki/Requirements-Analysis)
-* [Meeting #2](https://github.com/bounswe/bounswe2018group9/wiki/Meeting-%232-(12.02.2018))
-* [Customer Meeting #1](https://github.com/bounswe/bounswe2018group9/wiki/Customer-Meeting-%231-(15.02.2018))
-
-
-## Milestone #2 Project Planning
-
-#### Timing: 04.03.2018 23:59
-#### Objectives: 
-* Preparing a communication plan document
-    * Preparing a gantt chart using [Project Libre](https://www.projectlibre.com/).
-* Preparing project plan document
-* Meeting face-to-face.
-#### Deliverables:
-* [Project Plan](https://github.com/bounswe/bounswe2018group9/wiki/Project-Plan)
-* [Communication Plan](https://github.com/bounswe/bounswe2018group9/wiki/Communication-Plan)
-* [Meeting #3](https://github.com/bounswe/bounswe2018group9/wiki/Meeting-%233-(19.02.2018))
-
-## Milestone #3 Project Design
-
-#### Timeline: 15.04.2018 23:59
-#### Objectives: 
-* Creating mockups
-    * Web mockup
-        * Designing sign in, sign up draft
-        * Implementing sign in, sign up part
-    * Mobile mockup
-        * Designing sign in, sign up draft
-        * Implementing sign in, sign up part
-* Diagrams:
-    * Preparing use case diagrams
-    * Preparing class diagrams
-    * Preparing sequence diagrams
-* Tests:
-    * Unit testing
-    * User testing
-#### Deliverables:
-* Web Mockup
-* Mobile Mockup
-* Unit test
-* User test
-* Use case diagram
-* Class diagram
-* Sequence diagram
+#### Milestone #4 Project Design
