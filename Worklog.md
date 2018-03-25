@@ -8,6 +8,8 @@
 | Galip Ümit Yolcu | **4.1.** | Web Mockup Review (Integrity with requirements) | 40 mins |
 | Özgür Akaoğlu | **4.2.3** | First Draft of Class Diagram | 4 hours |
 | Yusuf Kalaycı| **4.2.3** | First Draft of Class Diagram | 3 hours 30 mins |
+| Yusuf Kalaycı | **4.0.** | Review Requirements Analysis | 30 mins |
+| Yusuf Kalaycı | **4.0** | Reflect & Review on Issues | 1 hour |
 | Kemal Tulum | **4.3.1.** | Update Worklog Structure | 30 mins |
 | Kemal Tulum | **4.4.** | Meeting Notes | 1 hour |
 | Serkan Özel | **4.5.2** | Editing Requirements & Reviewing | 1 hour |
