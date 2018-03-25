@@ -2,7 +2,7 @@
 
 * Location: Boğaziçi Northern Campus - BM, A5
 * Date: 19 March 2018
-* Time: 15:00 - 16:00
+* Time: 15:10 - 16:00
 
 ### Attendees
 
