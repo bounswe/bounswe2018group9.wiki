@@ -31,7 +31,7 @@ Worklog holds the information such as _resource utilization and task workload_.
 
 **Deliverables:**
 * [Meeting Template](https://github.com/bounswe/bounswe2018group9/blob/master/templates/MEETING.md)
-* [Meeting #1]https://github.com/bounswe/bounswe2018group9/wiki/Meeting-%231-(06.02.2018)
+* [Meeting #1](https://github.com/bounswe/bounswe2018group9/wiki/Meeting-%231-(06.02.2018))
 
 ## Milestone #2 Initialization
 **Timeline: 11.02.2018**
