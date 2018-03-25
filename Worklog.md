@@ -30,6 +30,8 @@
 | Nazmican Çalık | **4.2.3** | Drawing of the Class Diagram | 3 hours |
 | Serkan Özel | **4.0** | Reflect & Review on Issues | 2 hours
 | Serkan Özel | **4.2.5** | Review on Sequence Diagrams | 1.5 hours
+| Serkan Özel | **4.0** | Reflect & Review on Issues | 1 hour
+| Galip Ümit Yolcu | **** | Drawing Sequence Diagrams | 2 hours
 
 ## Resource Usage
 Fair allocation of tasks among team members
