@@ -24,6 +24,7 @@
 | :------: | :--: | :-: | :------: |
 | H.Özgür Akaoğlu | **4.2.** | Drawing of the Class Diagram | 2 hours 30 mins |
 | Yusuf Kalaycı | **4.2.** | Drawing of the Class Diagram | 3 hours |
+| Yusuf Kalaycı | **4.2.** | Drawing of the Class Diagram | 1 hour 30 mins |
 | Nazmican Çalık | **4.2.** | Drawing of the Class Diagram | 3 hours |
 | Serkan Özel | **4.0** | Reflect & Review on Issues | 2 hours |
 | Serkan Özel | **4.4.** | Review on Sequence Diagrams | 1.5 hours |
