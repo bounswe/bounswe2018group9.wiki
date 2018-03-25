@@ -23,23 +23,50 @@ Worklog holds the information such as _resource utilization and task workload_.
 
 
 ## Milestone #1 Meetup
+**Timeline: 06.02.2018**
 
 ## Milestone #2 Initialization
+**Timeline: 11.02.2018**
+
+**Objectives:**
+* Designing `README.md` to describe our project.
+* Design a `Wiki` page to represent our project.
+* Introduce ourselves by organizing personal wiki pages.
+* Setting up labels for issues.
+* Learn git.
+* Research about good repositories and learn from them.
+
+**Deliverables**
+* [README.md](https://github.com/bounswe/bounswe2018group9/blob/master/README.md)
+* [Wiki Design](https://github.com/bounswe/bounswe2018group9/wiki)
+* [Personal Wiki Pages](https://github.com/bounswe/bounswe2018group9/wiki/Authors)
+* [Labels](https://github.com/bounswe/bounswe2018group9/labels)
+* [Git Learning](https://github.com/bounswe/bounswe2018group9/wiki/Learn-Git)
+* [Repository Research](https://github.com/bounswe/bounswe2018group9/wiki/Our-Favorite-Repositories)
 
 ## Milestone #3 Project Plan
+**Timeline: 04.03.2018**
 
 ## Milestone #4 Project Analysis
+**Timeline: 25.02.2018**
 
 ### Milestone #4.1 Requirement Analysis
+**Timeline: 04.03.2018**
 
 ### Milestone #4.2 User - View Analysis
+**Timeline: 11.03.2018**
 
 ## Milestone #5 Project Design
+**Timeline: 17.04.2018**
 
 ### Milestone #5.1 Use Design
+**Timeline: 19.03.2018**
 
 ### Milestone #5.2 System Design
+**Timeline: 26.03.2018**
 
 ### Milestone #5.3 Test Design
+**Timeline: 09.04.2018**
 
 ### Milestone #5.4 API Design
+**Timeline: 16.04.2018**
