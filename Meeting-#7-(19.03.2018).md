@@ -20,14 +20,15 @@
 
 ## 2. Agenda
 
-* *2.1.* Status update. Review what we have done so far.
-* *2.2.* 
-
+* **2.0.** Status update.
+* **2.1.** Discuss whether we need non-entity types in `Class Diagrams`.
+* **2.2.** Discuss the general structure of the `Sequence Diagrams`.
+* **2.3.** Review and reschedule current distribution of the tasks.
 
 ## 3. Discussion
 
-* *3.1.* 
-* *3.2.* 
+* **3.1.**
+* **3.2.**
 
 ## 4. Actions
 
@@ -43,6 +44,7 @@
 | :------: | :------: | :---------: | :----: | :------: |
 | **4.1.** |  |  |  |  |
 | **4.1.** |  |  |  |  |
+
 * **5.1.** Status 1
 * **5.2.** Status 2
 
