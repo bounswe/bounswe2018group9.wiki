@@ -25,6 +25,7 @@
 | Resource | Task | Log | Workload (hour)|
 | :------: | :--: | :-: | :------: |
 | H.Özgür Akaoğlu | **4.2.** | Drawing of the Class Diagram | 2 hours 30 mins |
+| Yusuf Kalaycı | **4.0** | Reflect & Review on Issues | 1 hour 40 mins |
 | Yusuf Kalaycı | **4.2.** | Drawing of the Class Diagram | 3 hours |
 | Yusuf Kalaycı | **4.2.** | Drawing of the Class Diagram | 1 hour 30 mins |
 | Nazmican Çalık | **4.2.** | Drawing of the Class Diagram | 3 hours |
