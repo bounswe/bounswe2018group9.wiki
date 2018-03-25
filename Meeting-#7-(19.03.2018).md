@@ -38,7 +38,7 @@
 
 * **3.2.** As noted in **3.1.** remember that `Sequence Diagrams` _conveys some form of information_ about the system and they _are essentially thinking tools_. They contain some form of information flow among our classes and our sub-systems and they clarify that flow of information in our `System Design`. They are not just some things that _have absolute rigid form_ but they are _concepts, ideas, flows of information_ (same can also be said about `Class Diagrams` and other _UML diagrams_).
 
-  * **3.2.1.** We constructed a particular `Sequence Diagram` together from scratch and reached a consensus on how to design a `Sequence Diagram` on topics such as whether will we add _managers, whether will we add _entity classes_, what kind of information we should demonstrate on flows in _Sequence Diagrams_ and what kind of information is unnecessary. 
+  * **3.2.1.** We constructed a particular `Sequence Diagram` together from scratch and reached a consensus on how to design a `Sequence Diagram` on topics such as whether will we add _managers_, whether will we add _entity classes_, what kind of information we should demonstrate on flows in _Sequence Diagrams_ and what kind of information is unnecessary. 
   * **3.2.2.** _Managers_ will be used throughout the `Sequence Diagrams` and they represents the controllers on ECB concept. Additionally, entities and boundary objects can be used whenever they are necessary. We should determined and state information flow clearly and in accordance with our `System Design`. Moreover, we should clarify usage of the _actors_ in our `Sequence Diagrams`.
 
 * **3.3.** We tried to move our available resources to tasks at hand about `Class Diagrams` and `Sequence Diagrams` in a balanced fashion as stated on **4. Actions**.
