@@ -3,7 +3,7 @@
 **Sign-Up**
 ![signUp](https://github.com/bounswe/bounswe2018group9/blob/resources/wiki/images/Sign-Up.png)
 **Create Event**
-![create event](https://user-images.githubusercontent.com/36166597/37794663-30de0646-2e23-11e8-81d3-9d980417c4bf.png)
+![create event 1](https://user-images.githubusercontent.com/36166597/37878538-7581fe7c-3073-11e8-9dad-ca340e5214f1.png)
 **Post Comment on Event**
 ![Post Comment on Event](https://github.com/bounswe/bounswe2018group9/blob/resources/wiki/images/sequence_diagram_postcommentonevent.png)
 
