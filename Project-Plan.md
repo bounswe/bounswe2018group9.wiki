@@ -25,6 +25,14 @@ Worklog holds the information such as _resource utilization and task workload_.
 ## Milestone #1 Meetup
 **Timeline: 06.02.2018**
 
+**Objectives:**
+* Get to know each other.
+* Settle on a regular meeting scheduling and format.
+
+**Deliverables:**
+* [Meeting Template](https://github.com/bounswe/bounswe2018group9/blob/master/templates/MEETING.md)
+* [Meeting #1]https://github.com/bounswe/bounswe2018group9/wiki/Meeting-%231-(06.02.2018)
+
 ## Milestone #2 Initialization
 **Timeline: 11.02.2018**
 
