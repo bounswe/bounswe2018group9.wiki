@@ -12,8 +12,11 @@
 | Kemal Tulum | **4.4.** | Meeting Notes | 1 hour |
 | Serkan Özel | **4.5.2** | Editing Requirements & Reviewing | 1 hour |
 | Serkan Özel | **4.0.** | Reflect & Review & Feedback | 30 mins |
-| - | **4.7.** | - | - |
-| - | **4.8.** | - | - |
+| Oğuz Kaan Yüksel | **4.0.** | Review User Story & Scenario | 30 mins |
+| Oğuz Kaan Yüksel | **4.0.** | Review Requirements Analysis | 30 mins |
+| Oğuz Kaan Yüksel | **4.1.** | Review Mobile Mockups | 40 mins |
+| Oğuz Kaan Yüksel | **4.2.5.** | Study System Designing | 60 mins |
+| Oğuz Kaan Yüksel | **4.3.** | Worklog Documentation | 20 mins |
 
 ### Week 7
 
