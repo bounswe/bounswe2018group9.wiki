@@ -63,4 +63,9 @@
 
 ## 6. Resources
 
-* **6.1.** 
+* **6.1.** [What is Class Diagram?](https://www.visual-paradigm.com/guide/uml-unified-modeling-language/what-is-class-diagram/)
+* **6.2.** [Wikipedia - Class Diagrams](https://en.wikipedia.org/wiki/Class_diagram)
+* **6.3.** [Do classes in an UML class diagram always translate to entities in a conceptual data model? - Stack Overflow](https://stackoverflow.com/questions/13130781/do-classes-in-an-uml-class-diagram-always-translate-to-entities-in-a-conceptual)
+* **6.4.** [What is Sequence Diagram?](https://www.visual-paradigm.com/guide/uml-unified-modeling-language/what-is-sequence-diagram/)
+* **6.5.** [design - Shall the Database in a sequence diagram be represented as actor or boundary? - Software Engineering Stack Exchange](https://softwareengineering.stackexchange.com/questions/361710/shall-the-database-in-a-sequence-diagram-be-represented-as-actor-or-boundary)
+* **6.6.** [design - Sequence diagrams and the Implementation - Software Engineering Stack Exchange](https://softwareengineering.stackexchange.com/questions/249731/sequence-diagrams-and-the-implementation?rq=1)
