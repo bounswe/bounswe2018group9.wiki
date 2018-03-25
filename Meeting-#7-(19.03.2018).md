@@ -47,9 +47,11 @@
 
 |    ID    | Who | What | Deadline | Estimated Workload |
 | :------: | :-: | :--: | :------: | :----------------: |
-| **4.1.** | Oğuz Kaan Yüksel & Galip Ümit Yolcu & Nazmican Çalık | Get additional feedback on `Class Diagrams` | | 26 March 2018 - 23:59 |
-| **4.2.** | Oğuz Kaan Yüksel | | | |
-
+| **4.1.** | Oğuz Kaan Yüksel & Galip Ümit Yolcu & Nazmican Çalık | Get additional feedback on `Class Diagrams` | 20 March 2018 - 23:59 | |
+| **4.2.** | Nazmican Çalık & Hamdi Özgür Akaoğlu & Yusuf Kalaycı | `Class Diagrams` | 24 March 2018 - 23:59 |
+| **4.3.** | Gökhan Tekel & Didem Öngü & Serkan Özel & Kemal Tulum & Galip Ümit Yolcu | `Sequence Diagrams` | 24 March 2018 - 23:59 |
+| **4.4.** | Serkan Özel & Oğuz Kaan Yüksel | Review `UML Modeling` process | 25 March 2018 - 23:59 | |
+| **4.5.** | Oğuz Kaan Yüksel | Research on `System Modeling` | 23 March 2018 - 23:59 | |
 
 ## 5. Status
 
