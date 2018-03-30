@@ -23,9 +23,9 @@
 * [Mobile Mockups](https://github.com/bounswe/bounswe2018group9/wiki/Mobile-Mockups)
 
 ### :wrench:  Architecture Design
-* [Context Diagram](https://github.com/bounswe/bounswe2018group9/wiki/Context-Diagram)
+* [Context](https://github.com/bounswe/bounswe2018group9/wiki/Context)
 * [Classes](https://github.com/bounswe/bounswe2018group9/wiki/Classes)
-* [Class Diagrams](https://github.com/bounswe/bounswe2018group9/wiki/Class-Diagrams)
+* [Class Diagram](https://github.com/bounswe/bounswe2018group9/wiki/Class-Diagrams)
 * [Sequence Diagrams](https://github.com/bounswe/bounswe2018group9/wiki/Sequence-Diagrams)
 
 ## [ :information_source: Contribution Guide](https://github.com/bounswe/bounswe2018group9/wiki/Contribution-Guide)
