@@ -40,6 +40,7 @@
 | Oğuz Kaan Yüksel | **4.0.** | Revision `Git Cheat Sheet` | 1 hour 15 mins |
 | Oğuz Kaan Yüksel | **4.0.** | Revision `Requirements Analysis` style | 1 hour 15 mins |
 | Oğuz Kaan Yüksel | **4.0.** | Resolved some long standing issues | 30 mins |
+| Oğuz Kaan Yüksel | **4.0.** | Revision `Milestones` | 1 hour |
 | Oğuz Kaan Yüksel | **4.5.** | Research on `Class and Sequence Diagrams` | 2 hours |
 
 ### Week 8
