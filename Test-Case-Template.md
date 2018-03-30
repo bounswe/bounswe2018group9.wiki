@@ -15,19 +15,15 @@
 
 <tr>
 
-<td> Steps </td>
+<td> Step </td>
 
-<td> Test Steps </td>
+<td> Action </td>
 
-<td> Test Data </td>
-
-<td> Expected Result </td>
-
-<td> Actual Result </td>
+<td> Expected System Response </td>
 
 <td> Pass/Fail </td>
 
-<td> Notes </td>
+<td> Comment </td>
 
 </tr>
 
