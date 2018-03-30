@@ -42,6 +42,8 @@
 | Oğuz Kaan Yüksel | **4.0.** | Resolved some long standing issues | 30 mins |
 | Oğuz Kaan Yüksel | **4.5.** | Research on `Class and Sequence Diagrams` | 2 hours |
 
+### Week 8
+| Serkan Özel | **?** | Draw change profile test case's initial version & issue exploration| 1 hours |
 ## Resource Usage
 Fair allocation of tasks among team members
 
