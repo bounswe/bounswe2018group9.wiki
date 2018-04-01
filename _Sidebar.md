@@ -4,7 +4,8 @@
 
 #### :clipboard: Description
 
-* [ Requirements Analysis](https://github.com/bounswe/bounswe2018group9/wiki/Requirements-Analysis)
+* [Requirements Analysis](https://github.com/bounswe/bounswe2018group9/wiki/Requirements-Analysis)
+* [User Personas & Scenarios](https://github.com/bounswe/bounswe2018group9/wiki/User-Personas-&-Scenarios)
 
 ####  :bar_chart: Initial Plan
 
@@ -12,17 +13,17 @@
 * [Project Plan](https://github.com/bounswe/bounswe2018group9/wiki/Project-Plan)
 * [Worklog](https://github.com/bounswe/bounswe2018group9/wiki/Worklog)
 
-#### :girl: Use Design
-
-* [User Personas & Scenarios](https://github.com/bounswe/bounswe2018group9/wiki/User-Personas-&-Scenarios)
-* [Use Case Diagrams](https://github.com/bounswe/bounswe2018group9/wiki/Use-Case-Diagrams)
-
-####  :file_folder: Interface Design
+####  :file_folder: Interface Analysis
 * [Mockups(Both)](https://github.com/bounswe/bounswe2018group9/wiki/Mockups(Both))
 * [Web Mockups](https://github.com/bounswe/bounswe2018group9/wiki/Web-Mockups)
 * [Mobile Mockups](https://github.com/bounswe/bounswe2018group9/wiki/Mobile-Mockups)
 
-### :wrench:  Architecture Design
+#### :girl: Use Design
+
+* [Use Cases](https://github.com/bounswe/bounswe2018group9/wiki/Use-Cases)
+* [Use Case Diagrams](https://github.com/bounswe/bounswe2018group9/wiki/Use-Case-Diagrams)
+
+#### :wrench:  System Design
 * [Context](https://github.com/bounswe/bounswe2018group9/wiki/Context)
 * [Classes](https://github.com/bounswe/bounswe2018group9/wiki/Classes)
 * [Class Diagram](https://github.com/bounswe/bounswe2018group9/wiki/Class-Diagrams)
