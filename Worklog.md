@@ -44,7 +44,10 @@
 | Oğuz Kaan Yüksel | **4.5.** | Research on `Class and Sequence Diagrams` | 2 hours |
 
 ### Week 8
+| Resource | Task | Log | Workload (hour)|
+| :------: | :--: | :-: | :------: |
 | Serkan Özel | **?** | Draw change profile test case's initial version & issue exploration| 1 hours |
+| Galip Ümit Yolcu | **?** | Review and Edit Sequence Diagram | 1 hour |
 ## Resource Usage
 Fair allocation of tasks among team members
 
