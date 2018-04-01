@@ -16,5 +16,8 @@
 **Vote Event**
 ![Vote Event](https://github.com/bounswe/bounswe2018group9/blob/resources/wiki/images/sequence_diagram_voteevent.png)
 
+**Search**
+![search 3](https://user-images.githubusercontent.com/36166597/38175692-30c15e4c-35e9-11e8-9206-c768bcc9b4b1.png)
+
 **Trending Page**
 ![Trending Page](https://github.com/bounswe/bounswe2018group9/blob/resources/wiki/images/sequence_diagram_trendingpage.png)
