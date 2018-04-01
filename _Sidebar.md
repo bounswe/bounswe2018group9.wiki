@@ -7,7 +7,7 @@
 * [Requirements Analysis](https://github.com/bounswe/bounswe2018group9/wiki/Requirements-Analysis)
 * [User Personas & Scenarios](https://github.com/bounswe/bounswe2018group9/wiki/User-Personas-&-Scenarios)
 
-####  :bar_chart: Initial Plan
+####  :bar_chart: Plan
 
 * [Communication Plan](https://github.com/bounswe/bounswe2018group9/wiki/Communication-Plan)
 * [Project Plan](https://github.com/bounswe/bounswe2018group9/wiki/Project-Plan)
