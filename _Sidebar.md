@@ -29,6 +29,12 @@
 * [Class Diagram](https://github.com/bounswe/bounswe2018group9/wiki/Class-Diagrams)
 * [Sequence Diagrams](https://github.com/bounswe/bounswe2018group9/wiki/Sequence-Diagrams)
 
+#### API Design
+* [API Interface](https://github.com/bounswe/bounswe2018group9/wiki/API-Interface)
+
+#### Testing
+* [Acceptance Tests](https://github.com/bounswe/bounswe2018group9/wiki/Acceptance-Tests)
+
 ## [ :information_source: Contribution Guide](https://github.com/bounswe/bounswe2018group9/wiki/Contribution-Guide)
 * [Issues](https://github.com/bounswe/bounswe2018group9/wiki/Issues)
 * [Commits](https://github.com/bounswe/bounswe2018group9/wiki/Commits)
