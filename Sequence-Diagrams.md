@@ -5,7 +5,7 @@
 ![signUp](https://github.com/bounswe/bounswe2018group9/blob/resources/wiki/images/Sign-Up.png)
 
 **Create Event**
-![create event 1](https://user-images.githubusercontent.com/36166597/37878538-7581fe7c-3073-11e8-9dad-ca340e5214f1.png)
+![create event 2](https://user-images.githubusercontent.com/36166597/38175766-616072b2-35ea-11e8-9bce-202d5d5ae943.png)
 
 **Edit Event**
 ![Edit Event](https://github.com/bounswe/bounswe2018group9/blob/resources/wiki/images/sequence_diagram_editevent.png)
