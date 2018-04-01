@@ -16,6 +16,7 @@
 <p><b>Executed by</b>: …</p>
 
 <p><b>Related Requirement</b>: 
+
 * willAttendUser (Req: 1.2.6.1, 1.2.6.3)
 * maybeAttendUser (Req: 1.2.6.1, 1.2.6.3)
 * notAttendUser (Req: 1.2.6.1, 1.2.6.3)
