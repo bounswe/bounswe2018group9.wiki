@@ -29,6 +29,12 @@
 
 |    ID    | Who | What | Deadline | Estimated Workload |
 | :------: | :-: | :--: | :------: | :----------------: |
+| **4.1.** | Kemal Tulum | Clarify `Annotation`s | 01 April 2018 - 23:59 | 3 hours |
+| **4.2.** | Nazmican Çalık & Hamdi Özgür Akaoğlu | `Use Case & Use Case Diagrams` | 01 April 2018 - 23:59 | 6 hours |
+| **4.3.** | Didem Öngü & Galip Ümit Yolcu | `Sequence Diagrams` review | 01 April 2018 - 23:59 | 6 hours |
+| **4.4.** | Serkan Özel & Gökhan Tekel & Yusuf Kalaycı & İlyas Demirkıran | `Acceptance Tests` | 01 April 2018 - 23:59 | 12 hours |
+| **4.5.** | Oğuz Kaan Yüksel | `Repository Overhaul` | 01 April 2018 - 23:59 | 3 hours |
+
 
 ## 5. Status
 
