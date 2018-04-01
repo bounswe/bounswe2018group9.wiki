@@ -110,7 +110,32 @@ Worklog holds the information such as _resource utilization and task workload_.
 ## Milestone #9 Review
 **Timeline: 31.12.2018**
 
+**Objectives:**
+
+* Assure consistence and coherence among project.
+* Assure quality of our project with multiple eyes seeing over every deliverable/product in the project.
+* Understand _where we are at_ and _where should we_ instead?
+* Integrate more _involved, throughout and specialized_ **review & reflect & feedback** work cycles which represent our agile team philosophy.
+
 ### Milestone #9.1 Review #1
+
+**Objectives:**
+
+* Assure a quality and a fluid navigation of the project.
+* Assure the coherence and completeness of project requirements.
+* Revision project plan to reflect workflow and the status of the project better.
+* Assure the coherence and completeness of user personas & scenarios.
+* Assure the coherence and completeness of web & mobile mockups.
+
+**Deliverables:**
+
+* [README.md _revised_](https://github.com/bounswe/bounswe2018group9/blob/master/README.md)
+* [Wiki Home Page _(revised)_](https://github.com/bounswe/bounswe2018group9/wiki)
+* [Requirements Analysis _(revised)_](https://github.com/bounswe/bounswe2018group9/wiki/Requirements-Analysis)
+* [Project Plan _(revised)_](https://github.com/bounswe/bounswe2018group9/wiki/Project-Plan)
+* [Worklog](https://github.com/bounswe/bounswe2018group9/wiki/Worklog)
+* [User Personas & Scenarios _(revised)_](https://github.com/bounswe/bounswe2018group9/wiki/User-Personas-&-Scenarios)
+* [Mockups _(revised)_](https://github.com/bounswe/bounswe2018group9/wiki/Mockups(Both))
 
 ### Milestone #9.2 Review #2
 
