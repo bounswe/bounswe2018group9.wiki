@@ -48,7 +48,7 @@ Worklog holds the information such as _resource utilization and task workload_.
 * Learn git.
 * Research about good repositories and learn from them.
 
-**Deliverables**
+**Deliverables:**
 * [README.md](https://github.com/bounswe/bounswe2018group9/blob/master/README.md)
 * [Wiki Design](https://github.com/bounswe/bounswe2018group9/wiki)
 * [Personal Wiki Pages](https://github.com/bounswe/bounswe2018group9/wiki/Authors)
@@ -58,6 +58,19 @@ Worklog holds the information such as _resource utilization and task workload_.
 
 ## Milestone #3 Planning
 **Timeline: 04.03.2018**
+
+**Objectives:**
+* Create a clear and concise `Communication Plan` reflecting the interaction among the members of the group.
+* Design a high-level `Project Plan` that can provide information on and _also help manage the concerns of_ the following questions:
+  * What _is_ the general direction of the project?
+  * Where _should_ be the project at a specific time?
+  * Where _is_ the project at a specific time?
+  * Where _does_ our resources used?
+  * What _are_ our dependencies among the tasks?
+
+**Deliverables:**
+* [Communication Plan](https://github.com/bounswe/bounswe2018group9/wiki/Communication-Plan)
+* [Project Plan](https://github.com/bounswe/bounswe2018group9/wiki/Project-Plan)
 
 ## Milestone #4 Analysis
 **Timeline: 25.02.2018**
@@ -87,10 +100,10 @@ Worklog holds the information such as _resource utilization and task workload_.
 **Timeline: 09.04.2018**
 
 ## Milestone #7 Implementation
-** Timeline: 09.12.2018**
+**Timeline: 09.12.2018**
 
 ## Milestone #8 Presentation
-** Timeline: 31.12.2018**
+**Timeline: 31.12.2018**
 
 ## Milestone #9 Review
-** Timeline: 31.12.2018**
+**Timeline: 31.12.2018**
