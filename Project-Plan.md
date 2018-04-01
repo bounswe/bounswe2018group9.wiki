@@ -129,7 +129,7 @@ Worklog holds the information such as _resource utilization and task workload_.
 
 **Deliverables:**
 
-* [README.md _revised_](https://github.com/bounswe/bounswe2018group9/blob/master/README.md)
+* [README.md _(revised)_](https://github.com/bounswe/bounswe2018group9/blob/master/README.md)
 * [Wiki Home Page _(revised)_](https://github.com/bounswe/bounswe2018group9/wiki)
 * [Requirements Analysis _(revised)_](https://github.com/bounswe/bounswe2018group9/wiki/Requirements-Analysis)
 * [Project Plan _(revised)_](https://github.com/bounswe/bounswe2018group9/wiki/Project-Plan)
