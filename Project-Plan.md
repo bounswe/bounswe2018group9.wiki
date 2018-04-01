@@ -123,7 +123,7 @@ Worklog holds the information such as _resource utilization and task workload_.
 **Timeline: 23.12.2018**
 
 ### Milestone #6.1 Acceptance Testing
-**Timeline: 09.04.2018**
+**Timeline: 02.04.2018**
 
 **Deliverables:**
 * [Acceptance Tests](https://github.com/bounswe/bounswe2018group9/wiki/Acceptance-Tests)
