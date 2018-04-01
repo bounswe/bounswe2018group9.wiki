@@ -24,7 +24,9 @@ Worklog holds the information such as _resource utilization and task workload_.
 * [Milestone #7 Implementation](https://github.com/bounswe/bounswe2018group9/wiki/Project-Plan#milestone-7-implementation)
 * [Milestone #8 Presentation](https://github.com/bounswe/bounswe2018group9/wiki/Project-Plan#milestone-8-presentation)
 * [Milestone #9 Review](https://github.com/bounswe/bounswe2018group9/wiki/Project-Plan#milestone-9-review)
-
+  * [Milestone #9.1 Review #1](https://github.com/bounswe/bounswe2018group9/wiki/Project-Plan#milestone-91-review-1)
+  * [Milestone #9.2 Review #2](https://github.com/bounswe/bounswe2018group9/wiki/Project-Plan#milestone-91-review-1)
+  * [Milestone #9.3 Review #3 (Semester Final)](https://github.com/bounswe/bounswe2018group9/wiki/Project-Plan#milestone-93-review-3-semester-final)
 
 ## Milestone #1 Meetup
 **Timeline: 06.02.2018**
