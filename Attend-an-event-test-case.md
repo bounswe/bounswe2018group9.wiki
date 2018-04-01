@@ -23,12 +23,6 @@
 * notAttendedUser (Req: 1.2.6.2)
 * eventList (Req: 1.2.11.1.2 and 1.2.11.1.3)
 
-
-
-
-
-
-
 </p>
 
 <p><b>Preconditions</b>: 
@@ -150,7 +144,7 @@
 
 <td> 6 </td>
 
-<td> * Print/Download the ticket created. </td>
+<td> Print/Download the ticket created. </td>
 
 <td> Create ticket file. When download button pressed, serve the ticket file to user.   </td>
 
@@ -162,9 +156,11 @@
 </table>
 
 <p><b>Postconditions</b>: 
+
 * The user is now willAttendUser of the event.
 * Payment data is stored.
 * Ticket file is stored.
+
 </p>
 
   
