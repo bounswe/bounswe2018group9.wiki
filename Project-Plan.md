@@ -77,11 +77,22 @@ Worklog holds the information such as _resource utilization and task workload_.
 ## Milestone #4 Analysis
 **Timeline: 25.02.2018**
 
+**Objectives:**
+
 ### Milestone #4.1 Requirement Analysis
 **Timeline: 04.03.2018**
 
+**Objectives:**
+
+**Deliverables:**
+* [Requirement Analysis](https://github.com/bounswe/bounswe2018group9/wiki/Requirements-Analysis)
+
 ### Milestone #4.2 User - View Analysis
 **Timeline: 11.03.2018**
+
+**Deliverables:**
+* [User Personas & Scenarios](https://github.com/bounswe/bounswe2018group9/wiki/User-Personas-&-Scenarios)
+* [Mockups](https://github.com/bounswe/bounswe2018group9/wiki/Mockups(Both))
 
 ## Milestone #5 Design
 **Timeline: 17.04.2018**
@@ -89,17 +100,33 @@ Worklog holds the information such as _resource utilization and task workload_.
 ### Milestone #5.1 Use Design
 **Timeline: 19.03.2018**
 
+**Deliverables:**
+* [Use Cases](https://github.com/bounswe/bounswe2018group9/wiki/Use-Cases)
+* [Use Case Diagrams](https://github.com/bounswe/bounswe2018group9/wiki/Use-Case-Diagrams)
+
 ### Milestone #5.2 System Design
 **Timeline: 26.03.2018**
 
+**Deliverables:**
+* [Context](https://github.com/bounswe/bounswe2018group9/wiki/Context)
+* [Classes](https://github.com/bounswe/bounswe2018group9/wiki/Classes)
+* [Class Diagrams](https://github.com/bounswe/bounswe2018group9/wiki/Class-Diagrams)
+* [Sequence Diagrams](https://github.com/bounswe/bounswe2018group9/wiki/Sequence-Diagrams)
+
 ### Milestone #5.3 API Design
 **Timeline: 16.04.2018**
+
+**Deliverables:**
+* [API Interface](https://github.com/bounswe/bounswe2018group9/wiki/API-Interface)
 
 ## Milestone #6 Testing
 **Timeline: 23.12.2018**
 
 ### Milestone #6.1 Acceptance Testing
 **Timeline: 09.04.2018**
+
+**Deliverables:**
+* [Acceptance Tests](https://github.com/bounswe/bounswe2018group9/wiki/Acceptance-Tests)
 
 ## Milestone #7 Implementation
 **Timeline: 09.12.2018**
