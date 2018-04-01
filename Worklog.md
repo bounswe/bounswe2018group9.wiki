@@ -47,8 +47,8 @@
 ### Week 8
 | Resource | Task | Log | Workload (hour)|
 | :------: | :--: | :-: | :------: |
-| Serkan Özel | **?** | Draw change profile test case's initial version & issue exploration| 1 hours |
-| Galip Ümit Yolcu | **?** | Review and Edit Sequence Diagram | 1 hour |
+| Serkan Özel | **4.4** | Draw change profile test case's initial version & issue exploration| 1 hours |
+| Galip Ümit Yolcu | **4.3** | Review and Edit Sequence Diagram | 1 hour |
 | Oğuz Kaan Yüksel | **4.0.** | Clean up `resources` branch | 2 hour |
 | Oğuz Kaan Yüksel | **4.0.** | Restate Milestones | 1 hour 20 mins |
 
