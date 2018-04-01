@@ -7,10 +7,6 @@
 
 <p><b>Description</b>: Test if users can change their profile settings.</p>
 
-<p><b>System</b>: </p>
-
-<p><b>Subsystem</b>: …</p>
-
 <p><b>Design Time</b>: 31.03.2018</p>
 
 <p><b>Designed by</b>: Serkan Özel</p>
