@@ -107,3 +107,9 @@ Worklog holds the information such as _resource utilization and task workload_.
 
 ## Milestone #9 Review
 **Timeline: 31.12.2018**
+
+### Milestone #9.1 Review #1
+
+### Milestone #9.2 Review #2
+
+### Milestone #9.3 Review #3 (Semester Final)
