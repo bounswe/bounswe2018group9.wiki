@@ -19,8 +19,11 @@ Worklog holds the information such as _resource utilization and task workload_.
   * [Milestone #5.1 Use Design](https://github.com/bounswe/bounswe2018group9/wiki/Project-Plan#milestone-51-use-design)
   * [Milestone #5.2 System Design](https://github.com/bounswe/bounswe2018group9/wiki/Project-Plan#milestone-52-system-design)
   * [Milestone #5.3 API Design](https://github.com/bounswe/bounswe2018group9/wiki/Project-Planmilestone-53-api-design)
-* [Milestone #6 Testing](https://github.com/bounswe/bounswe2018group9/wiki/Project-Plan#milestone-5-design)
+* [Milestone #6 Testing](https://github.com/bounswe/bounswe2018group9/wiki/Project-Plan#milestone-6-testing)
   * [Milestone #6.1 Acceptance Testing](https://github.com/bounswe/bounswe2018group9/wiki/Project-Plan#milestone-61-acceptance-testing)
+* [Milestone #7 Implementation](https://github.com/bounswe/bounswe2018group9/wiki/Project-Plan#milestone-7-implementation)
+* [Milestone #8 Presentation](https://github.com/bounswe/bounswe2018group9/wiki/Project-Plan#milestone-8-presentation)
+* [Milestone #9 Review](https://github.com/bounswe/bounswe2018group9/wiki/Project-Plan#milestone-9-review)
 
 
 ## Milestone #1 Meetup
@@ -82,3 +85,12 @@ Worklog holds the information such as _resource utilization and task workload_.
 
 ### Milestone #6.1 Acceptance Testing
 **Timeline: 09.04.2018**
+
+## Milestone #7 Implementation
+** Timeline: 09.12.2018**
+
+## Milestone #8 Presentation
+** Timeline: 31.12.2018**
+
+## Milestone #9 Review
+** Timeline: 31.12.2018**
