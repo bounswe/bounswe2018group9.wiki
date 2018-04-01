@@ -42,6 +42,7 @@
 | Oğuz Kaan Yüksel | **4.0.** | Resolved some long standing issues | 30 mins |
 | Oğuz Kaan Yüksel | **4.0.** | Revision `Milestones` | 1 hour |
 | Oğuz Kaan Yüksel | **4.5.** | Research on `Class and Sequence Diagrams` | 2 hours |
+| Kemal Tulum | **4.3.** | Drawing Sequence Diagrams` | 2 hours |
 
 ### Week 8
 | Resource | Task | Log | Workload (hour)|
