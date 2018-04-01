@@ -30,9 +30,18 @@
 
 </p>
 
-<p><b>Preconditions</b>: User have successfully logged in and navigated into setting/profile page.<p>
+<p><b>Preconditions</b>: 
+
+User is a member of actopus.
+User have successfully logged in and navigated into setting/profile page.
+
+
+<p>
 
 <p><b>Steps</b>:</p>
+
+* Enter information 
+* Click Save
 
 <table>
 
@@ -54,9 +63,9 @@
 
 <td> 1 </td>
 
-<td> – </td>
+<td> Enter information </td>
 
-<td> – </td>
+<td> Show entered information. </td>
 
 <td> – </td>
 
@@ -68,15 +77,18 @@
 
 <td> 2 </td>
 
-<td> – </td>
+<td> Click Save. </td>
 
-<td> – </td>
+<td> Check if the data are valid. If so, All the changes are stored. memberUser.update(information) is called. Else go to 1 and display error message. </td>
 
 <td> – </td>
 
 <td> – </td>
 
 </tr>
+
+
+<tr>
 
 </table>
 
