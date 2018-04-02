@@ -53,6 +53,8 @@
 | Oğuz Kaan Yüksel | **4.0.** | Restate Milestones | 1 hour 20 mins |
 | Yusuf Kalaycı | **4.4.** | Create an Event Test Case| 2 hour 20 mins |
 | Yusuf Kalaycı | **4.4.** | Follow a User Test Case| 2 hour |
+| İlyas Demirkıran | **4.4.** | Search an event case| 1 hour |
+| İlyas Demirkıran | **4.4.** | Recommendation case| 1 hour |
 
 
 ## Resource Usage
