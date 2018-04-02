@@ -9,4 +9,5 @@ https://github.com/bounswe/bounswe2018group9/wiki/Change-profile-test-case
 * #3 Attend an event:
 https://github.com/bounswe/bounswe2018group9/wiki/Attend-an-event-test-case
 
-*
+* #4 Follow a user:
+https://github.com/bounswe/bounswe2018group9/wiki/Follow-a-User-Test-Case
