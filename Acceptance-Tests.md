@@ -11,3 +11,8 @@ https://github.com/bounswe/bounswe2018group9/wiki/Attend-an-event-test-case
 
 * #4 Follow a user:
 https://github.com/bounswe/bounswe2018group9/wiki/Follow-a-User-Test-Case
+
+* #5 Search an event:
+
+* #6 Recommendation:
+https://github.com/bounswe/bounswe2018group9/wiki/Recommendation-case
