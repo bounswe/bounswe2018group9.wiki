@@ -12,7 +12,7 @@
 
 <p><b>Executed by</b>: …</p>
 
-<p><b>Related Requirement</b>: 
+<p><b>Related Requirement</b>:</p> 
 * Events  (Requirements 1.2.6)
 * System shall store attendance information for passed events, either attended or not.(Req:1.2.6.2)
 * createEvent() (Requirement 1.1.6.1.2. )
