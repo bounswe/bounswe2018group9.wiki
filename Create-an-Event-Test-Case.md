@@ -40,7 +40,7 @@ User have successfully signed in and navigated into setting/profile page.
 
 * Go to event creation 
 * Choose event 
-* Enter requirement information
+* Enter required information
 * Click save 
 
 <table>
