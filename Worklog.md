@@ -51,6 +51,8 @@
 | Galip Ümit Yolcu | **4.3** | Review and Edit Sequence Diagram | 1 hour |
 | Oğuz Kaan Yüksel | **4.0.** | Clean up `resources` branch | 2 hour |
 | Oğuz Kaan Yüksel | **4.0.** | Restate Milestones | 1 hour 20 mins |
+| Oğuz Kaan Yüksel | **4.0.** | Fill and Track `Project Plan` | 30 mins |
+| Oğuz Kaan Yüksel | **4.3.** | Review `Sequence Diagrams` | 30 mins |
 | Yusuf Kalaycı | **4.4.** | Create an Event Test Case| 2 hour 20 mins |
 | Yusuf Kalaycı | **4.4.** | Follow a User Test Case| 2 hour |
 | İlyas Demirkıran | **4.4.** | Search an event case| 1 hour |
