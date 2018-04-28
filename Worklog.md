@@ -63,6 +63,10 @@
 | :------: | :--: | :-: | :------: |
 | Oğuz Kaan Yüksel | **4.1.** | `API Design` | 8 hours |
 
+### Week 11 & 12 (Break)
+| Resource | Task | Log | Workload (hour)|
+| :------: | :--: | :-: | :------: |
+
 ## Resource Usage
 Fair allocation of tasks among team members
 
