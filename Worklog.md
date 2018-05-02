@@ -19,6 +19,8 @@
 | Oğuz Kaan Yüksel | **4.1.** | Review Mobile Mockups | 40 mins |
 | Oğuz Kaan Yüksel | **4.2.5.** | Study `System Designing and Modeling` | 60 mins |
 | Oğuz Kaan Yüksel | **4.3.** | Worklog Documentation | 20 mins |
+| Gokhan Tekel | **4.5.2** | Editing Requirements & Reviewing | 50 mins |
+| Gokhan Tekel | **4.0.** | Reflect & Review & Feedback | 45 mins |
 
 ### Week 7
 
@@ -43,7 +45,8 @@
 | Oğuz Kaan Yüksel | **4.0.** | Revision `Milestones` | 1 hour |
 | Oğuz Kaan Yüksel | **4.5.** | Research on `Class and Sequence Diagrams` | 2 hours |
 | Kemal Tulum | **4.3.** | Drawing Sequence Diagrams` | 2 hours |
-
+| Gokhan Tekel | **4.0** | Reflect & Review on Issues | 1.5 hours |
+| Gokhan Tekel | **4.4.** | Review on Sequence Diagrams | 1 hours |
 ### Week 8
 | Resource | Task | Log | Workload (hour)|
 | :------: | :--: | :-: | :------: |
