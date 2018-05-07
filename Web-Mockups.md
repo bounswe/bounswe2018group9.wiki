@@ -1,14 +1,58 @@
 
-![Sign ın](https://github.com/bounswe/bounswe2018group9/blob/resources/wiki/images/1%20-%20Home%20page%20Seyda%20Karagoz.png)
+![](https://raw.githubusercontent.com/bounswe/bounswe2018group9/resources/wiki/images/1.jpeg)
 
-![Feed](https://github.com/bounswe/bounswe2018group9/blob/resources/wiki/images/1%20-%20Feed%20page%20Seyda%20Karagoz%20.png)
+***
 
+![](https://raw.githubusercontent.com/bounswe/bounswe2018group9/resources/wiki/images/2.jpeg)
 
-![Profile Page](https://github.com/bounswe/bounswe2018group9/blob/resources/wiki/images/1%20-%20Profile%20page%20Seyda%20Karagoz.png)
+***
 
+![](https://raw.githubusercontent.com/bounswe/bounswe2018group9/resources/wiki/images/3.jpeg)
 
-![Event](https://github.com/bounswe/bounswe2018group9/blob/resources/wiki/images/Event%20Cration%20Page%20Seyda%20Karagoz.png)
+***
 
-![Sign up](https://github.com/bounswe/bounswe2018group9/blob/resources/wiki/images/signup.png)
-![Recomendation](https://github.com/bounswe/bounswe2018group9/blob/resources/wiki/images/muhittin_recommendations.png)
-![Location Based Search](https://github.com/bounswe/bounswe2018group9/blob/resources/wiki/images/muhittin_location.png)
+![](https://raw.githubusercontent.com/bounswe/bounswe2018group9/resources/wiki/images/4.jpeg)
+
+***
+
+![](https://raw.githubusercontent.com/bounswe/bounswe2018group9/resources/wiki/images/5.jpeg)
+
+***
+
+![](https://raw.githubusercontent.com/bounswe/bounswe2018group9/resources/wiki/images/6.jpeg)
+
+***
+
+![](https://raw.githubusercontent.com/bounswe/bounswe2018group9/resources/wiki/images/7.jpeg)
+
+***
+
+![](https://raw.githubusercontent.com/bounswe/bounswe2018group9/resources/wiki/images/8.jpeg)
+
+***
+
+![](https://raw.githubusercontent.com/bounswe/bounswe2018group9/resources/wiki/images/9.jpeg)
+
+***
+
+![](https://raw.githubusercontent.com/bounswe/bounswe2018group9/resources/wiki/images/10.jpeg)
+
+***
+
+![](https://raw.githubusercontent.com/bounswe/bounswe2018group9/resources/wiki/images/11.jpeg)
+
+***
+
+![](https://raw.githubusercontent.com/bounswe/bounswe2018group9/resources/wiki/images/12.jpeg)
+
+***
+
+![](https://raw.githubusercontent.com/bounswe/bounswe2018group9/resources/wiki/images/13.jpeg)
+
+***
+
+![](https://raw.githubusercontent.com/bounswe/bounswe2018group9/resources/wiki/images/14.jpeg)
+
+***
+
+![](https://raw.githubusercontent.com/bounswe/bounswe2018group9/resources/wiki/images/15.jpeg)
