@@ -9,7 +9,7 @@ Project plan is the high level overview of our workflow of the project.
 Worklog holds the information such as _resource utilization and task workload_.
 
 # Milestones:
-* [Milestone #1 Meetup](https://github.com/bounswe/bounswe2018group9/wiki/Project-Plan#milestone-1-meetup)
+* [Milestone #1 Meetup](https://github.com/bounswe/bounswe2018group9/wiki/Milestone-%231)
 * [Milestone #2 Initialization](https://github.com/bounswe/bounswe2018group9/wiki/Project-Plan#milestone-2-initialization)
 * [Milestone #3 Planning](https://github.com/bounswe/bounswe2018group9/wiki/Project-Plan#milestone-3-planning)
 * [Milestone #4 Analysis](https://github.com/bounswe/bounswe2018group9/wiki/Project-Plan#milestone-4-analysis)
@@ -26,17 +26,6 @@ Worklog holds the information such as _resource utilization and task workload_.
 * [Milestone #9 Review](https://github.com/bounswe/bounswe2018group9/wiki/Project-Plan#milestone-9-review)
   * [Milestone #9.1 Review #1](https://github.com/bounswe/bounswe2018group9/wiki/Project-Plan#milestone-91-review-1)
   * [Milestone #9.2 Review #3 (Semester Final)](https://github.com/bounswe/bounswe2018group9/wiki/Project-Plan#milestone-92-review-2-semester-final)
-
-## Milestone #1 Meetup
-**Timeline: 06.02.2018**
-
-**Objectives:**
-* Get to know each other.
-* Settle on a regular meeting scheduling and format.
-
-**Deliverables:**
-* [Meeting Template](https://github.com/bounswe/bounswe2018group9/blob/master/templates/MEETING.md)
-* [Meeting #1](https://github.com/bounswe/bounswe2018group9/wiki/Meeting-%231-(06.02.2018))
 
 ## Milestone #2 Initialization
 **Timeline: 11.02.2018**
