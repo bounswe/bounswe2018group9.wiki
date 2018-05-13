@@ -57,7 +57,7 @@
 | Oğuz Kaan Yüksel | **4.0.** | Fill and Track `Project Plan` | 30 mins |
 | Oğuz Kaan Yüksel | **4.3.** | Review `Sequence Diagrams` | 30 mins |
 | Yusuf Kalaycı | **4.4.** | Create an Event Test Case| 2 hour 20 mins |
-| Yusuf Kalaycı | **4.4.** | Follow a User Test Case| 2 hour |
+| Yusuf Kalaycı | **4.4.** | Follow a User Test Case| 2 hours |
 | İlyas Demirkıran | **4.4.** | Search an event case| 1 hour |
 | İlyas Demirkıran | **4.4.** | Recommendation case | 1 hour |
 
@@ -66,6 +66,7 @@
 | :------: | :--: | :-: | :------: |
 | Oğuz Kaan Yüksel | **4.1.** | `API Design` | 8 hours |
 | Galip Ümit Yolcu | **4.1.** | `API Design` | 6 hours |
+| Yusuf Kalaycı | **4.1.** | `API Design` | 6 hours |
 
 ### Week 11 & 12 (Break)
 | Resource | Task | Log | Workload (hour)|
