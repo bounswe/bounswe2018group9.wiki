@@ -32,7 +32,7 @@ Most of the team is familiar with each team member in terms of communication and
 * **3.4.** Late production of the **Meetings** is a problem that effects whole workflow of the week. Without a **Meeting** document, the work to be done and decisions made are unclear.
 * **3.5.** Most of the meeting documents we prepare virtually are useless due to poor adaption from the team. We don't use, read, refer, check meeting documents. Meetings are meant the determine our decisions, work separation, work timing and guide through the labor of the project via these.
 
-### 4. Solution Suggestions
+### 4. Suggestions
 
 * **4.1.** Meetings style should be reconsidered and determined more precisely. Stages of the meetings should be more concrete and the open nature of the meetings should be more regular and ordered. There may be a round robin like structure where speaking is shifted among team members where all team members focus on one person speaking. One of the team members should lead the meeting with a sense of general control and coherence. Each team member can write their ideas and feelings to express them later on when the discussion arrived the related point instead of the present moment and prevent the zig-zaggy discussions. 
 * **4.2.** To produce meeting documents more faster, we may assign backup document writers and avoid the problems associated with one person's busyness.
