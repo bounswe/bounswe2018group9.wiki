@@ -65,6 +65,7 @@
 | Resource | Task | Log | Workload (hour)|
 | :------: | :--: | :-: | :------: |
 | Oğuz Kaan Yüksel | **4.1.** | `API Design` | 8 hours |
+| Galip Ümit Yolcu | **4.1.** | `API Design` | 6 hours |
 
 ### Week 11 & 12 (Break)
 | Resource | Task | Log | Workload (hour)|
