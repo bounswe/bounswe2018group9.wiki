@@ -20,9 +20,10 @@ Most of the team is familiar with each team member in terms of communication and
 
 * **2.1.** Everyone is open to listen and understand each other's viewpoint. There is a clear and healthy form of meeting and discussion style which builds the fundamental communication necessary for any project.
 * **2.2.** There is a strong habitual routine of following meetings which is necessary to track and plan our works.
-* **2.3.** Specific **Agenda** section provides useful insights about the challenges the team faces on that  specific moment.
-* **2.4.** Through **Discussion** section captures the essence of ideas that will be the key points in decisions made in meetings and also throughout the week. The reasons of the most of the **Actions** are tried to be justified. Discussion items provides a useful set of observations, thoughts and things done which can be referenced and which can guide the process of the team on various cases. 
-* **2.5.** Additional **Resource** section includes beneficial content to gain knowledge and track the team tools.
+* **2.3.** One of the things that explicitly went well in the meetings is in-team collaboration and review. That is, everyone who had difficulty understanding or realizing a task assigned to her could ask the unclear points to other teammates. Also, when someone did a good job, it was acknowledged in the meeting, which gave a feeling of appreciation and belonging.
+* **2.4.** Specific **Agenda** section provides useful insights about the challenges the team faces on that  specific moment.
+* **2.5.** Through **Discussion** section captures the essence of ideas that will be the key points in decisions made in meetings and also throughout the week. The reasons of the most of the **Actions** are tried to be justified. Discussion items provides a useful set of observations, thoughts and things done which can be referenced and which can guide the process of the team on various cases. 
+* **2.6.** Additional **Resource** section includes beneficial content to gain knowledge and track the team tools.
 
 ### 3. Difficulties
 
