@@ -63,12 +63,12 @@ Worklog holds the information such as _resource utilization and task workload_.
 * [Project Plan](https://github.com/bounswe/bounswe2018group9/wiki/Project-Plan)
 
 ## Milestone #4 Analysis
-**Timeline: 25.02.2018**
+**Timeline: 12.03.2018**
 
 **Objectives:**
 
 ### Milestone #4.1 Requirement Analysis
-**Timeline: 04.03.2018**
+**Timeline: 25.02.2018**
 
 **Objectives:**
 
