@@ -25,6 +25,8 @@ As a group we adopt the phrase _"Bir elin nesi var, iki elin sesi var"_ which me
 
 ## [ :mortar_board: Authors](https://github.com/bounswe/bounswe2018group9/wiki/Authors)
 
-![](https://lh3.googleusercontent.com/Eh4dZa0DCRLpdMMRZGLWY_hWM7ZlJ10Ag6MKWj2MXy5Eq7Jw_Ym5G9IgrRrHKyAqED_MGiVQ9Vnt)
+[
+![img_2382](https://user-images.githubusercontent.com/36166597/40054833-d4b8a7e4-584e-11e8-9aac-ca30eb936d41.jpeg)
+](url)
 
 We are all Computer Engineering students at Boğaziçi University. This team is formed for the course `CmpE 352 - Fundamentals of Software Engineering`. You can check our individual profiles [here](https://github.com/bounswe/bounswe2018group9/wiki/Authors).
