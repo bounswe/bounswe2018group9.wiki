@@ -79,9 +79,9 @@ Worklog holds the information such as _resource utilization and task workload_.
 **Timeline: 11.03.2018**
 
 **Objectives:**
-*Understanding user requirements
-*Increasing software success
-*Increasing developer productivity
+* Understanding user requirements
+* Increasing software success
+* Increasing developer productivity
 
 **Deliverables:**
 * [User Personas & Scenarios](https://github.com/bounswe/bounswe2018group9/wiki/User-Personas-&-Scenarios)
