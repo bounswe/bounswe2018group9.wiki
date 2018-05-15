@@ -78,6 +78,11 @@ Worklog holds the information such as _resource utilization and task workload_.
 ### Milestone #4.2 User - View Analysis
 **Timeline: 11.03.2018**
 
+**Objectives:**
+*Understanding user requirements
+*Increasing software success
+*Increasing developer productivity
+
 **Deliverables:**
 * [User Personas & Scenarios](https://github.com/bounswe/bounswe2018group9/wiki/User-Personas-&-Scenarios)
 * [Mockups](https://github.com/bounswe/bounswe2018group9/wiki/Mockups(Both))
