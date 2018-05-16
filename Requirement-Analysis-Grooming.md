@@ -14,7 +14,7 @@ Adjustment Needed
 Possible Additions
 ---
 - [ ] **1.1.2.2.4.** Users should be able to change their username and email.
-
+- [ ] **1.1.1.4** About public content. Users choose an events visibility: it is either public or private to a group. We also add the **group** feature to the system. A group is a collection of users and every event posted to this group is only visible by this group's members. **Therefore, guest users can see/search public content by cannot attend to see the announcements or very details of the event. However, they cannot search any private content i.e group events.
 
 Rejected Additions
 ---
