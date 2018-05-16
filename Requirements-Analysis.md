@@ -95,10 +95,10 @@
 
 * **1.1.1.1.** Guests shall be able to see events created by the members.
 * **1.1.1.2.** Guests shall not post any comments.
-* **1.1.1.3.** Guests shall not  create events.
+* **1.1.1.3.** Guests shall not create events.
 * **1.1.1.4.** Guests shall be able to search for public content. 
 * **1.1.1.5.** Guests shall not be able to vote on anything.
-* **1.1.1.6.** Guests should see the Trending page instead of Feed page when they open the system.
+* **1.1.1.6.** Guests shall see the Trending page instead of Feed page when they open the system.
 * **1.1.1.7.** Guests shall not be able to mark attendance information about events.
 
 </details>
