@@ -12,3 +12,7 @@ Adjustment Needed
 Possible Additions
 ---
 - [ ] **1.1.2.2.4.** Users should be able to change their username and email.
+
+
+Rejected Additions
+---
