@@ -8,6 +8,8 @@ Adjustment Needed
 - [ ] **1.1.3.3.6.** -> **1.1.4.3.** [category]
 - [ ] **1.1.4.4.** [missing] Users shall be able to get event recommendations based on their information on the system (event history, user they follow, their interests) 
 - [ ] **1.1.4.5.** [missing] Users shall be able to see his/her followed users' timeline content in a time based order.
+- [ ] **1.1.4.** [specification] add comment & vote & share specific actions
+- [ ] **1.1.3.3.6.** and **1.1.4.4.** -> **1.1.3.1.** ??? [category]
 
 Possible Additions
 ---
