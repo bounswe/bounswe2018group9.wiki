@@ -1,3 +1,5 @@
+Checkout [Requirements Analysis Grooming](https://github.com/bounswe/bounswe2018group9/wiki/Requirement-Analysis-Grooming) page to add and track missing requirements, needed adjustments and possible suggestions.
+
 # **Glossary**
 
 ## Definitions
