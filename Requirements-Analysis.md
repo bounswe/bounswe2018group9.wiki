@@ -131,6 +131,7 @@ Checkout [Requirements Analysis Grooming](https://github.com/bounswe/bounswe2018
 * **1.1.3.2. Settings**
   * **1.1.3.2.1.** Users should be able to select whether they want to take notification or not.
   * **1.1.3.2.2.** Users should be able to configure their privacy settings. 
+  * **1.1.3.2.3.** Users shall be able to choose to get event recommendations based on their information on the system (event history, user they follow, their interests).
 
 * **1.1.3.3. Timeline/History**
   * **1.1.3.3.1.** Users shall be able to see their past events.
