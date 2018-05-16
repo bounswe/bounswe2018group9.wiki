@@ -132,14 +132,10 @@ Checkout [Requirements Analysis Grooming](https://github.com/bounswe/bounswe2018
   * **1.1.3.2.1.** Users should be able to select whether they want to take notification or not.
   * **1.1.3.2.2.** Users should be able to configure their privacy settings. 
 
-* **1.1.3.3. Timeline**
-  * **1.1.3.3.1.** Users shall be able to create events by providing necessary inputs(date,description,type,tag etc).
-  * **1.1.3.3.2.** Users shall be able to see past events that they attended.
-  * **1.1.3.3.3.** Users shall be able to post comments on events which they attended.
-  * **1.1.3.3.4.** Users shall be able to share particular events.
-  * **1.1.3.3.5.** Users shall be able to post photos by tagging certain events.
-  * **1.1.3.3.6.** Users shall be able to get notifications from certain events.
- 
+* **1.1.3.3. Timeline/History**
+  * **1.1.3.3.1.** Users shall be able to see their past events.
+  * **1.1.3.3.1.** Users shall be able to see other users' past events.
+  * **1.1.3.3.2.** Users shall be able to post vote on events they have attended.
 </details>
 <br>
 <details>
