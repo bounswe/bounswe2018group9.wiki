@@ -8,5 +8,5 @@
   * What _are_ the major activities and milestones of the project?
   * Where _should_ be the project at a specific time?
   * Where _is_ the project at a specific time?
-  * Where _does_ our resources used?
-  * What _are_ our dependencies among the tasks?
+  * What _are_ our resources used for?
+  * What _are_ the dependencies among the tasks?
