@@ -67,11 +67,14 @@
 | Oğuz Kaan Yüksel | **4.1.** | `API Design` | 8 hours |
 | Galip Ümit Yolcu | **4.1.** | `API Design` | 6 hours |
 | Yusuf Kalaycı | **4.1.** | `API Design` | 6 hours |
-
+| Serkan Özel | **4.1.** | 'API Design' | 10 hours |
 ### Week 11 & 12 (Break)
 | Resource | Task | Log | Workload (hour)|
 | :------: | :--: | :-: | :------: |
-
+### Week 13 Final week
+| Resource | Task | Log | Workload (hour)|
+| :------: | :--: | :-: | :------: |
+| Serkan Özel | **4.1.** | Requirements Editing  | 4 hours |
 ## Resource Usage
 Fair allocation of tasks among team members
 
