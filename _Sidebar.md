@@ -1,6 +1,6 @@
 ## [ :octopus: Actopus Team :copyright: ](https://github.com/bounswe/bounswe2018group9/wiki)
 
-## [ :computer:	 Project](https://github.com/bounswe/bounswe2018group9/wiki/Project)
+##  :computer:	 Project
 
 #### :clipboard: Description
 
