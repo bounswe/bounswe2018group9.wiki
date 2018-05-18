@@ -4,6 +4,10 @@ Checkout [Requirements Analysis Grooming](https://github.com/bounswe/bounswe2018
 
 ## Definitions
 
+* **Requirement** : 
+
+A software requirement is a capability needed by the user to solve a problem or to achieve an objective. In other words, requirement is a software capability that must be met or possessed by a system or system component to satisfy a contract, standard, specification, or other formally imposed documentation.  source : https://www.visual-paradigm.com/guide/requirements-gathering/requirement-analysis-techniques/, accessed at: 18.05.2018 05:54
+
 * **Account**: A set of application related information individually for each person.
 
 * **Admin**: A person who is responsible for the management and sustainability of the system.
@@ -88,463 +92,244 @@ Checkout [Requirements Analysis Grooming](https://github.com/bounswe/bounswe2018
 
 ## 1. Functional Requirements
 
-### 1.1. User Requirements
+There are users an admins in the system. Here is the users and admins will be introduced later in below:
 
-<ul>
-<details>
-<summary> <strong>1.1.1. Guests</strong> </summary>
-<br>
+User Types:
+* There shall be two types of users in the system, signed (or member) and not signed (or guest) users. 
+Sign Up and sign in:  
+*  The users shall be able to sign up by providing an appropriate password, an e-mail address and a unique username to the system.
+* Users shall be able to sign up via their Facebook accounts.
+* Signed users shall be able to sign in via their Facebook accounts when they sign up via their Facebook account.
+* Signed users shall be able to enter their username and password to login to the system.
+* System shall provide remember me option for username and password when logging in.
+ Resetting password:
+* When a signed user forgets his or her password he or she should be able to reset his or her password. 
+* An email shall be sent to the signed user's email in the system containing a link with a key. When the link is clicked there shall be a page to reset the signed user's password.
+* After resetting the password the system should redirect to login page.   
+Signed user profile and settings:
+* Signed users shall have a profile page which includes their information
+* Profile page shall be able to accessed by any users.
+Information included in profile page: 
+* Name
+* Surname
+* Date of birth
+* Nationality
+* Interests (or activity preferences)
+  * Signed users shall be able edit their activity preferences.
+  * Users shall be able to hide their information.
+* Event history
+* Descriptive message of the user that he or she writes and introduces him or her.
+Options of privacy:
+* Public
+* Only followers
+* Hide
+1- A signed user shall be able to select public option to show profile information to any users.
+2- A signed user shall be able select only followers option to show his or her profile information only to his or her followers.
+3- A signed user shall be able to select hide option to make all information in his or her profile page to be private.
+Notification:
+* Signed users should be able to select whether they want to take notification or not.
+Notification:
+* Signed users shall be able to their notifications in the home page.
+* A Notifications shall be sent on notification triggers.
+Notification triggers:
+* Upcoming event information of the events which a signed user has indicated that he or she will attend.".. event is on ... day, don't forget to attend!"
+* Comment on a comment: ".. answered you"
+* Followed by a signed user: ".. followed you"
+* Message from a signed user: "You have a message from .."
+* When an event marked as will attend by a signed user is over: "Hope you enjoy the event! Do you want to vote on the event?"
+Recommendation:
+* Signed users shall be able to choose to get event recommendations based on their information on the system. 
+* Whenever a recommendation trigger occurs, signed user shall be able to see the recommendation that corresponds to the trigger.
+Information used for Recommendations:
+Events attended
+Signed users followed
+Interests
+Votes on events
+Recommendation Triggers:
+* A very popular upcoming event that the signed user interested in: "Popular interested event .."
+* When a signed user hasn't attended any event for two weeks: "We missed you, these events you may prefer: ..."
+Search:
+* Users shall be able to search other signed users.
+* Users shall be able search events content based on search type
+Search types:
+Content based search
+Semantic based search
+Location based search
+Top search
+*  If content search is selected, the system will bring exact matches in usernames or event names/content. 
+*  If semantic search is selected, the system will bring related events depending on tags of events.
+*  If location search is selected, the system will bring events which are near to a location.
+*  If top search is selected, System will search information that are mixture of the other three options based on their popularity.
+*  Users shall be able to see search results in sorted order based on popularity.
+Feed:
+* Signed users shall be able to see their feed pages.
+* Signed users shall be able to see recent posted related(they are interested in) events in the feed section.
+* Signed users shall be able to reload feed page, and see recently added events at the top
+Social Activity
+* Signed users shall be able to follow a signed user.
+* Signed users shall be able to send a personal message to a signed user.
+* Signed users shall be able to block a signed user. 
+Blocked signed user by a signed user:
+* Blocked signed users shall not be able to send message to the signed user who blocks.
+Event Creation:
+* Signed users shall be able to create events.
+* Signed users shall be able to attach a tag to the events they created.
+* The tags as a suggestion provided by the system are art, technology, culture, music, sport, travel and conference.
+* Signed users shall be able to create their own tag if they prefer.
+Location and Time: 
+* Location supported by the Google Maps API shall be included in every event.
+* Time of the event shall be very strict and definite in terms of date, hour and minutes.
+* Signed users can set duration of the event when creating the event.
+* Location of the event shall be provided via Google Maps API.
+Annotation:
+* Signed users shall be able to annotate the event information and multimedia that may have been added to an event page.
+* Signed users shall be able to annotate with explanation in text.
+* Signed users shall be able to annotate with question in text.
+* Signed users shall be able to annotate with answer to a question in text.
+* Signed users shall be able to annotate links.
+* Signed users shall be able to annotate geographical references.
+* Annotation based on location shall be provided using Google Maps API.
+Events Attendance:
+* Users shall be able to mark upcoming events as will attend, may attend or won't attend.
+* Users shall be able to select attending with more than one person.
+* Users shall be able to see the price of the event.
+* Users shall be able to use credit card for payment.
+Voting:
+* Users shall be able to vote the events with 5 star rating system.
+* Signed users shall be able to vote other signed users.
+* Signed users shall be able to vote comments.
+Verification:
+* Famous people, groups or cooperation should be able to verify their accounts.
+* Verified signed users shall have an indicator in their profile page.
+Guest Users:
+* Guest users' capabilities in the system:
+* Guests shall be able to see events created by the members.
+* Guests shall not be able to post any comments.
+* Guests shall not be able to create events.
+* Guests shall be able to search. 
+* Guests shall be able to vote events only.
+* Guests shall see the trending page instead of the feed when they open the system.
+* Guests shall be able to mark attendance information about events.
+* Guests shall be able to sign up. 
+* Guests shall be able to send message to event owners only.
 
-* **1.1.1.1.** Guests shall be able to see events created by the members.
-* **1.1.1.2.** Guests shall not post any comments.
-* **1.1.1.3.** Guests shall not create events.
-* **1.1.1.4.** Guests shall be able to search for public content. 
-* **1.1.1.5.** Guests shall not be able to vote on anything.
-* **1.1.1.6.** Guests shall see the Trending page instead of Feed page when they open the system.
-* **1.1.1.7.** Guests shall not be able to mark attendance information about events.
+Trending page for guest users:
+* Only guest users shall be able to see trending page, signed users see feed instead.
+* The difference is, interests shall not be applicable in the trending event page.
+* A trending event's order in the page shall be determined based on trending event number.
+Trending event number criteria:
+Number of attendees
+Votes of the event 
+Number of views of the event
+Remaining time to the event
 
-</details>
-<br>
-<details>
-<summary> <strong>1.1.2. Authentication</strong> </summary>
+Admin panel and admins:
+* The system shall provide an admin panel for admins.
+* An admin should be able to delete or edit events.
+* Ad admin shall be able to edit an event when only editing is sufficient to remove bad content.
+* An event shall be deleted when it contains illegal contents.
+* An event shall be deleted when it is not an actual event but used for another purpose like advertisement.
+* An admin shall be able to block a signed user from logging in a specific amount time.
+* An admin shall be able to warn a user by sending a message when they use bad language for the first or second time.
+* An admin should block signed users when they continue using bad language.
+* An admin should be able to view emails came from users sent via support page. 
+* An admin should be able to respond the emails. The admin shall respond in 2 days.
+* Admins should be able to verify celebrities and well known users.
 
-* **1.1.2.1. Sign Up**
-  * **1.1.2.1.1.** The users shall sign up by providing an appropriate password, an e-mail address and a unique username to the system.
-  * **1.1.2.1.2.** Users shall be able to Sign Up via their Facebook accounts.
-
-
-* **1.1.2.2. Sign In**
-  * **1.1.2.2.1.** Users shall enter their username and password to login to the system.
-  * **1.1.2.2.2.** Users shall have the option to Sign in via their Facebook account.
-  * **1.1.2.2.3.** Users shall have an option to reset their password.
-
-</details>
-<br>
-<details>
-<summary> <strong>1.1.3. Profile</strong> </summary>
-
-* **1.1.3.1. Personal**
-  * **1.1.3.1.1.** Users shall have a profile page which includes their information. (name, surname, date of birth, nationality)
-  * **1.1.3.1.2.** Users shall be able edit their activity preferences.
-  * **1.1.3.1.3.** Users shall have the choice between showing the activities they will attend or that they have attended in their profile page.
-
-* **1.1.3.2. Settings**
-  * **1.1.3.2.1.** Users should be able to select whether they want to take notification or not.
-  * **1.1.3.2.2.** Users should be able to configure their privacy settings. 
-  * **1.1.3.2.3.** Users shall be able to choose to get event recommendations based on their information on the system (event history, user they follow, their interests).
-
-* **1.1.3.3. Timeline/History**
-  * **1.1.3.3.1.** Users shall be able to see their past events.
-  * **1.1.3.3.1.** Users shall be able to see other users' past events.
-  * **1.1.3.3.2.** Users shall be able to post vote on events they have attended.
-</details>
-<br>
-<details>
-<summary> <strong>1.1.4. Feed</strong> </summary>
-<br>
-
-* **1.1.4.1.** Users shall come across first with the feed page when they open the web site or mobile application.
-* **1.1.4.2.** Users can see recent created events in the feed section.
-
-</details>
-<br>
-<details>
-<summary> <strong>1.1.5. Communication</strong> </summary>
-<br>
-
-* **1.1.5.1.** Users shall be able to follow to vote a user and send a personal message to each
-other.
-* **1.1.5.2.** Users shall be able to block other people. 
-* **1.1.5.3.** Blocked users shall not be able to follow the user who blocks her/him.
-* **1.1.5.4.** Blocked users shall not be able to attend any activity organized by the blocker user.
-
-</details>
-<br>
-<details>
-<summary> <strong>1.1.6. Events</strong> </summary>
-
-* **1.1.6.1. Contribution**
-  * **1.1.6.1.1.** Users shall be able to create pages for already passed events.
-  * **1.1.6.1.2.** Users shall be able to create pages for future events.
+Support Page:
+The app shall have a support page containing contact information.
+Communication information shall include email and a phone number
+There shall be a FAQ(frequently asked questions) section in the support page.
 
 
-* **1.1.6.2. Tagging**
-  * **1.1.6.2.1.** Users shall be able to attach a tag to the posts they created.
-    * **1.1.6.2.1.1.** Some predetermined tags shall be provided by the system.
-        * **1.1.6.2.1.1.1** The predetermined tags are art, technology, culture, music, sport and speech.
-    * **1.1.6.2.1.2.** Users shall be able to create their own tag if they prefer.
-    
-  
-
-* **1.1.6.3. Attendance**
-    * **1.1.6.3.1.** Users shall be able to mark upcoming events as will attend, may attend or won't attend.
-    * **1.1.6.3.2.** Multiple people can attend an event using one account by selecting attendance number at event page.
-
-* **1.1.6.4. Voting**
-  * **1.1.6.4.1.** User shall be able to vote the events with 5 star rating system.
 
  
 
-* **1.1.6.5. Annotation**
-    * **1.1.6.5.1.** Users shall be able to annotate the event information and multimedia that may have been added to an event page. 
-        * **1.1.6.5.1.1** Users shall be able to annotate text formatted files.
-        * **1.1.6.5.1.1** Users shall be able to annotate links.
-        * **1.1.6.5.1.2** Users shall be able to annotate geographical references/places.
 
-* **1.1.6.6. Pricing** 
-    * **1.1.6.6.1** Users shall be able to see the price of every event.
+* System should do an integrity check once a week to prevent data loss.
+* System should hide comments which are disliked by more than 10 users.
+* A confirmation e-mail shall be send by system to complete the sign up.
 
-* **1.1.6.7 Location and Time** 
-    * **1.1.6.7.1** Location supported by the Google Maps API shall be included in every event.
-    * **1.1.6.7.2** Time of the event shall be very strict and definite in terms of date, hour and minutes.
-    * **1.1.6.7.3** Users can set duration of the event.
 
-</details>
-<br>
-<details>
-<summary> <strong>1.1.7. Searching</strong> </summary>
-<br>
-
-* **1.1.7.1.** Users shall be able to search with _Semantic_, _Content_ and _Location_ options.
-* **1.1.7.2.** User should be able to filter the events in a city or district.
-* **1.1.7.3.** Users should be able to search for other users.
-
-</details>
-<br>
-<details>
-<summary> <strong>1.1.8. Verification</strong> </summary>
-<br>
-
-* **1.1.8.1.** Famous people,groups or cooperations(teams,communities etc.) should be able to verify their accounts.
-
-</details>
-<br>
-<details>
-<summary> <strong>1.1.9. Comments</strong> </summary>
-<br>
-
-* **1.1.9.1** Users shall be able to upvote/downvote the comments.
-
-</details>
-<br>
-<details>
-<summary> <strong>1.1.10. Admin Panel</strong> </summary>
-<br>
-
-* **1.1.10.1.** The system should provide an admin panel for admins with privileged rights
-  * **1.1.10.1.1** An admin should be able to delete or edit events.
-      * **1.1.10.1.1.1** An event should be deleted when it contains illegal contents in 1.1.10.1.2.2.
-      * **1.1.10.1.1.2** An event should be deleted when it is not an actual event but used for another purpose like advertisement.
-      * **1.1.10.1.1.3** An event should be blocked for a day when it contains illegal contents in 1.1.10.1.2.2. This is for user to change the content without removing the event.
-  * **1.1.10.1.2** An admin should be able to block a user from logging a specific amount time.
-      * **1.1.10.1.2.1** A member user should be blocked for a day when he or she spams messages and disturbs other users.
-      * **1.1.10.1.2.2** A member user should be blocked for an appropriate time based on what he or she has done when he or she sends illegal contents like pornography, criminal activities.
-  * **1.1.10.1.3** An admin should be able to view emails came from users. 
-       * **1.1.10.1.4** An admin should be able to respond the emails. The admin shall respond in 2 days.
-  * **1.1.10.1.4** Admins should be able to verify celebrities and well known users.
-
-</details>
-</ul>
-
-### 1.2. System Requirements
-
-<ul>
-<details>
-<summary> <strong>1.2.1. Search</strong> </summary>
-<br>
-
-* **1.2.1.1.** System will search content based on search type
-    * **1.2.1.1.1** If semantic search is selected, system will bring related events depending on tags of events.
-    * **1.2.1.1.2** If content search is selected, system will bring exact matches in usernames and event names. 
-    * **1.2.1.1.3** If location search is selected, system will bring events which are in the location.
-    * **1.2.1.1.4** If top search is selected, System will search information that are mixture of the other three options based on their popularity.
-* **1.2.1.2.** System should sort search results according to the criteria given in 1.2.3.
-
-</details>
-<br>
-<details>
-<summary> <strong>1.2.2. Recommendation</strong> </summary>
-<br>
-
-#### 1.2.2. Recommendation 
-* **1.2.2.1.** The system shall recommend events to the users, based on the followed users, activity preferences and events attended.
-
-</details>
-<br>
-<details>
-<summary> <strong>1.2.3. Ranking</strong> </summary>
-<br>
-
-* **1.2.3.1.** The system shall provide a way for the user to see "Trending" events.
-* **1.2.3.2.** The ranking procedure shall be calculated according to number of attendees, votes of an event, number of views of an event, and remaining time to an event.
-* **1.2.3.3.** The user should be able to filter the process. That is, the user should be able to see the top events ranked according to any non-empty subset of the parameters stated in 
-
-</details>
-<br>
-<details>
-<summary> <strong>1.2.4. Admin Feature</strong> </summary>
-<br>
-
-* **1.2.4.1** System shall be able to handle all operations stated in 1.1.10.
-
-</details>
-<br>
-<details>
-<summary> <strong>1.2.5. Annotations</strong> </summary>
-<br>
-
-* **1.2.5.1** Annotations shall be retrieved by the system when a page with annotations is opened
-* **1.2.5.2** Annotations shall be stored in the system
-* **1.2.5.3** System shall test the annotations to assure validity.
-* **1.2.5.4** System shall allow text formatted annotation.
-* **1.2.5.5** System shall allow image and a description message formatted annotation.
-* **1.2.5.6** System shall geographical references using Google Map API.
-* **1.2.5.7** System shall  allow links to other web pages.
-
-</details>
-<br>
-<details>
-<summary> <strong>1.2.6. Events</strong> </summary>
-<br>
-
-* **1.2.6.1** System shall store events attendance information
-* **1.2.6.2** System shall store attendance information for passed events, either attended or not.
-* **1.2.6.3** System shall store attendance information for upcoming events.
-    * **1.2.6.3.1** It can be "will attend".
-    * **1.2.6.3.2** It can be "may attend".
-    * **1.2.6.3.3** It can be "won’t attend".
-* **1.2.6.4** System shall store attendance information for already passed events.
-    * **1.2.6.4.1** It can be "attended".
-
-</details>
-<br>
-<details>
-<summary> <strong>1.2.7. Database</strong> </summary>
-<br>
-
-*  **1.2.7.1** System shall be able to store data in the database
-    * **1.2.7.1.1.** System shall be able to store event tags to sort sematic search results.
-    * **1.2.7.1.2** System shall be able to retrieve past event history of a user in events page.
-*  **1.2.7.2** System shall be able to update data in the database
-*  **1.2.7.3** System should do an integrity check once a week to prevent data loss.
-
-</details>
-<br>
-<details>
-<summary> <strong>1.2.8. Voting</strong> </summary>
-<br>
-
-* **1.2.8.1** System shall be able to store voting data.
-* **1.2.8.2** System shall be able to retrieve voting data.
-* **1.2.8.3** Followers/Follows/Blocks Information
-    * **1.2.8.3.1** System shall hide user information between the users if one of them blocks the other.
-    * **1.2.8.3.2** System should be able to show the number followers and the number of users followed by the user.
-    * **1.2.8.3.3** System should show number of followers of a user while searching.
-* **1.2.8.4** Events
-    * **1.2.8.4.1** System shall sort searching results according to like numbers of the events.
-* **1.2.8.5** Comments
-    * **1.2.8.5.1** System should hide comments which are disliked by more than 10 users.
-
-</details>
-<br>
-<details>
-<summary> <strong>1.2.9. Notification</strong> </summary>
-<br>
-
-* **1.2.9.1** In home page there shall be a part for notifications.
-* **1.2.9.2** Notifications is sent under these circumstances
-     * **1.2.9.2.1** System should send notification including upcoming event information of the events which a user has indicated that he or she will attend.
-     * **1.2.9.2.2** System should send notification to event owner if somebody comments on event page. 
-     * **1.2.9.2.3** System should send notification to users if somebody comments under their comment.
-     * **1.2.9.2.4** System should send notification to users if somebody follows them.
-*  **1.2.9.3** Mobile version shall send notifications to users from notifications panel.
-
-</details>
-<br>
-<details>
-<summary> <strong>1.2.10. Account</strong> </summary>
-<br>
-
-* **1.2.10.1** A confirmation e-mail shall be send by system to complete the sign up.
-* **1.2.10.2** System shall provide remember me option for username and password.
-* **1.2.10.3** System hides users' information to other users if privacy activated.
-
-</details>
-<br>
-<details>
-<summary> <strong>1.2.11. Feed</strong> </summary>
-<br>
-
-* **1.2.11.1** The content of the feed shall depend on the owner account.
-  * **1.2.11.1.1** Feed shall include the approaching events created or attended by the users followed by the owner.
-  * **1.2.11.1.2** Feed should include the events that the owner might interest. (The details are under Recommendation)
-  * **1.2.11.1.3** Feed should include the events that are sponsored by verified users.(Paid advertising business model)
-* **1.2.11.2** Feed shall be updated  whenever a new event is ready.
-* **1.2.11.3** Feed should bring new content when user presses a button in the feed page.
-
-</details>
-</ul>
 
 ## 2. Nonfunctional Requirements
+Accessibility
+* The system shall be accessible on Android and web platforms.
+* The system shall be compatible with popular Android devices and web browsers.
+* The web platform shall be responsive to screen sizes with various sizes.
+* The system's default theme shall be modifiable to night, day and color-blindness themes.
 
-<ul>
-<details>
-<summary> <strong>2.1. Accessibility</strong> </summary>
-<br>
+Availability
+* The system will be available to users for 24 hours every day.(Except during maintenance or unexpected errors.)
+* The system should have a mean time to failure of at least 1 year.
+* The system shall achieve 99.5% uptime.
+* Starting of the maintenance hours, the system shall notify present users about the expected termination time of maintenance.
+* The system should be available to existing Facebook users.
 
-* **2.1.1.** The system shall be accessible on Android and web platforms.
-* **2.1.2.** The system shall be compatible with popular Android devices and web browsers.
-* **2.1.3.** The web platform shall be responsive to screen sizes with various sizes.
-* **2.1.4.** The system's default theme shall be modifiable to night, day and color-blindness themes.
+Reliability
+* An update process of an item shall start all related updates again if any update fails to commit.
+* The system storage shall be checked regularly and should be increased whenever necessary in order for the system to continue storing new data without losing any of the old.
+* The system shall take regular backups of its database every two weeks.
+* The system shall produce a proper log file in any occurrence of an unexpected error for fixing and recovering purposes.
+* After each unexpected error, the system should be able to return back at least the latest database backup time.
+* The system shall produce an occasional log file, once the 70% memory capacity threshold is exceeded.
+Performance/Efficiency
 
-</details>
-<br>
-<details>
-<summary> <strong>2.2. Availability</strong> </summary>
-<br>
+* The system shall respond to requests in 1 second.
+* The system should support up to 200 requests per second.
+* System restart cycle shouldn't exceed 5 minutes.
+* Any interaction between user and interface will be last at most 3 seconds.
+* At least, %20 of the system's processing capacity will be available during peak load hours.
+* The Android client should be loaded and ready to use in at most 5 seconds.
+* The system should be able to serve up to 1000 concurrent users.
 
-* **2.2.1.** The system will be available to users for 24 hours every day.(Except during maintenance or unexpected errors.)
-* **2.2.2.** The system should have a mean time to failure of at least 1 year.
-* **2.2.3.** The system shall achieve 99.5% uptime.
-* **2.2.4.** Starting of the maintenance hours, the system shall notify present users about the expected termination time of maintenance.
-* **2.2.5.** The system should be available to existing Facebook users.
+Integrity
+* All numeric amounts shall be accurate to two decimal points.
+* Consistency between latest back-up and system will be checked once in a week.
+* In case of any inconsistency between incoming requests and database, the operation related to the request should be terminated.
+* After the termination of a request, state of the database should be restored in case of changes in databases.
+* An occasional log file should be generated once any inconsistency occurs.
+* All log files' syntax should be consistent with each other. Thereby not allowing any confusion.
 
-</details>
-<br>
-<details>
-<summary> <strong>2.3. Reliability/Survivability</strong> </summary>
-<br>
+Security
+* Users shall be forced to change their password each year after signing up or latest password change.
+* After 5 unsuccessful login attempts, another try should be possible after 10 minutes has passed.
+* The user will be notified via an e-mail about exceedence of 5 unsuccessful login attempts.
+* User shall be notified about changes of a profile, personal information and password via an e-mail.
+* The application is web-based, therefore it should have SSL certificate.
+* The system should deny the requests if the request limit is breached.
+* The system shall escape any user-supplied input to prevent SQL Injection Attacks and XSS attacks.
+* Users shall be prevented to construct his/her password with well-known public pieces of information such as his name, birthday.
+* The system shall throw an inactivity timeout if no action is taken by the user for a specific time.
+* Passwords shall not be shorter than 8 characters and include both non-numeric characters and numbers.
+* The password of a user shall not be visible at any point in time. In case of password loss, the user shall be provided a link which enables construct him/her to a new password.
+* Against web bots, the system should have reCaptcha human verification tools.
+* In login page of the web and Android application, the password shall not be visible unless the user chooses otherwise.
 
-* **2.3.1.** An update process of an item shall start all related updates again if any update fails to commit.
-* **2.3.2.** The system storage shall be checked regularly and should be increased whenever necessary in order for the system to continue storing new data without losing any of the old.
-* **2.3.3.** The system shall take regular backups of its database every two weeks.
-* **2.3.4.** The system shall produce a proper log file in any occurrence of an unexpected error for fixing and recovering purposes.
-* **2.3.5.** After each unexpected error, the system should be able to return back at least the latest database backup time.
-* **2.3.6.** The system shall produce an occasional log file, once the 70% memory capacity threshold is exceeded.
+Database
+* Any password of personal information about a user shall be encrypted before being put in the database.
+* Database architecture should allow fast operations to reduce latency.
+* Periodic backups shall be taken to ensure data is safe and sound.
 
-</details>
-<br>
-<details>
-<summary> <strong>2.4. Performance/Efficiency</strong> </summary>
-<br>
+Annotations
+* The W3C Web Annotation Protocol shall be used to store annotations.
+* The annotations should be stored and retrieved in accordance with the protocol
+* Annotations shall be stored and retrieved with an API that is compliant with the standard
+* The annotations should be tested to assure validity. 
+* JSON-LD should be used for annotation representation as described in the W3C documentation.
 
-* **2.4.1.** The system shall respond to requests in 1 second.
-* **2.4.2.** The system should support up to 200 requests per second.
-* **2.4.3.** System restart cycle shouldn't exceed 5 minutes.
-* **2.4.4.** Any interaction between user and interface will be last at most 3 seconds.
-* **2.4.5.** At least, %20 of the system's processing capacity will be available during peak load hours.
-* **2.4.6.** The Android client should be loaded and ready to use in at most 5 seconds.
-* **2.4.7.** The system should be able to serve up to 1000 concurrent users.
+Robustness
+* In case of failure, the system should have a recovery time of at most 30 minutes.
+* Any errors and exceptions encountered will be handled if possible. Proper error message shall be produced for each occurrence of such events.
 
-</details>
-<br>
-<details>
-<summary> <strong>2.5. Integrity</strong> </summary>
-<br>
+Version
+* The application should be support XX or higher android version.
+* The application should be launched XX or higher android version.
 
-* **2.5.1.** All numeric amounts shall be accurate to two decimal points.
-* **2.5.2.** Consistency between latest back-up and system will be checked once in a week.
-* **2.5.3.** In case of any inconsistency between incoming requests and database, the operation related to the request should be terminated.
-* **2.5.4.** After the termination of a request, state of the database should be restored in case of changes in databases.
-* **2.5.5.** An occasional log file should be generated once any inconsistency occurs.
-* **2.5.6.** All log files' syntax should be consistent with each other. Thereby not allowing any confusion.
+Localization
 
-</details>
-<br>
-<details>
-<summary> <strong>2.6. Security</strong> </summary>
-<br>
+* The system will be accessible by native Turkish, English and French users.
 
-* **2.6.1.** Users shall be forced to change their password each year after signing up or latest password change.
-* **2.6.2.** After 5 unsuccessful login attempts, another try should be possible after 10 minutes has passed.
-* **2.6.3.** The user will be notified via an e-mail about exceedance of 5 unsuccessful login attempts.
-* **2.6.4.** User shall be notified about changes of a profile, personal information and password via an e-mail.
-* **2.6.5.** The application is web-based, therefore it should have SSL certificate.
-* **2.6.6.** The system should deny the requests if the request limit is breached.
-* **2.6.7.** The system shall escape any user-supplied input to prevent SQL Injection Attacks and XSS attacks.
-* **2.6.8.** Users shall be prevented to construct his/her password with well-known public pieces of information such as his name, birthday.
-* **2.6.9.** The system shall throw an inactivity timeout if no action is taken by the user for a specific time.
-* **2.6.10** Passwords shall not be shorter than 8 characters and include both non-numeric characters and numbers.
- 
-</details>
-<br>
-<details>
-<summary> <strong>2.7. Privacy</strong> </summary>
-<br>
-
-* **2.7.1.** The system shall guarantee the security of user data including personal information and passwords.
-    * **2.7.1.1** User privacy format can be in one of the two options.
-        * **2.7.1.1.1** Profile details can be seen by everyone (public)
-        * **2.7.1.1.2** Profile details can only be seen by the followers
-* **2.7.2.** The password of a user shall not be visible at any point in time. In case of password loss, the user shall be provided a link which enables construct him/her to a new password.
-* **2.7.3.** Against web bots, the system should have reCaptcha human verification tools.
-* **2.7.4.** In login page of the web and Android application, the password shall not be visible unless the user chooses otherwise.
-
-</details>
-<br>
-<details>
-<summary> <strong>2.8. Database</strong> </summary>
-<br>
-
-* **2.8.1.** Any password of personal information about a user shall be encrypted before being put in the database.
-* **2.8.2.** Database architecture should allow fast operations to reduce latency.
-* **2.8.3.** Periodic backups shall be taken to ensure data is safe and sound.
-
-</details>
-<br>
-<details>
-<summary> <strong>2.9. Annotations</strong> </summary>
-<br>
-
-* **2.9.1.** The W3C Web Annotation Protocol shall be used to store annotations.
-* **2.9.2.** The annotations should be stored and retrieved in accordance with the protocol
-* **2.9.3.** Annotations shall be stored and retrieved with an API that is compliant with the standard
-* **2.9.4.** The annotations should be tested to assure validity. 
-* **2.9.5.** JSON-LD should be used for annotation representation as described in the W3C documentation.
-
-</details>
-<br>
-<details>
-<summary> <strong>2.10. Robustness</strong> </summary>
-<br>
-
-* **2.10.1.** In case of failure, the system should have a recovery time of at most 30 minutes.
-* **2.10.2.** Any errors and exceptions encountered will be handled if possible. Proper error message shall be produced for each occurrence of such events.
-
-</details>
-<br>
-<details>
-<summary> <strong>2.11. Version</strong> </summary>
-<br>
-
-* **2.11.1.** The application should be support XX or higher android version.
-* **2.11.2.** The application should be launched XX or higher android version.
-
-</details>
-<br>
-<details>
-<summary> <strong>2.12. Localization</strong> </summary>
-<br>
-
-* **2.12.1.** The system will be accessible by native Turkish, English and French users.
-
-</details>
-<br>
-<details>
-<summary> <strong>2.13. Voting</strong> </summary>
-<br>
-
-* **2.13.1** Number of collected votes shall define the popularity of comments.
-
-</details>
-<br>
-<details>
-<summary> <strong>2.14. Location</strong> </summary>
-<br>
-
-* **2.14.1** The location of an event should be provided by Google Maps API.
-   * **2.14.1.1** Android application of the system shall provide compatibility with Google Maps application.
-   * **2.14.1.2** Web client of the system shall embed a Map in its body.
-
-</details>
-</ul>
+Location
+*  Android application of the system shall provide compatibility with Google Maps application.
+*  Web client of the system shall embed a Map in its body.
