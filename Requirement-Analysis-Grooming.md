@@ -1,3 +1,6 @@
+
+## NOTE: Requirements are reorganized, therefore this is not correct now.
+
 Adjustment Needed
 ---
 - [ ] **1.1.1.4** [specification] What is public content? Is user allowed to search?
