@@ -68,13 +68,28 @@
 | Galip Ümit Yolcu | **4.1.** | `API Design` | 6 hours |
 | Yusuf Kalaycı | **4.1.** | `API Design` | 6 hours |
 | Serkan Özel | **4.1.** | 'API Design' | 10 hours |
+
 ### Week 11 & 12 (Break)
 | Resource | Task | Log | Workload (hour)|
 | :------: | :--: | :-: | :------: |
-### Week 13 Final week
+
+### Week 13 
+| Resource | Task | Log | Workload (hour)|
+| :------: | :--: | :-: | :------: |
+
+### Week 14 
+| Resource | Task | Log | Workload (hour)|
+| :------: | :--: | :-: | :------: |
+
+### Week 15 & 16 (End of Semester)
 | Resource | Task | Log | Workload (hour)|
 | :------: | :--: | :-: | :------: |
 | Serkan Özel | **4.1.** | Requirements Editing  | 4 hours |
+
+### Summer Holiday :)
+| Resource | Task | Log | Workload (hour)|
+| :------: | :--: | :-: | :------: |
+
 ## Resource Usage
 Fair allocation of tasks among team members
 
