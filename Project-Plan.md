@@ -9,23 +9,23 @@ Project plan is the high level overview of our workflow of the project.
 Worklog holds the information such as _resource utilization and task workload_.
 
 # Milestones:
-* [Milestone #1 Meetup](https://github.com/bounswe/bounswe2018group9/wiki/Milestone-%231)
-* [Milestone #2 Initialization](https://github.com/bounswe/bounswe2018group9/wiki/Project-Plan#milestone-2-initialization)
-* [Milestone #3 Planning](https://github.com/bounswe/bounswe2018group9/wiki/Project-Plan#milestone-3-planning)
-* [Milestone #4 Analysis](https://github.com/bounswe/bounswe2018group9/wiki/Project-Plan#milestone-4-analysis)
-  * [Milestone #4.1 Requirement Analysis](https://github.com/bounswe/bounswe2018group9/wiki/Project-Plan#milestone-41-requirement-analysis)
-  * [Milestone #4.2 User - View Analysis](https://github.com/bounswe/bounswe2018group9/wiki/Project-Plan#milestone-42-user---view-analysis)
-* [Milestone #5 Design](https://github.com/bounswe/bounswe2018group9/wiki/Project-Plan#milestone-5-design)
-  * [Milestone #5.1 Use Design](https://github.com/bounswe/bounswe2018group9/wiki/Project-Plan#milestone-51-use-design)
-  * [Milestone #5.2 System Design](https://github.com/bounswe/bounswe2018group9/wiki/Project-Plan#milestone-52-system-design)
-  * [Milestone #5.3 API Design](https://github.com/bounswe/bounswe2018group9/wiki/Project-Planmilestone-53-api-design)
-* [Milestone #6 Testing](https://github.com/bounswe/bounswe2018group9/wiki/Project-Plan#milestone-6-testing)
-  * [Milestone #6.1 Acceptance Testing](https://github.com/bounswe/bounswe2018group9/wiki/Project-Plan#milestone-61-acceptance-testing)
-* [Milestone #7 Implementation](https://github.com/bounswe/bounswe2018group9/wiki/Project-Plan#milestone-7-implementation)
-* [Milestone #8 Presentation](https://github.com/bounswe/bounswe2018group9/wiki/Project-Plan#milestone-8-presentation)
-* [Milestone #9 Review](https://github.com/bounswe/bounswe2018group9/wiki/Project-Plan#milestone-9-review)
-  * [Milestone #9.1 Review #1](https://github.com/bounswe/bounswe2018group9/wiki/Project-Plan#milestone-91-review-1)
-  * [Milestone #9.2 Review #3 (Semester Final)](https://github.com/bounswe/bounswe2018group9/wiki/Project-Plan#milestone-92-review-2-semester-final)
+* [Milestone #1 Meetings](https://github.com/bounswe/bounswe2018group9/wiki/Milestone-%231---Meetings)
+* [Milestone #2 Initialization](https://github.com/bounswe/bounswe2018group9/wiki/Milestone-%232-Initialization)
+* [Milestone #3 Planning](https://github.com/bounswe/bounswe2018group9/wiki/Milestone-%233-Planning)
+* [Milestone #4 Analysis](https://github.com/bounswe/bounswe2018group9/wiki/Milestone-%234-Analysis)
+  * [Milestone #4.1 Requirement Analysis](https://github.com/bounswe/bounswe2018group9/wiki/Milestone-%234.1--Requirement-Analysis)
+  * [Milestone #4.2 User - View Analysis](https://github.com/bounswe/bounswe2018group9/wiki/Milestone-%234.2-User---View-Analysis)
+* [Milestone #5 Design](https://github.com/bounswe/bounswe2018group9/wiki/Milestone-%235-Design)
+  * [Milestone #5.1 Use Design](https://github.com/bounswe/bounswe2018group9/wiki/Milestone-%235.1-Use-Design)
+  * [Milestone #5.2 System Design](https://github.com/bounswe/bounswe2018group9/wiki/Milestone-%235.2-System-Design)
+* [Milestone #6 Testing](https://github.com/bounswe/bounswe2018group9/wiki/Milestone-%236-Testing)
+  * [Milestone #6.1 Acceptance Testing](https://github.com/bounswe/bounswe2018group9/wiki/Milestone-%236.1-Acceptance-Testing)
+* [Milestone #7 Implementation](https://github.com/bounswe/bounswe2018group9/wiki/Milestone-%237-Implementation)
+  * [Milestone #7.1 Twitter API](https://github.com/bounswe/bounswe2018group9/wiki/Milestone-%237.1-Twitter-API)
+* [Milestone #8 Presentation](https://github.com/bounswe/bounswe2018group9/wiki/Milestone-%238-Presentation)
+* [Milestone #9 Review](https://github.com/bounswe/bounswe2018group9/wiki/Milestone-%239-Review)
+  * [Milestone #9.1 Review #1](https://github.com/bounswe/bounswe2018group9/wiki/Milestone-%239.1-Review-%231)
+  * [Milestone #9.2 Review #2 (Semester Final)](https://github.com/bounswe/bounswe2018group9/wiki/Milestone-%239.2-Review-%232-(Semester-Final))
 
 ## Milestone #2 Initialization
 **Timeline: 11.02.2018**
@@ -106,12 +106,6 @@ Worklog holds the information such as _resource utilization and task workload_.
 * [Class Diagrams](https://github.com/bounswe/bounswe2018group9/wiki/Class-Diagrams)
 * [Sequence Diagrams](https://github.com/bounswe/bounswe2018group9/wiki/Sequence-Diagrams)
 
-### Milestone #5.3 API Design
-**Timeline: 16.04.2018**
-
-**Deliverables:**
-* [API Interface](https://github.com/bounswe/bounswe2018group9/wiki/API-Interface)
-
 ## Milestone #6 Testing
 **Timeline: 23.12.2018**
 
@@ -123,6 +117,12 @@ Worklog holds the information such as _resource utilization and task workload_.
 
 ## Milestone #7 Implementation
 **Timeline: 09.12.2018**
+
+### Milestone #7.1 Twitter API
+**Timeline: 16.04.2018**
+
+**Deliverables:**
+* [API Interface](https://github.com/bounswe/bounswe2018group9/wiki/API-Interface)
 
 ## Milestone #8 Presentation
 **Timeline: 31.12.2018**
