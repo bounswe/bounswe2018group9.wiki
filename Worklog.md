@@ -84,7 +84,8 @@
 ### Week 15 & 16 (End of Semester)
 | Resource | Task | Log | Workload (hour)|
 | :------: | :--: | :-: | :------: |
-| Serkan Özel | **4.1.** | Requirements Editing  | 4 hours |
+| Serkan Özel |  | Requirements Editing  | 4 hours |
+| Serkan Özel | Milestone 4.1 | Requirements Report  | 2 hours |
 
 ### Summer Holiday :)
 | Resource | Task | Log | Workload (hour)|
