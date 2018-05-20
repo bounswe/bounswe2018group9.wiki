@@ -40,7 +40,7 @@ This situation caused some difficulties during the semester.
 
 * **2.2.** Also, while revising the plan, we had to remember who did what for each week. This is because we couldn’t achieve effective use of the worklog.
 
-* **2.3.**Another difficulty was the choice of tools for preparing the project plan. We started using Project Libre which was confusing, demanded that we decide on a daily working-hour for each member. We decided to use TeamGantt later on, but we had already prepared half the plan so we had to redo all the work.
+* **2.3.** Another difficulty was the choice of tools for preparing the project plan. We started using Project Libre which was confusing, demanded that we decide on a daily working-hour for each member. We decided to use TeamGantt later on, but we had already prepared half the plan so we had to redo all the work.
 
 ### 3. Acquirements
 
