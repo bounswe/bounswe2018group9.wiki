@@ -28,7 +28,7 @@
 
 * **1.4.** It fails, however, to give the precise details on who which task was assigned to and if each task was completely finished or not. Reasons for this too will be discussed in the following sections.
 
-* **1.5.** The communication plan, on the other hand, reflects truly the communicating habits adopted by the group. It lists the channels of communication we used –among ourselves and with *the Boss* and *the Customer*- throughout the semester.
+* **1.5.** The communication plan, on the other hand, reflects truly the communicating habits adopted by the group. It lists the channels of communication we used –among ourselves and with *the Boss* and *the Customer* throughout the semester.
 
 ### 2. Difficulties
 
