@@ -86,6 +86,9 @@
 | :------: | :--: | :-: | :------: |
 | Serkan Özel |  | Requirements Editing  | 4 hours |
 | Serkan Özel | Milestone 4.1 | Requirements Report  | 2 hours |
+| Galip Ümit Yolcu | Project Plan review and edit | 3 hours |
+| Galip Ümit Yolcu | Milestone 3 Review | 4 hours |
+| Galip Ümit Yolcu | Mobile Mockups review | 1 hour |
 
 ### Summer Holiday :)
 | Resource | Task | Log | Workload (hour)|
