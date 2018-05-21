@@ -1,8 +1,8 @@
-Description: Test for creating event. <br>
+Description: Test for creating an event. <br>
 Test Id: 1 <br>
 Assumptions: 
 * Signed User has already logged in with his/her password.
-* Signed User has accessed event creating page and clicked create event.
+* Signed User has accessed event creating page and clicked create an event.
 
 | Test Step Number |  Test Step Description | Test Data | Expected Results | Actual Results | Pass/Fail
 |--|--|--|--|--|--|
@@ -16,11 +16,11 @@ Post Conditions:
 * New Event is created.
 ---
 
-Description: Test for creating event. <br>
+Description: Test for creating an event. <br>
 Test Id: 2 <br>
 Assumptions: 
 * Signed User has already logged in with his/her password.
-* Signed User has accessed event creating page and clicked create event.
+* Signed User has accessed event creating page and clicked create an event.
 
 | Test Step Number |  Test Step Description | Test Data | Expected Results | Actual Results | Pass/Fail
 |--|--|--|--|--|--|
@@ -38,7 +38,7 @@ Description: Test for resetting password. <br>
 Test Id: 3 <br>
 Assumptions: 
 * User is already registered to the system.
-* User tries to login to the system, however she can't login. 
+* User tries to log in to the system, however, she can't log in. 
 * She has forgotten her password.
 * She can reach to her e-mail (The way to reset password) 
 
@@ -57,7 +57,7 @@ Post Conditions:
 * Now she can login with her new password.
 ---
 
-Description: Test for adding comment to the event. <br>
+Description: Test for adding a comment to the event. <br>
 Test Id: 4 <br>
 Assumptions: 
 * User is already registered to the system.
@@ -67,11 +67,11 @@ Assumptions:
 |--|--|--|--|--|--|
 | 1 | User goes to the specific event page that she wants to comment on | - | Event page is displayed | - | - |
 | 2 | User clicks the add comment button at the bottom of comments |  -  | A new text area dialog for entering a comment is opened | - | - |
-| 3 | User enters the comment| _This movie was really great.I really enjoyed being there, for the most part it was very good._ | Send Comment Button is activated | - | - |
+| 3 | User enters the comment| _This movie was really great. I really enjoyed being there, for the most part, it was very good._ | Send Comment Button is activated | - | - |
 | 4 | User clicks the __Send Comment__ button | - | The current event page is refreshed. And the new comment user added shows up as the latest comment | - | - |
 
 Post Conditions: 
-* A new comment has been saved to the database with the event id as current event. 
+* A new comment has been saved to the database with the event id as the current event. 
 * A new comment is showed up in the comments section of the specified event.
 
 ---
@@ -88,7 +88,7 @@ Assumptions:
 | 1 | Go to event page which the user has created before. | - | Event page is displayed | - | - |
 | 2 | Edit Location |  location: User reselects the location which is Beşiktaş/Istanbul  | - | - | - |
 | 3 | User hits the submit button | - | Changes have been saved message is displayed. | - | - |
-Post Contidions: 
+Post Conditions: 
 * Event location changed to Beşiktaş/Istanbul.
 
 ---
@@ -107,8 +107,8 @@ Assumptions:
 | 4 | User hits the submit button | - | Changes have been saved message is displayed. | - | - |
 
 Post Conditions: 
-* Price has been changed and everyone notified about it.
-* Tag is changed to sport.
+* Price has been changed and everyone notified of it.
+* Tag is changed to the sport.
 
 ---
 
@@ -125,7 +125,7 @@ Assumptions:
 | 4 | User hits the submit button | - | Please input a valid price data message is displayed. | - | - |
 
 Post Conditions: 
-* Nothing has been changed. User has to check validity and change the price accordingly to continue.
+* Nothing has been changed. The user has to check validity and change the price accordingly to continue.
 
 ---
 
@@ -143,3 +143,37 @@ Assumptions:
 Post Conditions: 
 * User is now following the specified user.
 
+---
+
+Description: Test for deleting event. <br>
+Test Id: 9  <br>
+Assumptions: 
+* Signed User has already logged in with his/her password.
+* Signed User has accessed event that she/he had created before.
+* There are no people in the event.
+
+| Test Step Number |  Test Step Description | Test Data | Expected Results | Actual Results | Pass/Fail
+|--|--|--|--|--|--|
+| 1 | Go to event page which the user has created before. | - | Event page is displayed | - | - |
+| 2 | User hits delete button. |  -  | A window pops up to receive user password for verification. | - | - |
+| 3 | User enters the password two times and hit the ok button. | password: 123qwer123 | Changes have been saved message is displayed. | - | - |
+Post Conditions: 
+* From now on event no longer exists.
+
+---
+
+Description: Test for deleting event. <br>
+Test Id: 10  <br>
+Assumptions: 
+* Admin has already logged in with his/her password.
+* Admin has accessed event that is created before by someone.
+* Admin sees inappropriate content in the event.
+
+
+| Test Step Number |  Test Step Description | Test Data | Expected Results | Actual Results | Pass/Fail
+|--|--|--|--|--|--|
+| 1 | Go to event page which the user has created before. | - | Event page is displayed | - | - |
+| 2 | Admin hits delete button. |  -  | A window pops up to receive user password for verification. | - | - |
+| 3 | Admin enters the password two times and hit the ok button. | password: admin1234 | Changes have been saved message is displayed. | - | - |
+Post Conditions: 
+* From now on event no longer exists.
