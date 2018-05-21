@@ -72,6 +72,7 @@
 ### Week 11 & 12 (Break)
 | Resource | Task | Log | Workload (hour)|
 | :------: | :--: | :-: | :------: |
+| Oğuz Kaan Yüksel | Repository Overhaul | Review project workflow | 1 hour 20 mins |
 
 ### Week 13 
 | Resource | Task | Log | Workload (hour)|
