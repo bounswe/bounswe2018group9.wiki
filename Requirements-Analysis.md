@@ -4,7 +4,7 @@
 A software requirement is a capability needed by the user to solve a problem or to achieve an objective. In other words, requirement is a software capability that must be met or possessed by a system or system component to satisfy a contract, standard, specification, or other formally imposed documentation.  source : https://www.visual-paradigm.com/guide/requirements-gathering/requirement-analysis-techniques/, accessed at: 18.05.2018 05:54
 
 ### Maintenance of Requirements
-Checkout [Requirements Analysis Grooming](https://github.com/bounswe/bounswe2018group9/wiki/Requirement-Analysis-Grooming) page to add and track missing requirements, needed adjustments and possible suggestions.
+Checkout [Requirements Analysis Grooming](https://github.com/bounswe/bounswe2018group9/wiki/Requirements-Analysis-Grooming) page to add and track missing requirements, needed adjustments and possible suggestions.
 
 # **Glossary**
 
