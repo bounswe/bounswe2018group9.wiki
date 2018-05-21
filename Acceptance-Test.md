@@ -1,5 +1,5 @@
 Description: Test for creating event. <br>
-Id: 1 <br>
+Test Id: 1 <br>
 Assumptions: 
 * Signed User has already logged in with his/her password.
 * Signed User has accessed event creating page and clicked create event.
@@ -12,11 +12,12 @@ Assumptions:
 | 4 | Add Description | description: "This film is all about fantasy. If you want to find yourself in another world you should definitely try it!" | - | - | - |
 | 5 | Add Price | price: 5$ | - | - | - |
 | 6 | Click Submit Button | - | Event creation success message is displayed. | - | - |
-
+Post Conditions:
+* New Event is created.
 ---
 
 Description: Test for creating event. <br>
-Id: 2 <br>
+Test Id: 2 <br>
 Assumptions: 
 * Signed User has already logged in with his/her password.
 * Signed User has accessed event creating page and clicked create event.
@@ -29,10 +30,12 @@ Assumptions:
 | 4 | Add Description | description: "An elegant example of modern europian music!" | - | - | - |
 | 5 | Add Price | price: 20$ | - | - | - |
 | 6 | Click Submit Button | - | Event creation fail message is displayed with error message: "please enter valid tagname" | - | - |
-
+Post Conditions:
+* New event cannot be added, user is still have to change tagname.
 ---
 
-Description: Test for resetting password
+Description: Test for resetting password. <br>
+Test Id: 3 <br>
 Assumptions: 
 * User is already registered to the system.
 * User tries to login to the system, however she can't login. 
