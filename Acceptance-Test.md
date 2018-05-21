@@ -68,6 +68,7 @@ Assumptions:
 | 2 | User clicks the add comment button at the bottom of comments |  -  | A new text area dialog for entering a comment is opened | - | - |
 | 3 | User enters the comment| _This movie was really great.I really enjoyed being there, for the most part it was very good._ | Send Comment Button is activated | - | - |
 | 4 | User clicks the __Send Comment__ button | - | The current event page is refreshed. And the new comment user added shows up as the latest comment | - | - |
+
 Post Conditions: 
 * A new comment has been saved to the database with the event id as current event. 
 * A new comment is showed up in the comments section of the specified event.
