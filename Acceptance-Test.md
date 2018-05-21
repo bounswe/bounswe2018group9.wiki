@@ -177,3 +177,39 @@ Assumptions:
 | 3 | Admin enters the password two times and hit the ok button. | password: admin1234 | Changes have been saved message is displayed. | - | - |
 Post Conditions: 
 * From now on event no longer exists.
+
+---
+
+Description: Test for specifying interest. <br>
+Test Id: 11  <br>
+Assumptions: 
+* Signed User has already logged in with his/her password.
+* Signed User has accessed his/her profile.
+
+| Test Step Number |  Test Step Description | Test Data | Expected Results | Actual Results | Pass/Fail
+|--|--|--|--|--|--|
+| 1 | Click on the add interest button. | - | A pop up opends to take user's interests | - | - |
+| 2 | User writes his/her interest to the box. |  interest: sport  | - | - | - |
+| 3 | User clicks on the plus button to be able to add another | - | another box appeared to take user's interest. | - | - |
+| 4 | User writes his/her interest to the box. |  interest: music | - | - | - |
+| 5 | User clicks on the save button. | - | Success message is displayed to users. | - | - |
+Post Contidions: 
+* Interests music and sport are added to user's interest.
+
+---
+
+Description: Test for specifying interest. <br>
+Test Id: 12  <br>
+Assumptions: 
+* Signed User has already logged in with his/her password.
+* Signed User has accessed his/her profile.
+
+| Test Step Number |  Test Step Description | Test Data | Expected Results | Actual Results | Pass/Fail
+|--|--|--|--|--|--|
+| 1 | Click on the add interest button. | - | A pop up opends to take user's interests | - | - |
+| 2 | User writes his/her interest to the box. |  interest: racism  | - | - | - |
+| 3 | User clicks on the save button. | - | Error message which says your interest is inappropriate is displayed to user. | - | - |
+Post Contidions: 
+* User interest remained same. 
+
+---
