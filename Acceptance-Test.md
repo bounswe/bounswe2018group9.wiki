@@ -127,4 +127,18 @@ Assumptions:
 Post Conditions: 
 * Nothing has been changed. User has to check validity and change the price accordingly to continue.
 
+---
+
+Description: Test for following another registered user. 
+Test ID: 8 <br>
+Assumptions: 
+* User is already registered to the system.
+* User is already signed in. 
+
+| Test Step Number |  Test Step Description | Test Data | Expected Results | Actual Results | Pass/Fail
+|--|--|--|--|--|--|
+| 1 | User goes to the specific user page that she wants to follow | - | Profile page is displayed | - | - |
+| 2 | User clicks the __Follow User__ button |  -  | Info __Not Following__ turned into __Following__  | - | - |
+Post Conditions: 
+* User is now following the specified user.
 
