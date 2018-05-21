@@ -213,3 +213,108 @@ Post Contidions:
 * User interest remained same. 
 
 ---
+
+Description: Test for searching an event. Event is existent in the database.
+Assumptions: 
+* User is already registered to the system.
+* User is already signed in.
+* The Event that is being searched is exist.  
+
+| Test Step Number |  Test Step Description | Test Data | Expected Results | Actual Results | Pass/Fail
+|--|--|--|--|--|--|
+| 1 | User goes to search page  | - | Search page is displayed | - | - |
+| 2 | User enters the search keyword |  _Caz Festivali_  | Search Button gets activated | - | - |
+| 3 | User selects __event__ tab for search from dropdown menu |  -  | -  | - | - |
+| 4 | User clicks __Search__ button |  -  | Search query is submitted to database. And Search results are showed. 1) İstanbul Caz Festivali 2) Ankara Caz Festivali| - | - |
+
+Post Conditions: 
+* User can see the event that she was searching for.
+
+---
+
+Description: Test for searching an event. Event is __not__ existent in the database.
+Assumptions: 
+* User is already registered to the system.
+* User is already signed in.
+* The Event that is being searched is not exist.  
+
+| Test Step Number |  Test Step Description | Test Data | Expected Results | Actual Results | Pass/Fail
+|--|--|--|--|--|--|
+| 1 | User goes to search page  | - | Search page is displayed | - | - |
+| 2 | User enters the search keyword |  _Mahalle Koşusu_  | Search Button gets activated | - | - |
+| 3 | User selects __event__ tab for search from dropdown menu |  -  | -  | - | - |
+| 4 | User clicks __Search__ button |  -  | Search query is submitted to database. A page is showed stating there is not an event with keyword _'Mahalle Koşusu'_| - | - |
+
+Post Conditions: 
+* User can not see any results.
+
+ ---
+Description: Test for searching a user. User is existent on the database.
+Assumptions: 
+* User is already registered to the system.
+* User is already signed in.
+* The User that is searched for is existent on the database.
+
+| Test Step Number |  Test Step Description | Test Data | Expected Results | Actual Results | Pass/Fail
+|--|--|--|--|--|--|
+| 1 | User goes to search page  | - | Search page is displayed | - | - |
+| 2 | User enters the search keyword |  _Özgür Akaoğlu_  | Search Button gets activated | - | - |
+| 3 | User selects __user__ tab for search from dropdown menu |  -  | -  | - | - |
+| 4 | User clicks __Search__ button |  -  | Search query is submitted to database. And Search results are showed. 1) Özgür Akaoğlu | - | - |
+
+Post Conditions: 
+* User has found the user that she was looking for.
+
+---
+
+Description: Test for searching a user. User is __not__ existent on the database.
+Assumptions: 
+* User is already registered to the system.
+* User is already signed in.
+* The User that is searched for is not existent on the database.
+
+| Test Step Number |  Test Step Description | Test Data | Expected Results | Actual Results | Pass/Fail
+|--|--|--|--|--|--|
+| 1 | User goes to search page  | - | Search page is displayed | - | - |
+| 2 | User enters the search keyword |  _Cengiz Han_  | Search Button gets activated | - | - |
+| 3 | User selects __user__ tab for search from dropdown menu |  -  | -  | - | - |
+| 4 | User clicks __Search__ button |  -  | Search query is submitted to database. And Search results are showed. A page is showed that says there is no result for search _'Cengiz Han'_ | - | - |
+
+Post Conditions: 
+* User can not see the user that she was searching for.
+
+ ---
+
+Description: Test for reporting an event 
+Assumptions: 
+* User is already registered to the system.
+* User is already signed in.
+* User is not happy with an event and wants to report the event.
+
+| Test Step Number |  Test Step Description | Test Data | Expected Results | Actual Results | Pass/Fail
+|--|--|--|--|--|--|
+| 1 | User goes to the specific event details page | - | Event details page is displayed | - | - |
+| 2 | User clicks the red button at the bottom __Report Event__ button |  -  | Additional Information popup is showed to the user.  | - | - |
+| 3 | User enters the additional info about the report, specifying the reason of report |  _Some of my friends got harassed at this party. We think no more people should see this nonsense_  | __Submit Report__ Button is activated | - | - |
+| 4 | User clicks the __Submit Report__ button | - | Report is submitted to database. A new pop up is showed up stating that _Your report has been submitted._  | - | - |
+
+Post Conditions: 
+* User has successfully sent her report.
+
+---
+
+Description: Test for reporting a user.
+Assumptions: 
+* User is already registered to the system.
+* User is already signed in.
+* User is not happy with a user and wants to report the user.
+
+| Test Step Number |  Test Step Description | Test Data | Expected Results | Actual Results | Pass/Fail
+|--|--|--|--|--|--|
+| 1 | User goes to the specific event details page | - | Event details page is displayed | - | - |
+| 2 | User clicks the red button at the bottom __Report User__ button |  -  | Additional Information popup is showed to the user.  | - | - |
+| 3 | User enters the additional info about the report, specifying the reason of report |  _Some of my friends got harassed at this party. We think no more people should see this nonsense_  | __Submit User__ Button is activated | - | - |
+| 4 | User clicks the __Submit User__ button | - | Report is submitted to database. A new pop up is showed up stating that _Your report has been submitted._  | - | - |
+
+Post Conditions: 
+* User has successfully sent her report.
