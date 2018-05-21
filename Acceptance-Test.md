@@ -139,6 +139,7 @@ Assumptions:
 |--|--|--|--|--|--|
 | 1 | User goes to the specific user page that she wants to follow | - | Profile page is displayed | - | - |
 | 2 | User clicks the __Follow User__ button |  -  | Info __Not Following__ turned into __Following__  | - | - |
+
 Post Conditions: 
 * User is now following the specified user.
 
