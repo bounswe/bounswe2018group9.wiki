@@ -57,7 +57,8 @@ Post Conditions:
 * Now she can login with her new password.
 ---
 
-Description: Test for adding comment to the event.
+Description: Test for adding comment to the event. <br>
+Test Id: 4 <br>
 Assumptions: 
 * User is already registered to the system.
 * User is already entered into the event page that she wants to add a comment.
@@ -72,3 +73,58 @@ Assumptions:
 Post Conditions: 
 * A new comment has been saved to the database with the event id as current event. 
 * A new comment is showed up in the comments section of the specified event.
+
+---
+
+Description: Test for editing event. <br>
+Test Id: 5 <br>
+Assumptions: 
+* Signed User has already logged in with his/her password.
+* Signed User has accessed event that she/he had created before.
+* Currently nobody has joined the event that will be changed.
+
+| Test Step Number |  Test Step Description | Test Data | Expected Results | Actual Results | Pass/Fail
+|--|--|--|--|--|--|
+| 1 | Go to event page which the user has created before. | - | Event page is displayed | - | - |
+| 2 | Edit Location |  location: User reselects the location which is Beşiktaş/Istanbul  | - | - | - |
+| 3 | User hits the submit button | - | Changes have been saved message is displayed. | - | - |
+Post Contidions: 
+* Event location changed to Beşiktaş/Istanbul.
+
+---
+
+Description: Test for editing event. <br>
+Test Id: 6 <br>
+Assumptions: 
+* Signed User has already logged in with his/her password.
+* Signed User has accessed event that she/he had created before.
+
+| Test Step Number |  Test Step Description | Test Data | Expected Results | Actual Results | Pass/Fail
+|--|--|--|--|--|--|
+| 1 | Go to event page which the user has created before. | - | Event page is displayed | - | - |
+| 2 | Edit Price |  price: 15$  | - | - | - |
+| 3 | Edit Tag |  tag:  sport  | - | - | - |
+| 4 | User hits the submit button | - | Changes have been saved message is displayed. | - | - |
+
+Post Conditions: 
+* Price has been changed and everyone notified about it.
+* Tag is changed to sport.
+
+---
+
+Description: Test for editing event. <br>
+Test Id: 7 <br>
+Assumptions: 
+* Signed User has already logged in with his/her password.
+* Signed User has accessed event that she/he had created before.
+
+| Test Step Number |  Test Step Description | Test Data | Expected Results | Actual Results | Pass/Fail
+|--|--|--|--|--|--|
+| 1 | Go to event page which the user has created before. | - | Event page is displayed | - | - |
+| 2 | Edit Price |  price: ten bucks  | - | - | - |
+| 4 | User hits the submit button | - | Please input a valid price data message is displayed. | - | - |
+
+Post Conditions: 
+* Nothing has been changed. User has to check validity and change the price accordingly to continue.
+
+
