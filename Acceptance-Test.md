@@ -55,3 +55,19 @@ Assumptions:
 Post Conditions: 
 * User has updated her password. 
 * Now she can login with her new password.
+---
+
+Description: Test for adding comment to the event.
+Assumptions: 
+* User is already registered to the system.
+* User is already entered into the event page that she wants to add a comment.
+
+| Test Step Number |  Test Step Description | Test Data | Expected Results | Actual Results | Pass/Fail
+|--|--|--|--|--|--|
+| 1 | User goes to the specific event page that she wants to comment on | - | Event page is displayed | - | - |
+| 2 | User clicks the add comment button at the bottom of comments |  -  | A new text area dialog for entering a comment is opened | - | - |
+| 3 | User enters the comment| _This movie was really great.I really enjoyed being there, for the most part it was very good._ | Send Comment Button is activated | - | - |
+| 4 | User clicks the __Send Comment__ button | - | The current event page is refreshed. And the new comment user added shows up as the latest comment | - | - |
+Post Conditions: 
+* A new comment has been saved to the database with the event id as current event. 
+* A new comment is showed up in the comments section of the specified event.
