@@ -129,8 +129,8 @@ Post Conditions:
 
 ---
 
-Description: Test for following another registered user. 
-Test ID: 8 <br>
+Description: Test for following another registered user. <br>
+Test Id: 8 <br>
 Assumptions: 
 * User is already registered to the system.
 * User is already signed in. 
