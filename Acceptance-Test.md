@@ -31,3 +31,24 @@ Assumptions:
 | 6 | Click Submit Button | - | Event creation fail message is displayed with error message: "please enter valid tagname" | - | - |
 
 ---
+
+Description: Test for resetting password
+Assumptions: 
+* User is already registered to the system.
+* User tries to login to the system, however she can't login. 
+* She has forgotten her password.
+* She can reach to her e-mail (The way to reset password) 
+
+| Test Step Number |  Test Step Description | Test Data | Expected Results | Actual Results | Pass/Fail
+|--|--|--|--|--|--|
+| 1 | User goes to login page | - | Login page is displayed | - | - |
+| 2 | User clicks I forgot my password button |  -  | User redirected to reset password page | - | - |
+| 3 | User enters her already registered email to email input| alison@gmail.com | - | - | - |
+| 4 | User clicks send verification code button | - | User is redirected to a page that says "Please Check Your Email" | - | - |
+| 5 | User checks her e-mail | - | A link to reset password page is displayed | - | - |
+| 6 | User clicks the link in the e-mail | - | User redirected to a page that says "Please enter your new password" | - | - |
+| 7 | User enters her new password | _password123_ | - | - | - |
+| 8 | User clicks __Update Password__ button| - | User redirected to a success page that says _Your Password Is Updated_ | - | - |
+Post Conditions: 
+* User has updated her password. 
+* Now she can login with her new password.
