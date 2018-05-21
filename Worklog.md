@@ -74,15 +74,7 @@
 | :------: | :--: | :-: | :------: |
 | Oğuz Kaan Yüksel | Repository Overhaul | Review project workflow | 1 hour 20 mins |
 
-### Week 13 
-| Resource | Task | Log | Workload (hour)|
-| :------: | :--: | :-: | :------: |
-
-### Week 14 
-| Resource | Task | Log | Workload (hour)|
-| :------: | :--: | :-: | :------: |
-
-### Week 15 & 16 (End of Semester)
+### Week 13 & 14 & 15 & 16 (End of Semester)
 | Resource | Task | Log | Workload (hour)|
 | :------: | :--: | :-: | :------: |
 | Serkan Özel |  | Requirements Editing  | 4 hours |
