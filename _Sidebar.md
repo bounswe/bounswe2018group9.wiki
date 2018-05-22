@@ -1,9 +1,7 @@
 ## [ :octopus: Actopus Team :copyright: ](https://github.com/bounswe/bounswe2018group9/wiki)
 
-##  :computer:	 Project
-
-#### :clipboard: Description
-
+#### :clipboard: Project Description
+* [Project Description](https://github.com/bounswe/bounswe2018group9/blob/master/CulturalActivitiesProjectDescription.pdf)
 * [Requirements Analysis](https://github.com/bounswe/bounswe2018group9/wiki/Requirements-Analysis)
 * [User Personas & Scenarios](https://github.com/bounswe/bounswe2018group9/wiki/User-Personas-&-Scenarios)
 
