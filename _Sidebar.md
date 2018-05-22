@@ -45,7 +45,6 @@
 
 ##  :clap:	 Milestones
 
-# Milestones:
 * [Milestone #1 Meetings](https://github.com/bounswe/bounswe2018group9/wiki/Milestone-%231---Meetings)
 * [Milestone #2 Initialization](https://github.com/bounswe/bounswe2018group9/wiki/Milestone-%232-Initialization)
 * [Milestone #3 Planning](https://github.com/bounswe/bounswe2018group9/wiki/Milestone-%233-Planning)
