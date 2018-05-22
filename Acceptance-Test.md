@@ -318,3 +318,34 @@ Assumptions:
 
 Post Conditions: 
 * User has successfully sent her report.
+
+---
+
+Description: Test for getting notifications. <br>
+Test Id: 4  <br>
+Assumptions: 
+* Signed User has already logged in with his/her password.
+
+| Test Step Number |  Test Step Description | Test Data | Expected Results | Actual Results | Pass/Fail
+|--|--|--|--|--|--|
+| 1 | Click on the add the notifications button. | - | Notifications are displayed to user.  | - | - |
+| 2 | User click on last week button to be able to see only notifications from last week| - | Filtered notifications are displayed to user.  | - | - |
+
+Post Contidions: 
+* No changes.
+
+---
+
+Description: Test for getting recommendation interest. <br>
+Test Id: 4  <br>
+Assumptions: 
+* Signed User has already logged in with his/her password.
+
+| Test Step Number |  Test Step Description | Test Data | Expected Results | Actual Results | Pass/Fail
+|--|--|--|--|--|--|
+| 1 | Click on the recommendations for you button. | - | recommendations are displayed to user | | | |
+
+Post Contidions: 
+* -.
+
+---
