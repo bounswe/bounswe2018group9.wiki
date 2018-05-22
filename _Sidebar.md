@@ -31,7 +31,7 @@
 * [API Interface](https://github.com/bounswe/bounswe2018group9/wiki/API-Interface)
 
 #### Testing
-* [Acceptance Tests](https://github.com/bounswe/bounswe2018group9/wiki/Acceptance-Tests)
+* [Acceptance Tests](https://github.com/bounswe/bounswe2018group9/wiki/Acceptance-Test)
 
 ## [ :information_source: Contribution Guide](https://github.com/bounswe/bounswe2018group9/wiki/Contribution-Guide)
 * [Issues](https://github.com/bounswe/bounswe2018group9/wiki/Issues)
