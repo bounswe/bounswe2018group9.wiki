@@ -10,7 +10,6 @@ and traveling abroad or home, in a single platform (note that other cultural act
 platform that allows users to share their experiences, get recommendations
 and notifications.
 
-## :computer: Project
 * [Requirements Analysis](https://github.com/bounswe/bounswe2018group9/wiki/Requirements-Analysis)
 * [Communication Plan](https://github.com/bounswe/bounswe2018group9/wiki/Communication-Plan)
 * [Project Plan](https://github.com/bounswe/bounswe2018group9/wiki/Project-Plan)
