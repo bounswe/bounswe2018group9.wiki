@@ -17,7 +17,7 @@ Create an API whose specifications determined by the team based on Twitter API.
 ### 1. Status
 
 * **1.1** ApiDesign folder is created in our repository as a container for our practice application.
-* **1.2** 8/10 members directly contribute to the project.
+* **1.2** Almost all members directly contribute to the project.
 * **1.3** The team tried to utilize Pull Requests in the development process
 * **1.4** All Pull Requests were reviewed by at least one other team member
 * **1.5** Twitter API is used to fetch some content with GET requests
@@ -37,7 +37,10 @@ Create an API whose specifications determined by the team based on Twitter API.
 
 ### 3. Difficulties
 
-* **3.1.** 
+* **3.1.** There were a number of things new, which should be learned.
+* **3.2.** Understanding the notion of API and the nature of GET and POST requests talking with Twitter API.
+* **3.3.** Asynchronous environment of NodeJS, we had difficulties with understanding callback functions.
+* **3.4.** 
 
 
 ### 4. Suggestions
