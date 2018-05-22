@@ -12,6 +12,7 @@ Assumptions:
 | 4 | Add Description | description: "This film is all about fantasy. If you want to find yourself in another world you should definitely try it!" | - | - | - |
 | 5 | Add Price | price: 5$ | - | - | - |
 | 6 | Click Submit Button | - | Event creation success message is displayed. | - | - |
+
 Post Conditions:
 * New Event is created.
 ---
@@ -30,6 +31,7 @@ Assumptions:
 | 4 | Add Description | description: "An elegant example of modern europian music!" | - | - | - |
 | 5 | Add Price | price: 20$ | - | - | - |
 | 6 | Click Submit Button | - | Event creation fail message is displayed with error message: "please enter valid tagname" | - | - |
+
 Post Conditions:
 * New event cannot be added, user is still have to change tagname.
 ---
@@ -52,6 +54,7 @@ Assumptions:
 | 6 | User clicks the link in the e-mail | - | User redirected to a page that says "Please enter your new password" | - | - |
 | 7 | User enters her new password | _password123_ | - | - | - |
 | 8 | User clicks __Update Password__ button| - | User redirected to a success page that says _Your Password Is Updated_ | - | - |
+
 Post Conditions: 
 * User has updated her password. 
 * Now she can login with her new password.
@@ -88,6 +91,7 @@ Assumptions:
 | 1 | Go to event page which the user has created before. | - | Event page is displayed | - | - |
 | 2 | Edit Location |  location: User reselects the location which is Beşiktaş/Istanbul  | - | - | - |
 | 3 | User hits the submit button | - | Changes have been saved message is displayed. | - | - |
+
 Post Conditions: 
 * Event location changed to Beşiktaş/Istanbul.
 
@@ -157,6 +161,7 @@ Assumptions:
 | 1 | Go to event page which the user has created before. | - | Event page is displayed | - | - |
 | 2 | User hits delete button. |  -  | A window pops up to receive user password for verification. | - | - |
 | 3 | User enters the password two times and hit the ok button. | password: 123qwer123 | Changes have been saved message is displayed. | - | - |
+
 Post Conditions: 
 * From now on event no longer exists.
 
@@ -175,6 +180,7 @@ Assumptions:
 | 1 | Go to event page which the user has created before. | - | Event page is displayed | - | - |
 | 2 | Admin hits delete button. |  -  | A window pops up to receive user password for verification. | - | - |
 | 3 | Admin enters the password two times and hit the ok button. | password: admin1234 | Changes have been saved message is displayed. | - | - |
+
 Post Conditions: 
 * From now on event no longer exists.
 
@@ -193,6 +199,7 @@ Assumptions:
 | 3 | User clicks on the plus button to be able to add another | - | another box appeared to take user's interest. | - | - |
 | 4 | User writes his/her interest to the box. |  interest: music | - | - | - |
 | 5 | User clicks on the save button. | - | Success message is displayed to users. | - | - |
+
 Post Contidions: 
 * Interests music and sport are added to user's interest.
 
@@ -209,6 +216,7 @@ Assumptions:
 | 1 | Click on the add interest button. | - | A pop up opends to take user's interests | - | - |
 | 2 | User writes his/her interest to the box. |  interest: racism  | - | - | - |
 | 3 | User clicks on the save button. | - | Error message which says your interest is inappropriate is displayed to user. | - | - |
+
 Post Contidions: 
 * User interest remained same. 
 
