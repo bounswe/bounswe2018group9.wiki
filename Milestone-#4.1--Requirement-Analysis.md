@@ -20,7 +20,7 @@
 ## Review #1 (20.05.2018)
 
 ### 1. Status
-Our requirement's current status is just fine. I think it comprehends all the requirements stated in the project description. We have divided requirements into main two categories: Functional ones and nonfunctional ones. Under functional there were two categories before, system and user requirements. However, in the last revision of the requirements it is realized that it causes redundancies a lot. Therefore, it is removed and combined. Other than these issues our requirements may be:
+Our requirement's current status is just fine. I think it comprehends all the requirements stated in the [project description](https://github.com/bounswe/bounswe2018group9/blob/master/CulturalActivitiesProjectDescription.pdf). We have divided requirements into main two categories: Functional ones and nonfunctional ones. Under functional there were two categories before, system and user requirements. However, in the last revision of the requirements it is realized that it causes redundancies a lot. Therefore, it is removed and combined. Other than these issues our requirements may be:
 
 * 1- Missing some requirements due to the fact that it is too early and we cannot see them. However, most of the requirements are visible before starting implementation, I think, which means missing ones will be negligible for now.
 
