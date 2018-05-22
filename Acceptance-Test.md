@@ -393,3 +393,20 @@ Assumptions:
 
 Post Conditions: 
 * User is not authenticated.
+
+---
+
+Description: Test for attending an event.
+Test Id: 23  <br>
+Assumptions: 
+* User is already registered to the system.
+* User is signed in.
+
+| Test Step Number |  Test Step Description | Test Data | Expected Results | Actual Results | Pass/Fail
+|--|--|--|--|--|--|
+| 1 | User goes to the specific event page that she wants to attend  | - | Event page is displayed | - | - |
+| 2 | User clicks __Attend Event__ button to attend the event |  -  | __Attend Event__ button turned into __Abandon Event__ And a new popup is showed up stating that _'Are you sure you want to attend this event?'_ | - | - |
+| 3 | User clicks __Yes I'm Sure__ | -  | User is redirected to event detail page again. | - | - |
+
+Post Conditions: 
+* User is added to the attendee - event relation in database.
