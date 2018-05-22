@@ -40,7 +40,7 @@ This is a course which teaches the stages of software development, working as a 
 * **3.2.** It created the obligation to regularly check and correct the Requirenment Analysis.We actually prepare the acceptance test 2 weeks.Second, this fact made the Requirenment Analysis feel like a burden rather than a guide on how we will develop our software.
 
 * **3.3.** Actually, we dont know this cases are pass or fail after the real test case happen.So it is a food for thought for us.  
-* **3.3.** We have learned what the important aspects of test cases, what are the logic behind them and how to use them.
+* **3.4.** We have learned what the important aspects of test cases, what are the logic behind them and how to use them.
 
 
 ### 4. Suggestions
