@@ -215,6 +215,7 @@ Post Contidions:
 ---
 
 Description: Test for searching an event. Event is existent in the database.
+Test Id: 13  <br>
 Assumptions: 
 * User is already registered to the system.
 * User is already signed in.
@@ -233,6 +234,7 @@ Post Conditions:
 ---
 
 Description: Test for searching an event. Event is __not__ existent in the database.
+Test Id: 14  <br>
 Assumptions: 
 * User is already registered to the system.
 * User is already signed in.
@@ -250,6 +252,7 @@ Post Conditions:
 
  ---
 Description: Test for searching a user. User is existent on the database.
+Test Id: 15  <br>
 Assumptions: 
 * User is already registered to the system.
 * User is already signed in.
@@ -268,6 +271,7 @@ Post Conditions:
 ---
 
 Description: Test for searching a user. User is __not__ existent on the database.
+Test Id: 16  <br>
 Assumptions: 
 * User is already registered to the system.
 * User is already signed in.
@@ -285,7 +289,8 @@ Post Conditions:
 
  ---
 
-Description: Test for reporting an event 
+Description: Test for reporting an event.
+Test Id: 17  <br>
 Assumptions: 
 * User is already registered to the system.
 * User is already signed in.
@@ -304,6 +309,7 @@ Post Conditions:
 ---
 
 Description: Test for reporting a user.
+Test Id: 18  <br>
 Assumptions: 
 * User is already registered to the system.
 * User is already signed in.
@@ -322,7 +328,7 @@ Post Conditions:
 ---
 
 Description: Test for getting notifications. <br>
-Test Id: 4  <br>
+Test Id: 19  <br>
 Assumptions: 
 * Signed User has already logged in with his/her password.
 
@@ -337,7 +343,7 @@ Post Contidions:
 ---
 
 Description: Test for getting recommendation interest. <br>
-Test Id: 4  <br>
+Test Id: 20  <br>
 Assumptions: 
 * Signed User has already logged in with his/her password.
 
@@ -349,3 +355,41 @@ Post Contidions:
 * -.
 
 ---
+
+Description: Test for signing in with Facebook account. User is authenticated.
+Test Id: 21  <br>
+Assumptions: 
+* User is already registered to the system.
+* User is not signed in.
+* User has a Facebook account that is registered to the system earlier.  
+
+| Test Step Number |  Test Step Description | Test Data | Expected Results | Actual Results | Pass/Fail
+|--|--|--|--|--|--|
+| 1 | User goes login page  | - | Login page is displayed | - | - |
+| 2 | User clicks the __Login via Facebook__ button |  -  | Facebook's authentication popup is activated | - | - |
+| 3 | User enters her facebook username/e-mail |  _haluk@gmail.com_  | -  | - | - |
+| 4 | User enters his password |  _crazyboy78_  | Login button gets activated | - | - |
+| 5 | User clicks __Login__ button |  -  | Facebook says auth is succesfull. User is redirected to his homepage at Actopus. | - | - |
+
+Post Conditions: 
+* User is authenticated.
+
+---
+
+Description: Test for signing in with Facebook account. User's Facebook password or e-mail is wrong. Not authenticated.
+Test Id: 22  <br>
+Assumptions: 
+* User is already registered to the system.
+* User is not signed in.
+* User hasn't got a Facebook account that is registered to the system earlier.  
+
+| Test Step Number |  Test Step Description | Test Data | Expected Results | Actual Results | Pass/Fail
+|--|--|--|--|--|--|
+| 1 | User goes login page  | - | Login page is displayed | - | - |
+| 2 | User clicks the __Login via Facebook__ button |  -  | Facebook's authentication popup is activated | - | - |
+| 3 | User enters her facebook username/e-mail |  _haluk@gmail.com_  | -  | - | - |
+| 4 | User enters his password |  _crazyboy78_  | Login button gets activated | - | - |
+| 5 | User clicks __Login__ button |  -  | Facebook says authentication is failed. User is redirected to Facebook Login popup again. | - | - |
+
+Post Conditions: 
+* User is not authenticated.
