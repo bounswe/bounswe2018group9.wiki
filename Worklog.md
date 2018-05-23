@@ -81,6 +81,7 @@
 | Serkan Özel | Milestone 4.1 | Requirements Report  | 2 hours |
 | Serkan Özel | Final milestone (report) | Writing tools evaluation | 3 hours |
 | Serkan Özel | Final milestone (report) | Chapter 4 and Fixing latex syntax  | 5 hours |
+| Yusuf Kalaycı | Milestone 6 Review | Acceptance Testing  | 3 hours |
 | Galip Ümit Yolcu || Project Plan review and edit | 3 hours |
 | Galip Ümit Yolcu || Milestone 3 Review | 4 hours |
 | Galip Ümit Yolcu || Mobile Mockups review | 1 hour |
