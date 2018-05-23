@@ -39,10 +39,11 @@ Create an API whose specifications determined by the team based on Twitter API.
 
 * **3.1.** There were a number of things new, which should be learned.
 * **3.2.** Understanding the notion of API and the nature of GET and POST requests talking with Twitter API.
-* **3.3.** Asynchronous environment of NodeJS, we had difficulties with understanding callback functions.
-* **3.4.** 
+* **3.3.** Due to asynchronous environment of Node, we had difficulties with understanding callback functions.
+* **3.4.** Testing was difficult in general. One reason can be shown as 3.2. On the other hand, we needed extra tools like Postman for checking whether our API endpoints give correct responses.
+* **3.5** Helping each other was another challenge. We had to communicate well to deal with some problems
 
 
 ### 4. Suggestions
 
-* **4.1.** 
+* **4.1.** We did not plan the output of the project with some goals. We should have defined what is expected at the end of the project so that we can cooperate better.
