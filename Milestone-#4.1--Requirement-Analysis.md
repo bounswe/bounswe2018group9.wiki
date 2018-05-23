@@ -13,9 +13,7 @@
 * Meeting face-to-face
 ### Deliverables
 * [Requirements Analysis](https://github.com/bounswe/bounswe2018group9/wiki/Requirements-Analysis)
-* [Meeting #2](https://github.com/bounswe/bounswe2018group9/wiki/Meeting-%232-(12.02.2018))
 * [Customer Meeting #1](https://github.com/bounswe/bounswe2018group9/wiki/Customer-Meeting-%231-(15.02.2018))
-
 
 ## Review #1 (20.05.2018)
 
