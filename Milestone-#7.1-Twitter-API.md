@@ -47,3 +47,10 @@ Create an API whose specifications determined by the team based on Twitter API.
 ### 4. Suggestions
 
 * **4.1.** We did not plan the output of the project with some goals. We should have defined what is expected at the end of the project so that we can cooperate better.
+
+### 5. Summary of coding work done by each member
+
+Oğuz Kaan Yüksel : Prepared the main infrastructure of the code, the routing mechanism, controller-module structure.
+Galip Ümit Yolcu : Account module. Endpoints to get or set the description of the account, endpoint for changing the URL associated with the account in bio part.
+Kemal Tulum : Code review and the front end
+
