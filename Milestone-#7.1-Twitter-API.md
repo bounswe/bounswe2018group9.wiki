@@ -64,6 +64,6 @@ Create an API whose specifications determined by the team based on Twitter API.
 
 * **5.7.** Yusuf Kalaycı: POST api/twitter/tweetWithMedia endpoint
 
-* **5.8.** Özgür Akaoğlu: GET /api/twitter/home endpoint
+* **5.8.** Özgür Akaoğlu: POST api/twitter/modules/postTweet: an endpoint which enables tweeting directly from our webpage. Some texts are tweeted in order to test of the endpoint. GET /api/twitter/home endpoint which gets tweets residing in our home page. If a number is provided, that number of tweets are returned.
 
 * **5.9.** Gökhan Tekel: GET /api/twitter/geo/search endpoint
