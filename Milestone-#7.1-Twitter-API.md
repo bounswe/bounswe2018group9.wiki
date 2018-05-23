@@ -58,7 +58,7 @@ Create an API whose specifications determined by the team based on Twitter API.
 
 * **5.4.** Serkan Özel: Learning node.js and javascript. Retweet module. Given a tweet id, actopus account will retweet that tweet.
 
-* **5.5.** Nazmican Çalık: GET /api/twitter/trends/:countryName endpoint
+* **5.5.** Nazmican Çalık: Trends Module. Created an endpoint for fetching given country's trending topics. Since twitter doesn't accept country name in its apis, 2 api calls are chained to get the result.(Country woeid)
 
 * **5.6.** Didem Öngü: GET api/twitter/followers?screen_name=screenName endpoint
 
