@@ -14,6 +14,8 @@
 | Kemal Tulum | **4.4.** | Meeting Notes | 1 hour |
 | Serkan Özel | **4.5.2** | Editing Requirements & Reviewing | 1 hour |
 | Serkan Özel | **4.0.** | Reflect & Review & Feedback | 30 mins |
+| Özgür Akaoğlu | **4.2.3.** | Updating Class Diagram about changes of requirements | 2.5 hours |
+| Nazmican Çalık | **4.2.3.** | Updating Class Diagram about changes of requirements | 2.5 hours |
 | Oğuz Kaan Yüksel | **4.0.** | Review User Story & Scenario | 30 mins |
 | Oğuz Kaan Yüksel | **4.0.** | Review Requirements Analysis | 30 mins |
 | Oğuz Kaan Yüksel | **4.1.** | Review Mobile Mockups | 40 mins |
@@ -58,6 +60,11 @@
 | Oğuz Kaan Yüksel | **4.3.** | Review `Sequence Diagrams` | 30 mins |
 | Yusuf Kalaycı | **4.4.** | Create an Event Test Case| 2 hour 20 mins |
 | Yusuf Kalaycı | **4.4.** | Follow a User Test Case| 2 hours |
+| Nazmican Çalık | **4.2.** | Use Case and Use Case diagrams | 4 hours |
+| Özgür Akaoğlu | **4.2.** | Use Case and Use Case diagrams | 4 hours |
+| Özgür Akaoğlu | | Web mockup renewal | 2 hours |
+| Özgür Akaoğlu | | User persona review | 2 hours |
+| Nazmican Çalık | | Android mockup renewal | 4 hours |
 | İlyas Demirkıran | **4.4.** | Search an event case| 1 hour |
 | İlyas Demirkıran | **4.4.** | Recommendation case | 1 hour |
 
@@ -67,6 +74,8 @@
 | Oğuz Kaan Yüksel | **4.1.** | `API Design` | 8 hours |
 | Galip Ümit Yolcu | **4.1.** | `API Design` | 6 hours |
 | Yusuf Kalaycı | **4.1.** | `API Design` | 6 hours |
+| Özgür Akaoğlu |**4.1.** | `API Design` | 3 hours |
+| Nazmican Çalık |**4.1.** | `API Design` | 3 hours |
 | Serkan Özel | **4.1.** | 'API Design' | 10 hours |
 
 ### Week 11 & 12 (Break)
@@ -82,6 +91,8 @@
 | Serkan Özel | Final milestone (report) | Writing tools evaluation | 3 hours |
 | Serkan Özel | Final milestone (report) | Chapter 4 and Fixing latex syntax  | 5 hours |
 | Yusuf Kalaycı | Milestone 6 Review | Acceptance Testing  | 3 hours |
+| Nazmican Çalık || Acceptance Tests, from scratch | 6 hours |
+| Özgür Akaoğlu || Acceptance Tests, from scratch | 6 hours |
 | Galip Ümit Yolcu || Project Plan review and edit | 3 hours |
 | Galip Ümit Yolcu || Milestone 3 Review | 4 hours |
 | Galip Ümit Yolcu || Mobile Mockups review | 1 hour |
