@@ -9,7 +9,7 @@ Create acceptance tests which include the project
 * Get familiarity of test cases
 
 ### Deliverables
-* [Acceptance Tests](https://github.com/bounswe/bounswe2018group9/wiki/Acceptance-Tests)
+* [Acceptance Tests](https://github.com/bounswe/bounswe2018group9/wiki/Acceptance-Test)
 
 ## Review #1 (12.05.2018)
 
