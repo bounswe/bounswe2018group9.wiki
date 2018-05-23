@@ -56,10 +56,14 @@ Create an API whose specifications determined by the team based on Twitter API.
 
 * **5.3.** Kemal Tulum : Code review for all endpoints, GET api/twitter/tweets and POST api/twitter/media/upload endpoints. Also, the front end written with Angular
 
-* **5.4.**Serkan Özel: Learning node.js and javascript. Retweet module. Given a tweet id, actopus account will retweet that tweet.
+* **5.4.** Serkan Özel: Learning node.js and javascript. Retweet module. Given a tweet id, actopus account will retweet that tweet.
 
 * **5.5.** Nazmican Çalık: GET /api/twitter/trends/:countryName endpoint
 
 * **5.6.** Didem Öngü: GET api/twitter/followers?screen_name=screenName endpoint
 
 * **5.7.** Yusuf Kalaycı: POST api/twitter/tweetWithMedia endpoint
+
+* **5.8.** Özgür Akaoğlu: GET /api/twitter/home endpoint
+
+* **5.9.** Gökhan Tekel: GET /api/twitter/geo/search endpoint
