@@ -11,7 +11,7 @@ Create acceptance tests which include the project
 ### Deliverables
 * [Acceptance Tests](https://github.com/bounswe/bounswe2018group9/wiki/Acceptance-Test)
 
-## Review #1 (12.05.2018)
+## Review #1 (22.05.2018)
 
 ### 1. Status
 
