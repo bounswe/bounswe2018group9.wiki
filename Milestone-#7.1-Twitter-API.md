@@ -56,3 +56,5 @@ Galip Ümit Yolcu : Account module. Endpoints to get or set the description of t
 
 Kemal Tulum : Code review and the front end
 
+Serkan Özel: Learning node.js and javascript. Retweet module. Given a tweet id, actopus account will retweet that tweet. 
+
