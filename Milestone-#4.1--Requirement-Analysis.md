@@ -20,14 +20,16 @@
 ## Review #1 (20.05.2018)
 
 ### 1. Status
-Our requirement's current status is just fine. I think it comprehends all the requirements stated in the [project description](https://github.com/bounswe/bounswe2018group9/blob/master/CulturalActivitiesProjectDescription.pdf). We have divided requirements into main two categories: Functional ones and nonfunctional ones. Under functional there were two categories before, system and user requirements. However, in the last revision of the requirements it is realized that it causes redundancies a lot. Therefore, it is removed and combined. Other than these issues our requirements may be:
+First of all, we are renewing the requirements to remove redundant points. However, it is not finished and in the report we will have the older version. During the summer most probably we will revise the requirements and all again to match references in the requirements again.
+Our new requirement's current status is just fine. I think it comprehends all the requirements stated in the [project description](https://github.com/bounswe/bounswe2018group9/blob/master/CulturalActivitiesProjectDescription.pdf). We have divided requirements into main two categories: Functional ones and nonfunctional ones. Under functional there were two categories before, system and user requirements. However, in the last revision of the requirements it is realized that it causes redundancies a lot. Therefore, they are removed or combined. Other than these issues, our new requirements may be:
 
 * 1- Missing some requirements due to the fact that it is too early and we cannot see them. However, most of the requirements are visible before starting implementation, I think, which means missing ones will be negligible for now.
 
 * 2- We may written some unnecessary and hard requirements. Having good features in the application is nice but every requirement looks easy from far. 
 
+If we can find any of them we will fix them for sure.
 
-Also, we have started a requirements analysis grooming page. In that page, we will write what can be added, what is unclear and replacement suggestions. We think in this way we will keep the requirements updated.
+Also, we have started a requirements analysis grooming page recently. In that page, we will write what can be added, what is unclear and replacement suggestions. We think in this way we will keep the requirements updated.
 
 It is empty now, since we have revised the requirements recently, but you can check here and go to grooming page to see.  [go to requirements](https://github.com/bounswe/bounswe2018group9/wiki/Requirements-Analysis) 
 
@@ -47,10 +49,12 @@ Of course we have learned a lot from requirements. Some of them are:
 * 6- We have learned that communication at the beginning of the project is more important since the requirements is the core of the project and agreeing on the same requirements is very important for the rest of the project developments process.
 
 * 7- Learned that enumerating is important due to the need of referring back in the future and referring is important for the faster communication. 
+
 ### 3. Difficulties
 * 1- First of all requirements analysis is something hard because it includes understanding people's ideas and requests. I mean it can be harder than our situation if a customer does not be clear enough. This job is hard enough that there is a job called requirements engineer.
 * 2- One of the other difficulties is working on a requirements together is just hard. Every person's comprehension is different from each other.  
-* 3- Enumerating is hard.
+* 3- Enumerating was hard.
+
 ### 4. Suggestions
 We need to stick to our requirements and constantly update requirements if there is a need to do this. We have a grooming page feature for this purpose. 
 
