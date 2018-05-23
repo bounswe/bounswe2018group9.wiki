@@ -50,11 +50,16 @@ Create an API whose specifications determined by the team based on Twitter API.
 
 ### 5. Summary of coding work done by each member
 
-Oğuz Kaan Yüksel : Prepared the main infrastructure of the code, the routing mechanism, controller-module structure.
+* **5.1.** Oğuz Kaan Yüksel : Prepared the main infrastructure of the code, the routing mechanism, controller-module structure.
 
-Galip Ümit Yolcu : Account module. Endpoints to get or set the description of the account, endpoint for changing the URL associated with the account in bio part.
+* **5.2.** Galip Ümit Yolcu : Account module. Endpoints to get or set the description of the account, endpoint for changing the URL associated with the account in bio part.
 
-Kemal Tulum : Code review and the front end
+* **5.3.** Kemal Tulum : Code review for all endpoints, GET api/twitter/tweets and POST api/twitter/media/upload endpoints. Also, the front end written with Angular
 
-Serkan Özel: Learning node.js and javascript. Retweet module. Given a tweet id, actopus account will retweet that tweet. 
+* **5.4.**Serkan Özel: Learning node.js and javascript. Retweet module. Given a tweet id, actopus account will retweet that tweet.
 
+* **5.5.** Nazmican Çalık: GET /api/twitter/trends/:countryName endpoint
+
+* **5.6.** Didem Öngü: GET api/twitter/followers?screen_name=screenName endpoint
+
+* **5.7.** Yusuf Kalaycı: POST api/twitter/tweetWithMedia endpoint
