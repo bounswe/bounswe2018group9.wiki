@@ -33,4 +33,4 @@
 - Meeting
 - Phone Call
 - Piazza
-- Hangouts
+- Google Hangouts
