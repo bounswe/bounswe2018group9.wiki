@@ -1,5 +1,5 @@
 ## Description
-Create sequence diagrams defining how users in
+Create sequence diagrams defining how users interact with the project
 
 #### Timeline: 12.04.2018
 
@@ -7,13 +7,13 @@ Create sequence diagrams defining how users in
 * 
 
 ### Deliverables
-* 
+* [Sequence Diagrams]()
 
 ## Review #1 (12.05.2018)
 
 ### 1. Status
 
-* **1.1.** We have x sequence diagrams in total
+* **1.1.** We have 10 sequence diagrams in total
 * **1.1.** We observed that some of our sequence diagrams might be conceptually improved.
 
 ### 2. Acquirements
