@@ -84,6 +84,8 @@
 | Galip Ümit Yolcu || Milestone 3 Review | 4 hours |
 | Galip Ümit Yolcu || Mobile Mockups review | 1 hour |
 | Oğuz Kaan Yüksel | Review | Milestone #1 Report | 2 hours |
+| Galip Ümit Yolcu | Review | Milestone review reports and project plan | 2 hours |
+| Galip Ümit Yolcu || Final Review Report preparation | 3 hours |
 
 ### Summer Holiday :)
 | Resource | Task | Log | Workload (hour)|
