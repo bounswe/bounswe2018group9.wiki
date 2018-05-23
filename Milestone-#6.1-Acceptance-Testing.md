@@ -33,7 +33,6 @@ Create acceptance tests which include the project
 
 
 ### 3. Difficulties
-This is a course which teaches the stages of software development, working as a team, systematic scheduling and distribution of tasks. However, the fact that the course itself teaches us how to make test cases, implies that the test cases we make will neither be realistic nor useful. Since we didn’t yet know which stages must be passed or what the dependencies between these stages are, the acceptance tests we prepared didn’t correspond well to the homeworks and milestones given to us by the Boss. We tried to look at the test cases of the former years’ projects -which helped but since we weren’t aware of the meaning of the tasks and the milestones-, it didn’t mean much at the time. This is natural, inevitable.
 
 * **3.1.** The acceptance test case preparation is hard because the project is in progress.In real life as all know that the plan and the test cases should be prepare before project's end.So it is a hard part for us to prepare and very thoughtful.
  
