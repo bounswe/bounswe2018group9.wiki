@@ -103,6 +103,7 @@
 | Oğuz Kaan Yüksel | Review | Milestone #1 Report | 2 hours |
 | Oğuz Kaan Yüksel | Review | Review Requirements Analysis | 1 hour 30 mins |
 | Oğuz Kaan Yüksel | Milestone Report | Final Milestone Report | 16 hours 20mins |
+| Galip Ümit Yolcu | Milestone Report | Final Milestone Report | 6 hours |
 
 ### Summer Holiday :)
 | Resource | Task | Log | Workload (hour)|
