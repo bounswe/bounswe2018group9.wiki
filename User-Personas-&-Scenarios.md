@@ -1,4 +1,4 @@
-Every application has a specific set of users who are the targets of the application. A successful application can only be made by user-tailored mindset. Here `User Persona`s come to help, they guide us through users' mindset, feelings and demands. They demonstrate application to us from the point of view of users and their lifes.
+Every application has a specific set of users who are the targets of the application. A successful application can only be made by user-tailored mindset. Here `User Persona`s come to help, they guide us through users' mindset, feelings and demands. They demonstrate the application to people from the point of view of users and their lifes.
 
 ### [1. Şeyda Karagöz](https://github.com/bounswe/bounswe2018group9/wiki/Şeyda-Karagöz)
 
