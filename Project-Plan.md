@@ -10,15 +10,15 @@ Worklog holds the information such as _resource utilization and task workload_.
 
 # Milestones:
 * [Milestone #1 Kickoff Meeting](https://github.com/bounswe/bounswe2018group9/wiki/project-plan#milestone-1-kickoff-meeting)
-* [Milestone #2 Repository Setup](https://github.com/bounswe/bounswe2018group9/wiki/project-plan#milestone-2-repository-setup)
-* [Milestone #3 Planning](https://github.com/bounswe/bounswe2018group9/wiki/Milestone-%233-Planning)
-* [Milestone #4 Requirement Analysis](https://github.com/bounswe/bounswe2018group9/wiki/Milestone-%234.1--Requirement-Analysis)
-* [Milestone #5 User - View Analysis](https://github.com/bounswe/bounswe2018group9/wiki/Milestone-%234.2-User---View-Analysis)
-* Milestone #6 Review #1
-* [Milestone #7 System Design](https://github.com/bounswe/bounswe2018group9/wiki/Milestone-%235-Design)
-* [Milestone #8 Acceptance Testing](https://github.com/bounswe/bounswe2018group9/wiki/Milestone-%236.1-Acceptance-Testing)
-* [Milestone #9 Twitter API](https://github.com/bounswe/bounswe2018group9/wiki/Milestone-%237.1-Twitter-API)
-* Milestone #10 Review #2 (Semester Final)
+* [Milestone #2 Repository Setup](https://github.com/bounswe/bounswe2018group9/wiki/project-plan#milestone-2-repository-search)
+* [Milestone #3 Planning](https://github.com/bounswe/bounswe2018group9/wiki/project-plan#milestone-3-planning)
+* [Milestone #4 Requirement Analysis](https://github.com/bounswe/bounswe2018group9/wiki/project-plan#milestone-4-requirements-analysis)
+* [Milestone #5 User - View Analysis](https://github.com/bounswe/bounswe2018group9/wiki/project-plan#milestone-5-user---view-analysis)
+* [Milestone #6 Review #1](https://github.com/bounswe/bounswe2018group9/wiki/project-plan#milestone-6-review-1)
+* [Milestone #7 System Design](https://github.com/bounswe/bounswe2018group9/wiki/project-plan#milestone-7-system-design)
+* [Milestone #8 Acceptance Testing](https://github.com/bounswe/bounswe2018group9/wiki/project-plan#milestone-8-acceptance-testing)
+* [Milestone #9 Twitter API](https://github.com/bounswe/bounswe2018group9/wiki/project-plan#milestone-9-twitter-api)
+* [Milestone #10 Review #2 (Semester Final)](https://github.com/bounswe/bounswe2018group9/wiki/project-plan#milestone-10-review-2)
 
 ## Milestone #1 Kickoff Meeting
 
@@ -32,7 +32,7 @@ Worklog holds the information such as _resource utilization and task workload_.
 * [Meeting Template](https://github.com/bounswe/bounswe2018group9/blob/master/templates/MEETING.md)
 * [Meeting #1](https://github.com/bounswe/bounswe2018group9/wiki/Meeting-%231-(06.02.2018))
 
-## Milestone #2 Initialization
+## Milestone #2 Repository Setup
 **Timeline: 11.02.2018**
 
 **Objectives:**
@@ -67,12 +67,7 @@ Worklog holds the information such as _resource utilization and task workload_.
 * [Communication Plan](https://github.com/bounswe/bounswe2018group9/wiki/Communication-Plan)
 * [Project Plan](https://github.com/bounswe/bounswe2018group9/wiki/Project-Plan)
 
-## Milestone #4 Analysis
-**Timeline: 12.03.2018**
-
-**Objectives:**
-
-### Milestone #4.1 Requirement Analysis
+### Milestone #4 Requirement Analysis
 **Timeline: 25.02.2018**
 
 **Objectives:**
@@ -80,7 +75,7 @@ Worklog holds the information such as _resource utilization and task workload_.
 **Deliverables:**
 * [Requirement Analysis](https://github.com/bounswe/bounswe2018group9/wiki/Requirements-Analysis)
 
-### Milestone #4.2 User - View Analysis
+### Milestone #5 User - View Analysis
 **Timeline: 11.03.2018**
 
 **Objectives:**
@@ -92,61 +87,7 @@ Worklog holds the information such as _resource utilization and task workload_.
 * [User Personas & Scenarios](https://github.com/bounswe/bounswe2018group9/wiki/User-Personas-&-Scenarios)
 * [Mockups](https://github.com/bounswe/bounswe2018group9/wiki/Mockups(Both))
 
-## Milestone #5 Design
-**Timeline: 17.04.2018**
-
-### Milestone #5.1 Use Design
-**Timeline: 19.03.2018**
-
-**Deliverables:**
-* [Use Cases](https://github.com/bounswe/bounswe2018group9/wiki/Use-Cases)
-* [Use Case Diagrams](https://github.com/bounswe/bounswe2018group9/wiki/Use-Case-Diagrams)
-
-### Milestone #5.2 System Design
-**Timeline: 26.03.2018**
-
-**Deliverables:**
-* [Context](https://github.com/bounswe/bounswe2018group9/wiki/Context)
-* [Classes](https://github.com/bounswe/bounswe2018group9/wiki/Classes)
-* [Class Diagrams](https://github.com/bounswe/bounswe2018group9/wiki/Class-Diagrams)
-* [Sequence Diagrams](https://github.com/bounswe/bounswe2018group9/wiki/Sequence-Diagrams)
-
-## Milestone #6 Testing
-**Timeline: 23.12.2018**
-
-### Milestone #6.1 Acceptance Testing
-**Timeline: 02.04.2018**
-**Objectives:**
-* Provide one of the main test documents for quality assurance: Test cases for our Course Project.
-* Learn how to test the system 
-* Get familiarity of test cases
-
-**Deliverables:**
-* [Acceptance Tests](https://github.com/bounswe/bounswe2018group9/wiki/Acceptance-Tests)
-
-## Milestone #7 Implementation
-**Timeline: 09.12.2018**
-
-### Milestone #7.1 Twitter API
-**Timeline: 16.04.2018**
-
-**Deliverables:**
-* [API Interface](https://github.com/bounswe/bounswe2018group9/wiki/API-Interface)
-
-## Milestone #8 Presentation
-**Timeline: 31.12.2018**
-
-## Milestone #9 Review
-**Timeline: 31.12.2018**
-
-**Objectives:**
-
-* Assure consistence and coherence among project.
-* Assure quality of our project with multiple eyes seeing over every deliverable/product in the project.
-* Understand _where we are at_ and _where should we_ instead?
-* Integrate more _involved, throughout and specialized_ **review & reflect & feedback** work cycles which represent our agile team philosophy.
-
-### Milestone #9.1 Review #1
+### Milestone #6 Review #1
 
 **Objectives:**
 
@@ -166,4 +107,39 @@ Worklog holds the information such as _resource utilization and task workload_.
 * [User Personas & Scenarios _(revised)_](https://github.com/bounswe/bounswe2018group9/wiki/User-Personas-&-Scenarios)
 * [Mockups _(revised)_](https://github.com/bounswe/bounswe2018group9/wiki/Mockups(Both))
 
-### Milestone #9.2 Review #2 (Semester Final)
+### Milestone #7 System Design
+**Timeline: 26.03.2018**
+
+**Deliverables:**
+* [Use Case Diagram](https://github.com/bounswe/bounswe2018group9/wiki/Use-Case-Diagrams)
+* [Classes](https://github.com/bounswe/bounswe2018group9/wiki/Classes)
+* [Class Diagrams](https://github.com/bounswe/bounswe2018group9/wiki/Class-Diagrams)
+* [Sequence Diagrams](https://github.com/bounswe/bounswe2018group9/wiki/Sequence-Diagrams)
+
+### Milestone #8 Acceptance Testing
+**Timeline: 02.04.2018**
+**Objectives:**
+* Provide one of the main test documents for quality assurance: Test cases for our Course Project.
+* Learn how to test the system 
+* Get familiarity of test cases
+
+**Deliverables:**
+* [Acceptance Tests](https://github.com/bounswe/bounswe2018group9/wiki/Acceptance-Tests)
+
+### Milestone #9 Twitter API
+**Timeline: 16.04.2018**
+
+**Deliverables:**
+* [API Interface](https://github.com/bounswe/bounswe2018group9/wiki/API-Interface)
+
+### Milestone #10 Review #2
+**Timeline: 30.05.2018**
+
+**Objectives:** _(restate)_
+
+* Assure consistence and coherence among project.
+* Assure quality of our project with multiple eyes seeing over every deliverable/product in the project.
+* Understand _where we are at_ and _where should we_ instead?
+* Integrate more _involved, throughout and specialized_ **review & reflect & feedback** work cycles which represent our agile team philosophy.
+
+**Deliverables:** _(restate)_
