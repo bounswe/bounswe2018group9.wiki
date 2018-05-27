@@ -91,6 +91,8 @@
 | Serkan Özel | Final milestone (report) | Writing tools evaluation | 3 hours |
 | Serkan Özel | Final milestone (report) | Chapter 4 and Fixing latex syntax  | 5 hours |
 | Yusuf Kalaycı | Milestone 6 Review | Acceptance Testing  | 3 hours |
+| Yusuf Kalaycı | Review | Milestone review reports and project plan | 2 hours |
+| Yusuf Kalaycı | Review | General review for repository especially requirenment analysis | 4 hours |
 | Nazmican Çalık || Acceptance Tests, from scratch | 6 hours |
 | Nazmican Çalık | Milestone Report | Final Milestone Report | 10 hours |
 | Özgür Akaoğlu || Acceptance Tests, from scratch | 6 hours |
