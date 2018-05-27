@@ -9,8 +9,8 @@ Project plan is the high level overview of our workflow of the project.
 Worklog holds the information such as _resource utilization and task workload_.
 
 # Milestones:
-* [Milestone #1 Kickoff Meeting](https://github.com/bounswe/bounswe2018group9/wiki/Milestone-%231---Meetings)
-* [Milestone #2 Repository Setup](https://github.com/bounswe/bounswe2018group9/wiki/Milestone-%232-Initialization)
+* [Milestone #1 Kickoff Meeting](https://github.com/bounswe/bounswe2018group9/wiki/project-plan#milestone-1-kickoff-meeting)
+* [Milestone #2 Repository Setup](https://github.com/bounswe/bounswe2018group9/wiki/project-plan#milestone-2-repository-setup)
 * [Milestone #3 Planning](https://github.com/bounswe/bounswe2018group9/wiki/Milestone-%233-Planning)
 * [Milestone #4 Requirement Analysis](https://github.com/bounswe/bounswe2018group9/wiki/Milestone-%234.1--Requirement-Analysis)
 * [Milestone #5 User - View Analysis](https://github.com/bounswe/bounswe2018group9/wiki/Milestone-%234.2-User---View-Analysis)
@@ -20,7 +20,7 @@ Worklog holds the information such as _resource utilization and task workload_.
 * [Milestone #9 Twitter API](https://github.com/bounswe/bounswe2018group9/wiki/Milestone-%237.1-Twitter-API)
 * Milestone #10 Review #2 (Semester Final)
 
-## Milestone #1 Kickoff
+## Milestone #1 Kickoff Meeting
 
 **Timeline: 06.02.2018**
 
