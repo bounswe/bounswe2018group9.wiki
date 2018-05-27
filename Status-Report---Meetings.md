@@ -1,16 +1,4 @@
-## Description
-
-#### Timeline: 06.02.2018
-
-### Objectives
-* Get to know each other.
-* Settle on a regular meeting scheduling and format.
-
-### Deliverables
-* [Meeting Template](https://github.com/bounswe/bounswe2018group9/blob/master/templates/MEETING.md)
-* [Meeting #1](https://github.com/bounswe/bounswe2018group9/wiki/Meeting-%231-(06.02.2018))
-
-## Review #1 (12.05.2018)
+## Report #1 (12.05.2018)
 
 ### 1. Status
 
