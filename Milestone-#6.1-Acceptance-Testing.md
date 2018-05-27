@@ -46,6 +46,6 @@ Create acceptance tests which include the project
 
 * **4.1.** Next year, we will be starting to develop the real thing, to write the code. Which –surely there will be differences but- is a process we are more familiar with than the tasks we worked with this semester. Thus, it may be easier to produce a more realistic plan and use it without modifying it every 3 weeks. Furthermore, because our job will demand even more collaboration and communication, after all of these we test our prepared cases. Thus we must –even if the same difficulties persist- find a way to make it useful and we must follow it.
 
-* **4.2.** While we are doing implementation we should be aware of the testing them.The acceptance test should be pass.This is the reason why we prepared them before the job finished.
+* **4.2.** While we are doing implementation we should be aware of the testing them.The acceptance test should be pass.This is the reason why we prepared them before the job finished..
  
 
