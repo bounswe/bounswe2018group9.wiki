@@ -124,7 +124,7 @@ Worklog holds the information such as _resource utilization and task workload_.
 * Get familiarity of test cases
 
 **Deliverables:**
-* [Acceptance Tests](https://github.com/bounswe/bounswe2018group9/wiki/Acceptance-Tests)
+* [Acceptance Tests](https://github.com/bounswe/bounswe2018group9/wiki/Acceptance-Test)
 
 ### Milestone #9 Twitter API
 **Timeline: 16.04.2018**
