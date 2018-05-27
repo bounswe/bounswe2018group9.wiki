@@ -43,18 +43,16 @@
 * [Learn Git](https://github.com/bounswe/bounswe2018group9/wiki/Learn-Git)
 * [Our Favourite Repositories](https://github.com/bounswe/bounswe2018group9/wiki/Our-Favorite-Repositories)
 
-##  :clap:	 Milestones
+## :recycle: Status Reports
 
-* [Milestone #1 Kickoff Meeting](https://github.com/bounswe/bounswe2018group9/wiki/Milestone-%231---Meetings)
-* [Milestone #2 Repository Setup](https://github.com/bounswe/bounswe2018group9/wiki/Milestone-%232-Initialization)
-* [Milestone #3 Planning](https://github.com/bounswe/bounswe2018group9/wiki/Milestone-%233-Planning)
-* [Milestone #4 Requirement Analysis](https://github.com/bounswe/bounswe2018group9/wiki/Milestone-%234.1--Requirement-Analysis)
-* [Milestone #5 User - View Analysis](https://github.com/bounswe/bounswe2018group9/wiki/Milestone-%234.2-User---View-Analysis)
-* Milestone #6 Review #1
-* [Milestone #7 System Design](https://github.com/bounswe/bounswe2018group9/wiki/Milestone-%235-Design)
-* [Milestone #8 Acceptance Testing](https://github.com/bounswe/bounswe2018group9/wiki/Milestone-%236.1-Acceptance-Testing)
-* [Milestone #9 Twitter API](https://github.com/bounswe/bounswe2018group9/wiki/Milestone-%237.1-Twitter-API)
-* Milestone #10 Review #2 (Semester Final)
+* [Meetings](https://github.com/bounswe/bounswe2018group9/wiki/Status-Report---Meetings)
+* [Repository Overview](https://github.com/bounswe/bounswe2018group9/wiki/Milestone-%232-Initialization)
+* [Planning](https://github.com/bounswe/bounswe2018group9/wiki/Milestone-%233-Planning)
+* [Requirement Analysis](https://github.com/bounswe/bounswe2018group9/wiki/Milestone-%234.1--Requirement-Analysis)
+* [User - View Analysis](https://github.com/bounswe/bounswe2018group9/wiki/Milestone-%234.2-User---View-Analysis)
+* [System Design](https://github.com/bounswe/bounswe2018group9/wiki/Milestone-%235-Design)
+* [Acceptance Testing](https://github.com/bounswe/bounswe2018group9/wiki/Milestone-%236.1-Acceptance-Testing)
+* [Twitter API](https://github.com/bounswe/bounswe2018group9/wiki/Milestone-%237.1-Twitter-API)
 
 ## [ :two_men_holding_hands:	 Meetings](https://github.com/bounswe/bounswe2018group9/wiki/Meetings)
 
