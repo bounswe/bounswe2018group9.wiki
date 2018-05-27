@@ -19,6 +19,19 @@ Worklog holds the information such as _resource utilization and task workload_.
 * [Milestone #8 Acceptance Testing](https://github.com/bounswe/bounswe2018group9/wiki/Milestone-%236.1-Acceptance-Testing)
 * [Milestone #9 Twitter API](https://github.com/bounswe/bounswe2018group9/wiki/Milestone-%237.1-Twitter-API)
 * Milestone #10 Review #2 (Semester Final)
+
+## Milestone #1 Kickoff
+
+**Timeline: 06.02.2018**
+
+**Objectives:**
+* Get to know each other.
+* Settle on a regular meeting scheduling and format.
+
+**Deliverables:**
+* [Meeting Template](https://github.com/bounswe/bounswe2018group9/blob/master/templates/MEETING.md)
+* [Meeting #1](https://github.com/bounswe/bounswe2018group9/wiki/Meeting-%231-(06.02.2018))
+
 ## Milestone #2 Initialization
 **Timeline: 11.02.2018**
 
