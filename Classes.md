@@ -37,7 +37,7 @@ Most of the requirements were included I start to check from the beginning. The 
 * ##### feed (Object: Every signedUser will have a feed based on type of the user.)
 * ##### lastPasswordChange (Date. Requirement **2.6.1**)
 #### Methods:
-* ##### changePassword(oldPassword) (Requirements **1.1.2.2.3**)
+* ##### changePassword(oldPassword,newPassword) (Requirements **1.1.2.2.3**)
 * ##### getFollowers(signedUser array. Requirements **1.2.8.3.1**)
 * ##### follow()  (Requirements **1.2.8.3.1**)
 * ##### confirmAccount() (Requirement: **1.2.10.1**)
