@@ -1,21 +1,3 @@
-## Description
-
-#### Timeline: 25.02.2018 23:59
-
-### Objectives
-* Completing requirements analysis document.
-    * Documenting functional requirements
-        * Documenting user requirements
-        * Documenting system requirements
-    * Documenting nonfunctional requirements
-    * Meeting with the customer to get feedback
-    * Adding glossary part to requirements analysis.
-* Meeting face-to-face
-### Deliverables
-* [Requirements Analysis](https://github.com/bounswe/bounswe2018group9/wiki/Requirements-Analysis)
-* [Customer Meeting #1](https://github.com/bounswe/bounswe2018group9/wiki/Customer-Meeting-%231-(15.02.2018))
-
-## Review #1 (20.05.2018)
 
 ### 1. Status
 First of all, we are renewing the requirements to remove redundant points. However, it is not finished and in the report we will have the older version. During the summer most probably we will revise the requirements and all again to match references in the requirements again.
