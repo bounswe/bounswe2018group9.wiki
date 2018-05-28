@@ -18,7 +18,7 @@
 
 #### :girl: Use Design
 
-* [Use Cases](https://github.com/bounswe/bounswe2018group9/wiki/Use-Cases)
+
 * [Use Case Diagrams](https://github.com/bounswe/bounswe2018group9/wiki/Use-Case-Diagrams)
 
 #### :wrench:  System Design
