@@ -46,13 +46,13 @@
 ## :recycle: Status Reports
 
 * [Meetings](https://github.com/bounswe/bounswe2018group9/wiki/Status-Report---Meetings)
-* [Repository Overview](https://github.com/bounswe/bounswe2018group9/wiki/Milestone-%232-Initialization)
-* [Planning](https://github.com/bounswe/bounswe2018group9/wiki/Milestone-%233-Planning)
-* [Requirement Analysis](https://github.com/bounswe/bounswe2018group9/wiki/Milestone-%234.1--Requirement-Analysis)
-* [User - View Analysis](https://github.com/bounswe/bounswe2018group9/wiki/Milestone-%234.2-User---View-Analysis)
-* [System Design](https://github.com/bounswe/bounswe2018group9/wiki/Milestone-%235-Design)
-* [Acceptance Testing](https://github.com/bounswe/bounswe2018group9/wiki/Milestone-%236.1-Acceptance-Testing)
-* [Twitter API](https://github.com/bounswe/bounswe2018group9/wiki/Milestone-%237.1-Twitter-API)
+* [Repository Overview](https://github.com/bounswe/bounswe2018group9/wiki/Status-Report-Initialization)
+* [Planning](https://github.com/bounswe/bounswe2018group9/wiki/Status-Report-Planning)
+* [Requirement Analysis](https://github.com/bounswe/bounswe2018group9/wiki/Status-Report-Requirement-Analysis)
+* [User - View Analysis](https://github.com/bounswe/bounswe2018group9/wiki/Status-Report-User---View-Analysis)
+* [System Design](https://github.com/bounswe/bounswe2018group9/wiki/Status-Report-Design)
+* [Acceptance Testing](https://github.com/bounswe/bounswe2018group9/wiki/Status-Report-Acceptance-Testing)
+* [Twitter API](https://github.com/bounswe/bounswe2018group9/wiki/Status-Report-Twitter-API)
 
 ## [ :two_men_holding_hands:	 Meetings](https://github.com/bounswe/bounswe2018group9/wiki/Meetings)
 
