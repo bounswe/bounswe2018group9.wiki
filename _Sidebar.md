@@ -22,13 +22,13 @@
 * [Use Case Diagrams](https://github.com/bounswe/bounswe2018group9/wiki/Use-Case-Diagrams)
 
 #### :wrench:  System Design
-* [Context](https://github.com/bounswe/bounswe2018group9/wiki/Context)
+
 * [Classes](https://github.com/bounswe/bounswe2018group9/wiki/Classes)
 * [Class Diagram](https://github.com/bounswe/bounswe2018group9/wiki/Class-Diagrams)
 * [Sequence Diagrams](https://github.com/bounswe/bounswe2018group9/wiki/Sequence-Diagrams)
 
 #### API Design
-* [API Interface](https://github.com/bounswe/bounswe2018group9/wiki/API-Interface)
+
 
 #### Testing
 * [Acceptance Tests](https://github.com/bounswe/bounswe2018group9/wiki/Acceptance-Test)
