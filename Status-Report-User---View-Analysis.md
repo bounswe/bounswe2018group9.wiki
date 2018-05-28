@@ -1,19 +1,3 @@
-### Milestone #4.2 User - View Analysis
-**Timeline: 11.03.2018**
-
-**Objectives:**
-* Design `Personas` and `Scenarios`
-* Understand user requirements
-* Increase software success
-* Increase developer productivity
-
-
-**Deliverables:**
-* [User Personas & Scenarios](https://github.com/bounswe/bounswe2018group9/wiki/User-Personas-&-Scenarios)
-* [Mockups](https://github.com/bounswe/bounswe2018group9/wiki/Mockups(Both))
-
-
-## Review #1 (21.05.2018)
 
 ### 1. Status
 
