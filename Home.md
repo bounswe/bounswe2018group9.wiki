@@ -14,8 +14,7 @@ and notifications.
 * [Communication Plan](https://github.com/bounswe/bounswe2018group9/wiki/Communication-Plan)
 * [Project Plan](https://github.com/bounswe/bounswe2018group9/wiki/Project-Plan)
 
-## [ :books: Resources](https://github.com/bounswe/bounswe2018group9/wiki/Resources)
-
+## :books: Resources
 [Our Favourite Repositories](https://github.com/bounswe/bounswe2018group9/wiki/Our-Favorite-Repositories)
 _We accumulated our favourite repositories here so that you can check them out!_
 
