@@ -4,13 +4,13 @@ Status reports are a vital communication tool that takes the snapshot of a proje
 
 Faced with a long summer break ahead, Actopus team decided to check out the status of the repository.
 
-* [Meetings](https://github.com/bounswe/bounswe2018group9/wiki/Meetings-28.05.2018)
-* [Repository Overview](https://github.com/bounswe/bounswe2018group9/wiki/Repository-Overview-28.05.2018)
-* [Planning](https://github.com/bounswe/bounswe2018group9/wiki/Planning-28.05.2018)
-* [Requirement Analysis](https://github.com/bounswe/bounswe2018group9/wiki/Requirements-Analysis-28.05.2018)
-* [User - View Analysis](https://github.com/bounswe/bounswe2018group9/wiki/User-View-Analysis-28.05.2018)
+* [Meetings](https://github.com/bounswe/bounswe2018group9/wiki/Status-Report-%231---Meetings)
+* [Repository Overview](https://github.com/bounswe/bounswe2018group9/wiki/Status-Report-%231---Repository-Overview)
+* [Planning](https://github.com/bounswe/bounswe2018group9/wiki/Status-Report-%231---Planning)
+* [Requirement Analysis](https://github.com/bounswe/bounswe2018group9/wiki/Status-Report-%231---Requirements-Analysis)
+* [User - View Analysis](https://github.com/bounswe/bounswe2018group9/wiki/Status-Report-%231---User-View-Analysis)
 
 The following reports are yet not available on wiki:
-* [System Design](https://github.com/bounswe/bounswe2018group9/wiki/System-Design-28.05.2018)
-* [Acceptance Testing](https://github.com/bounswe/bounswe2018group9/wiki/Acceptance-Testing-28.05.2018)
-* [Twitter API](https://github.com/bounswe/bounswe2018group9/wiki/Twitter-API-28.05.2018)
+* [System Design](https://github.com/bounswe/bounswe2018group9/wiki/Status-Report-%231---System-Design)
+* [Acceptance Testing](https://github.com/bounswe/bounswe2018group9/wiki/Status-Report-%231---Acceptance-Testing)
+* [Twitter API](https://github.com/bounswe/bounswe2018group9/wiki/Status-Report-%231---Twitter-API)
