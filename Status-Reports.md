@@ -6,7 +6,7 @@ Faced with a long summer break ahead, Actopus team decided to check out the stat
 
 * [Meetings](https://github.com/bounswe/bounswe2018group9/wiki/Status-Report-%231---Meetings)
 * [Repository Overview](https://github.com/bounswe/bounswe2018group9/wiki/Status-Report-%231---Repository-Overview)
-* [Planning](https://github.com/bounswe/bounswe2018group9/wiki/Status-Report-%231---Planning)
+* [Planning](https://github.com/bounswe/bounswe2018group9/wiki/Status-Report-%231-Planning)
 * [Requirement Analysis](https://github.com/bounswe/bounswe2018group9/wiki/Status-Report-%231---Requirements-Analysis)
 * [User - View Analysis](https://github.com/bounswe/bounswe2018group9/wiki/Status-Report-%231---User-View-Analysis)
 
