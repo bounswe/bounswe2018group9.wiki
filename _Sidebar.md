@@ -39,20 +39,11 @@
 * [Workflow](https://github.com/bounswe/bounswe2018group9/wiki/Workflow)
 
 ## :books: Resources
+* :recycle: [Status Reports](https://github.com/bounswe/bounswe2018group9/wiki/Status-Reports)
+
 * [Git Cheat Sheet](https://github.com/bounswe/bounswe2018group9/wiki/Git-Cheat-Sheet)
 * [Learn Git](https://github.com/bounswe/bounswe2018group9/wiki/Learn-Git)
 * [Our Favourite Repositories](https://github.com/bounswe/bounswe2018group9/wiki/Our-Favorite-Repositories)
-
-## :recycle: [Status Reports](https://github.com/bounswe/bounswe2018group9/wiki/Status-Reports)
-
-* [Meetings](https://github.com/bounswe/bounswe2018group9/wiki/Status-Report---Meetings)
-* [Repository Overview](https://github.com/bounswe/bounswe2018group9/wiki/Status-Report-Initialization)
-* [Planning](https://github.com/bounswe/bounswe2018group9/wiki/Status-Report-Planning)
-* [Requirement Analysis](https://github.com/bounswe/bounswe2018group9/wiki/Status-Report-Requirement-Analysis)
-* [User - View Analysis](https://github.com/bounswe/bounswe2018group9/wiki/Status-Report-User---View-Analysis)
-* [System Design](https://github.com/bounswe/bounswe2018group9/wiki/Status-Report-Design)
-* [Acceptance Testing](https://github.com/bounswe/bounswe2018group9/wiki/Status-Report-Acceptance-Testing)
-* [Twitter API](https://github.com/bounswe/bounswe2018group9/wiki/Status-Report-Twitter-API)
 
 ## [ :two_men_holding_hands:	 Meetings](https://github.com/bounswe/bounswe2018group9/wiki/Meetings)
 
