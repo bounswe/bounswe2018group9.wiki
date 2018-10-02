@@ -43,7 +43,7 @@
 * [Learn Git](https://github.com/bounswe/bounswe2018group9/wiki/Learn-Git)
 * [Our Favourite Repositories](https://github.com/bounswe/bounswe2018group9/wiki/Our-Favorite-Repositories)
 
-## :recycle: Status Reports
+## :recycle: [Status Reports](https://github.com/bounswe/bounswe2018group9/wiki/Status-Reports)
 
 * [Meetings](https://github.com/bounswe/bounswe2018group9/wiki/Status-Report---Meetings)
 * [Repository Overview](https://github.com/bounswe/bounswe2018group9/wiki/Status-Report-Initialization)
