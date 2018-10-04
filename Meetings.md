@@ -1,8 +1,9 @@
 ### Habits
 
-Our team constantly communicates and shares information to achieve effective and involved decisions. To organize this flow of information we regularly have meetings. Even though, there may be occasional additional face-to-face (full group or some members) or online meetings, the regular meeting schedule is:
+Our team constantly communicates and shares information to achieve effective and involved decisions. To organize this flow of information we regularly have meetings.
 
-* `Face-to-face on Monday 15:00 at Boğaziçi University`
+_Our **full communication plan** is available [here](https://github.com/bounswe/bounswe2018group9/wiki/Communication-Plan)._
+
 
 ### Style
 
