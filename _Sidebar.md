@@ -1,4 +1,4 @@
-## [ :octopus: Actopus Team :copyright: ](https://github.com/bounswe/bounswe2018group9/wiki)
+## [ :octopus: Actopus Team ](https://github.com/bounswe/bounswe2018group9/wiki)
 
 #### :clipboard: Project Description
 * [Project Description](https://github.com/bounswe/bounswe2018group9/blob/master/CulturalActivitiesProjectDescription.pdf)
