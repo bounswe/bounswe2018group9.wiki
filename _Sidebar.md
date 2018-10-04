@@ -12,7 +12,7 @@
 
 ### Deliverables
 * :scroll: [Requirements Analysis](https://github.com/bounswe/bounswe2018group9/wiki/Requirements-Analysis)
-* :person_fencing: [User Personas & Scenarios](https://github.com/bounswe/bounswe2018group9/wiki/User-Personas-&-Scenarios)
+* :person_fencing: [User Scenarios](https://github.com/bounswe/bounswe2018group9/wiki/User-Personas-&-Scenarios)
 * :girl: [Use Case Diagrams](https://github.com/bounswe/bounswe2018group9/wiki/Use-Case-Diagrams)
 * :desktop_computer: [Mockups](https://github.com/bounswe/bounswe2018group9/wiki/Mockups)
 * :hammer: [System Design](https://github.com/bounswe/bounswe2018group9/wiki/System-Design)
