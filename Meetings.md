@@ -22,10 +22,19 @@ If you like our meeting style, [you can download](https://github.com/bounswe/bou
 * 10 mins `Recap`
 
 ### Archive
+
+* [Meeting #10 (03.10.2018)](https://github.com/bounswe/bounswe2018group9/wiki/Meeting-%2310-(03.10.2018))
+
+#### Feb 2018 - May 2018 (First Semester)
+
 * [Meeting #1 (06.02.2018)](https://github.com/bounswe/bounswe2018group9/wiki/Meeting-%231-(06.02.2018))
 * [Meeting #2 (12.02.2018)](https://github.com/bounswe/bounswe2018group9/wiki/Meeting-%232-(12.02.2018))
+* [Customer Meeting #1 (15.02.2018)](https://github.com/bounswe/bounswe2018group9/wiki/Customer-Meeting-%231-(15.02.2018))
 * [Meeting #3 (19.02.2018)](https://github.com/bounswe/bounswe2018group9/wiki/Meeting-%233-(19.02.2018))
   * [Meeting #3.1 (23.02.2018)](https://github.com/bounswe/bounswe2018group9/wiki/Meeting-%233.1-(23.02.2018))
 * [Meeting #4 (26.02.2018)](https://github.com/bounswe/bounswe2018group9/wiki/Meeting-%234-(26.02.2018))
 * [Meeting #5 (05.03.2018)](https://github.com/bounswe/bounswe2018group9/wiki/Meeting-%235-(05.03.2018))
 * [Meeting #6 (12.03.2018)](https://github.com/bounswe/bounswe2018group9/wiki/Meeting-%236-(12.03.2018))
+* [Meeting #7 (19.03.2018)](https://github.com/bounswe/bounswe2018group9/wiki/Meeting-%237-(19.03.2018))
+* [Meeting #8 (26.03.2018)](https://github.com/bounswe/bounswe2018group9/wiki/Meeting-%238-(26.03.2018))
+* [Meeting #9 (02.04.2018)](https://github.com/bounswe/bounswe2018group9/wiki/Meeting-%239-(02.04.2018))
