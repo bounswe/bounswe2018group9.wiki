@@ -4,6 +4,10 @@
 
 Project plan is the high level overview of our workflow of the project.
 
+### [Communication Plan](https://github.com/bounswe/bounswe2018group9/wiki/Communication-Plan)
+
+Communication plan lists and details various information channels throughout the team.
+
 ### [Worklog](https://github.com/bounswe/bounswe2018group9/wiki/Worklog)
 
 Worklog holds the information such as _resource utilization and task workload_.
