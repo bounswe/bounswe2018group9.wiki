@@ -7,3 +7,5 @@
 * [Git Cheatsheet](https://github.com/bounswe/bounswe2018group9/wiki/Git-Cheat-Sheet)
 
 * [Git How to's](https://github.com/bounswe/bounswe2018group9/wiki/Git-Cheat-Sheet#how-tos)
+
+* [Selected Favorite Repositories](https://github.com/bounswe/bounswe2018group9/wiki/Our-Favorite-Repositories)
