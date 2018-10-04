@@ -1,3 +1,5 @@
+To jump **Web Mockups** click [here](https://github.com/bounswe/bounswe2018group9/wiki/Mockups#web-mockups).
+
 # Android Mockups
 ![](https://github.com/bounswe/bounswe2018group9/blob/resources/wiki/images/android_mockup_final_gif.gif)
 
