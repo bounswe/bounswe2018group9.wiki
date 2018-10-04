@@ -1,9 +1,10 @@
-### Habits
+**Checkout our meeting archive [here](https://github.com/bounswe/bounswe2018group9/wiki/Meetings#archive).**
 
-Our team constantly communicates and shares information to achieve effective and involved decisions. To organize this flow of information we regularly have meetings.
+**Our full communication plan is available [here](https://github.com/bounswe/bounswe2018group9/wiki/Communication-Plan).**
 
-_Our **full communication plan** is available [here](https://github.com/bounswe/bounswe2018group9/wiki/Communication-Plan)._
+##
 
+Our team constantly communicates and shares information to achieve effective and involved decisions. To organize this flow of information we regularly have meetings. We have various types of meetings from _eating dinner together_ to _working all in one place_ or _daily status talks_. We try to follow described _style_ and _flow_ in our more serious and formal meetings.
 
 ### Style
 
