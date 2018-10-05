@@ -14,6 +14,6 @@ Muhittin is a 35 years old guy that can be seen on any workplace's desk doing hi
 Ceyda was born in a middle-class family in Mersin. She had a humble life with her family. Then after getting her Healthcare Management degree at university, she married to Tunç Beylice, a fashion designer. Tunç comes from a rich family and he loves Ceyda. Ceyda moves in İstanbul with her husband. Ceyda doesn't work because her husband already has a good job and he can make sure they live well. So Ceyda spends her time meeting with her new friends from high society.
 
 
-### [4. Annotation related User Scenarios](https://github.com/bounswe/bounswe2018group9/wiki/Annonations-related-User-Scenarios)
+### [4. Annotation related User Scenarios](https://github.com/bounswe/bounswe2018group9/wiki/Annonation-related-User-Scenarios)
 
 Specific user scenarios related with annotation.
