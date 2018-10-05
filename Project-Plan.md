@@ -12,7 +12,14 @@ Communication plan lists and details various information channels throughout the
 
 Worklog holds the information such as _resource utilization and task workload_.
 
-# Milestones:
+# Milestones
+
+* [Milestone #11]
+* [Milestone #12]
+* [Milestone #13]
+
+#### Feb 2018 - May 2018 (First Semester)
+
 * [Milestone #1 Kickoff Meeting](https://github.com/bounswe/bounswe2018group9/wiki/project-plan#milestone-1-kickoff-meeting)
 * [Milestone #2 Repository Setup](https://github.com/bounswe/bounswe2018group9/wiki/project-plan#milestone-2-repository-setup)
 * [Milestone #3 Planning](https://github.com/bounswe/bounswe2018group9/wiki/project-plan#milestone-3-planning)
