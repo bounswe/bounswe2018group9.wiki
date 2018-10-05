@@ -8,3 +8,45 @@ At this point Oğuz discovered Actopus by one of his friend's recommendation. Ac
 At the end, Oğuz was very happy using Actopus as it was easy to create his event, upload some images and annotate the important parts of the images. One example of annotations was about statue of anubis: "The jackal-headed god Anubis—here depicted in full canine form—ushered souls to the afterworld. He was also associated with mummification, and was thought to protect graves." 
 
 
+# Scenario 2: 
+
+Tarık is 34 years old. He is a teacher of English literature in Atatürk Social Sciences high school. He is looking for an environment such that he can easily share and announce his "poem reading day" activity with his students and colleagues.
+
+IMAGE WILL BE PLACED HERE!
+
+
+On Sunday Tarık was busy with preparing for his usual poem reading day. First, he needed to select a place suitable for the poetry reading. He always thought that poem should be read outside, being one with nature is vital to be able to sense the emotions coming from the poem. Also in nature, poem reading gives much more rest to one's soul. He knew a riverside place that is suitable for poem reading and decided to hold the event there. The river's place was hard to describe but he thought he will eventually figure it out how to share the location with all of his students.
+
+
+On Monday during at the end of the lecture, he was talking about one of Shakespeare's poems and he observed class was excited to hear about the poem so he decided to talk about the poem in the his "poem reading day" activity. He says the class that he is looking for an activity so that he can announce details about their next "poem reading day" such as date, location, and content of the meeting. One of his students Oğuz recommended an application named Actopus. In the application after you sign in and log in, you can create an event for your cultural activity and you can set a date, location and give an explanation about your cultural activity. The application perfectly fit for his needs. He is both able to share location on Google Maps and describe the content of each specific meeting via the application.
+
+During the creation of the event, he decided to share one of the poems of Shakespeare so that he can catch the attention of his students. The poet was following one,
+
+## SONNET 1
+From fairest creatures we desire increase, 
+That thereby beauty's rose might never die, 
+But as the riper should by time decease, 
+His tender heir might bear his memory:
+But thou, contracted to thine own bright eyes,
+Feed'st thy light's flame with self-substantial fuel,
+Making a famine where abundance lies, 
+Thyself thy foe, to thy sweet self too cruel.
+Thou that art now the world's fresh ornament 
+And only herald to the gaudy spring, 
+Within thine own bud buriest thy content 
+And, tender churl, makest waste in niggarding. 
+Pity the world, or else this glutton be, 
+To eat the world's due, by the grave and thee.
+
+He set the date which was next Saturday morning at 10 AM and attached this poem to the event. Thorough the week some questions were asked about the meaning of lines of poems. He used annotation feature of Actopus to be able to describe the lines. For instance one of the students asked what was the meaning of "we desire increase" in the first line and he used text-based annotation for the part and said, "we want offspring." He loved the annotation feature so that He annotated all confusing part of the poem as follows:
+
+From fairest creatures (1): From all beautiful creatures. 
+we desire increase (1): we want offspring. 
+riper (3): more ripe.
+contracted to (5): bound only to.
+Feed'st thy light's...fuel (6): Feed your eyes (light's flame) with only the sight of yourself - i.e., you are self-consumed.
+only (10): chief.
+gaudy (10): showy (not used in the modern pejorative sense); from Middle English gaude, a yellowish green color or pigment. 
+niggarding (12): hoarding.
+
+
