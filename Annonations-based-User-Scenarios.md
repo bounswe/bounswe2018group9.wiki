@@ -1,4 +1,4 @@
-# Story 1: 
+# Scenario 1: 
 Oğuz went to archeology museum on recent Sunday. He was interested in pharaohs' lives and pyramids. In the archeology museum, he has taken photos of the pharaoh Tutankhamun's interesting objects like his Burial Mask, Statue of Anubis. 
 
 After the museum visit alone, he wanted to share this experience with his friends. After he told that he had gone archeology museum, all of his friends were very eager to go to the museum. After some time, Oğuz invited their friends to the museum and everyone returned enjoyed, also they were thankful to Oğuz for sharing his knowledge about the archeology museum and history. After this visit, Oğuz decided that he wanted to be a guide in the museum and lead the people, tell the stories behind each object and so on.
