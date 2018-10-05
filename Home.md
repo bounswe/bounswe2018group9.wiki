@@ -2,7 +2,7 @@
 
 ## :hourglass: Timeline
 
-- Place for timeline
+* **04.10.2018**, [Meeting #10 - Warmup](https://github.com/bounswe/bounswe2018group9/wiki/Meeting-%2310-(03.10.2018)) is now available.
 
 ## :link: Index
 
