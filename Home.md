@@ -2,6 +2,7 @@
 
 ## :hourglass: Timeline
 
+* **05.10.2018**, Wiki is under construction. There may be broken links or partial contents. You can track this issue [here](https://github.com/bounswe/bounswe2018group9/issues/144).
 * **04.10.2018**, [Meeting #10 - Warmup](https://github.com/bounswe/bounswe2018group9/wiki/Meeting-%2310-(03.10.2018)) is now available.
 
 ## :link: Index
