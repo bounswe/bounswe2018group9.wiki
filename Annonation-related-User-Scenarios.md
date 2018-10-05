@@ -9,10 +9,11 @@ At this point Oğuz discovered Actopus by one of his friend's recommendation. Ac
 At the end, Oğuz was very happy using Actopus as it was easy to create his event, upload some images and annotate the important parts of the images. One example of annotations was about statue of anubis: "The jackal-headed god Anubis—here depicted in full canine form—ushered souls to the afterworld. He was also associated with mummification, and was thought to protect graves." 
 
 **Acceptance Criteria**
-**1.** Event Creation 
-**2.** Annotate Pictures
-**3.** Upload pictures
-**4.** Edit profile
+
+1. Event Creation 
+2. Annotate Pictures
+3. Upload pictures
+4. Edit profile
 
 
 
