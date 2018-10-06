@@ -1,5 +1,7 @@
 # Scenario 1: 
 
+![s](https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwi3nerS6vHdAhXEy6QKHfysALcQjRx6BAgBEAU&url=https%3A%2F%2Fwww.amazon.com%2FAnubis-Egyptian-Mythological-Creature-Figurine%2Fdp%2FB0052TIQRS&psig=AOvVaw1oYBCrsZPvf57pR7LLOhSe&ust=1538915899883896)
+
 Oğuz went to archeology museum on the last Sunday. He was interested in pharaohs' lives and pyramids. In the archeology museum, he has taken photos of the pharaoh Tutankhamun's interesting objects like his Burial Mask, Statue of Anubis. 
 
 After the museum visit, he wanted to share this experience with his friends. After he told that he had gone archeology museum, all of his friends were very eager to learn about the museum. After some time, Oğuz invited their friends to the museum and everyone returned enjoyed, also they were thankful to Oğuz for sharing his knowledge about the archeology and history. After this visit, Oğuz decided that he wanted to be a guide in the museum and lead the people, tell the stories behind each object and so on.
