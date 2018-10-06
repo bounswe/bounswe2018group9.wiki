@@ -74,8 +74,18 @@ niggarding (12): hoarding.
 
 Melike is 26 years old. She was a member of Actopus for 4 years. She uses Actopus to follow modern art exhibitions. 
 
-This year Melike visited 16th Istanbul Biennial on its first day. She decided to create an event for 16th Istanbul Biennial to inform art-lovers like her. She took a lot of photographs when she walked around the exhibition. At the and of the day Melike was so excited to create her first event on Actopus and signed in her Actopus account immediately. She created an event and wrote a brief explanation about biennial which contains her feelings about art pieces in addition to general information. Melike also added the location date of the biennial. Lastly, she picked one of the photographs she took and uploaded her favorite artwork in the exhibition for arousing other user's interest.  Before publishing event, Melike switched to annotation mode by easily using a button. She selected image area which contains painting then chose text option and entered related explanation: "Mark Dion, İstanbul'un Dirençli Sualtı Yaşamı, 2017".
+One day, Melike read in a magazine that the 16th Istanbul Biennial would start the following day. She was surprised she didn't see this event earlier in Actopus. She logged in to Actopus. When she checked, she saw that there were indeed no events associated to the biennial. Being an exemplary member of the community, she decided to create an event for the 16th Istanbul Biennial to inform art-lovers like her. She created an event and wrote a brief explanation about the biennial which contains her feelings about art pieces in addition to general information like date, time and address. She also indicated the location using Google Maps.
 
-She created her first event with annotated image below.
+The next day, she went to visit the biennial. She took a lot of photographs when she walked around the exhibition. At the and of the day Melike was so excited to add some of these photos to the event, she logged in to Actopus immediately. She picked the best photographs she took and uploaded a couple of her favorite artworks in the exhibition for arousing other user's interest. Before publishing event, Melike noticed there is an annotation utility. She wished she had taken notes of the names and artists of all the artwork, in order to give credits to the artist. She had noted the name and the artist of one particular painting though, because that was here favorite. She opened annotation mode by clicking the annotation button and chose the picture of the painting. A box for selecting annotation type popped up and she selected text among choices of text,image or link. A text box has appeared so that she could write down the name of the painting and its creator "Mark Dion, İstanbul'un Dirençli Sualtı Yaşamı, 2017". She then clicked OK, being content.
+
+She annotated the image below.
 
 ![mark-dion](https://user-images.githubusercontent.com/36166597/46553764-0b74ba80-c8e7-11e8-8593-47be32fe44b0.jpg)
+
+**Acceptance Criteria**
+1. Sign in
+2. Event Creation 
+3. Give location via Google Maps
+4. Give text description of event
+5. Add Image to Event
+6. Annotate image
