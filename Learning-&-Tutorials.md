@@ -1,3 +1,10 @@
+## Index
+
+* [Git & Github](https://github.com/bounswe/bounswe2018group9/wiki/Learning-&-Tutorials#git--github)
+* [User Scenarios & Use Cases](https://github.com/bounswe/bounswe2018group9/wiki/Learning-&-Tutorials#user-scenarios--use-cases)
+
+## Resources
+
 ### Git & Github
 
 * [Our Git & Github Tutorial](https://github.com/bounswe/bounswe2018group9/wiki/Learn-Git)
