@@ -9,7 +9,19 @@
 
 ## :link: Index
 
-- Add links with detailed explanations (add sub-links for convenience?)
+#### Planning
+
+#### Requirements
+
+#### Design
+
+#### Implementation
+
+#### Products
+
+#### Team Documents
+
+#### Resources
 
 ## :page_with_curl: Project
 
