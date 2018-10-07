@@ -2,6 +2,7 @@
 
 ## :hourglass: Timeline
 
+* **07.10.2018**, Checkout a well-written explanatory article on **user scenarios & use cases** [here](https://github.com/bounswe/bounswe2018group9/wiki/Learning-&-Tutorials#user-scenarios--use-cases).
 * **05.10.2018**, You can access `annotation related user scenarios` [here](https://github.com/bounswe/bounswe2018group9/wiki/Annonation-related-User-Scenarios).
 * **05.10.2018**, Wiki is under construction. There may be broken links or partial contents. You can track this issue [here](https://github.com/bounswe/bounswe2018group9/issues/144).
 * **04.10.2018**, [Meeting #10 - Warmup](https://github.com/bounswe/bounswe2018group9/wiki/Meeting-%2310-(03.10.2018)) is now available.
