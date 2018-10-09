@@ -16,7 +16,7 @@ Worklog holds the information such as _resource utilization and task workload_.
 
 # Milestones
 
-* [Milestone #11]
+* [Milestone #11 Project Setup](https://github.com/bounswe/bounswe2018group9/wiki/project-plan#milestone-11-project-setup)
 * [Milestone #12]
 * [Milestone #13]
 
@@ -156,3 +156,15 @@ Worklog holds the information such as _resource utilization and task workload_.
 * Integrate more _involved, throughout and specialized_ **review & reflect & feedback** work cycles which represent our agile team philosophy.
 
 **Deliverables:** _(restate)_
+
+### Milestone #11 Project Setup
+**Timeline: 17.05.2018**
+
+* Recognize the tasks ahead and organize them into a trackable high-level plan.
+* Form sustainable and productive communication channels and habits.
+* Detect and organize the requirements that the software must comply. 
+
+**Deliverables:**
+* [Project Plan](https://github.com/bounswe/bounswe2018group9/wiki/Project-Plan)
+* [Communication Plan](https://github.com/bounswe/bounswe2018group9/wiki/Communication-Plan)
+* [Requirements Specification](https://github.com/bounswe/bounswe2018group9/wiki/Requirements-Specification)
