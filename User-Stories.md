@@ -10,6 +10,8 @@
 
 > As a user, I want to sign up to Actopus so that I can join the community of the Actopus.
 
+**Acceptance Criteria:**
+
 * **1.** User shall be able to sign-up with a **name, surname, email and password**.
 * **2.** System shall be able to save a user information.
 * **3.** System shall be able to encrypt the password securely.
@@ -17,6 +19,8 @@
 #### 2. Sign-in
 
 > As a user, I want to sign in so that I can interact with the Actopus ecosystem.
+
+**Acceptance Criteria:**
 
 * **1.** User shall be able to sign-in with an **email and password**.
 * **2.** User shall be able to sign-out at any time from the application.
@@ -28,6 +32,8 @@
 #### 3. Facebook Sign-in
 
 > As a user, I want to utilize my Facebook account to sign in so that I can easily interact with the Actopus ecosystem.
+
+**Acceptance Criteria:**
 
 * **1.** User shall be able to allow her Facebook account to be used in sign-in process.
 * **2.** User shall be able to sign-in via Facebook account after permission.
