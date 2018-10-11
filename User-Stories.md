@@ -1,6 +1,6 @@
 ## Index
 
-* [1. Sign-up](https://github.com/bounswe/bounswe2018group9/wiki/User-Stories#2-sign-up)
+* [1. Sign-up](https://github.com/bounswe/bounswe2018group9/wiki/User-Stories#1-sign-up)
 * [2. Sign-in](https://github.com/bounswe/bounswe2018group9/wiki/User-Stories#2-sign-in)
 * [3. Facebook Sign-in](https://github.com/bounswe/bounswe2018group9/wiki/User-Stories#3-facebook-sign-in)
 
