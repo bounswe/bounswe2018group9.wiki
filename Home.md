@@ -2,6 +2,7 @@
 
 ## :hourglass: Timeline
 
+* **11.10.2018**, [Communication Plan](https://github.com/bounswe/bounswe2018group9/wiki/Communication-Plan) is updated. 
 * **11.10.2018**, You can access our `User Stories` [here](https://github.com/bounswe/bounswe2018group9/wiki/User-Stories).
 * **07.10.2018**, Checkout a well-written explanatory article on **user scenarios & use cases** [here](https://github.com/bounswe/bounswe2018group9/wiki/Learning-&-Tutorials#user-scenarios--use-cases).
 * **05.10.2018**, You can access `annotation related user scenarios` [here](https://github.com/bounswe/bounswe2018group9/wiki/Annonation-related-User-Scenarios).
