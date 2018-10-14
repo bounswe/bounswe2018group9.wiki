@@ -20,15 +20,34 @@
 
 #### Requirements
 
+* [Requirements Specification](https://github.com/bounswe/bounswe2018group9/wiki/Requirements-Specification)
+* [User Stories](https://github.com/bounswe/bounswe2018group9/wiki/User-Stories)
+* [User Personas & Scenarios](https://github.com/bounswe/bounswe2018group9/wiki/User-Personas-&-Scenarios)
+* [Mockups](https://github.com/bounswe/bounswe2018group9/wiki/Mockups)
+* [Acceptance Tests](https://github.com/bounswe/bounswe2018group9/wiki/Acceptance-Tests)
+
 #### Design
+
+* [Class Diagram](https://github.com/bounswe/bounswe2018group9/wiki/Class-Diagrams)
+* [Sequence Diagrams](https://github.com/bounswe/bounswe2018group9/wiki/Sequence-Diagrams)
 
 #### Implementation
 
 #### Products
 
+* [Twitter API](http://bounswegroup9api-env.2xbnu7imzw.eu-west-1.elasticbeanstalk.com)
+
 #### Team Documents
 
+* [Project Description](https://github.com/bounswe/bounswe2018group9/blob/master/CulturalActivitiesProjectDescription.pdf)
+* [Contribution Guide](https://github.com/bounswe/bounswe2018group9/wiki/Contribution-Guide)
+* [Meetings](https://github.com/bounswe/bounswe2018group9/wiki/Meetings)
+* [Status Reports](https://github.com/bounswe/bounswe2018group9/wiki/Status-Reports)
+
 #### Resources
+
+* [Learning & Tutorials](https://github.com/bounswe/bounswe2018group9/wiki/Learning-&-Tutorials)
+* [Authors](https://github.com/bounswe/bounswe2018group9/wiki/Authors)
 
 ## :page_with_curl: Project
 
