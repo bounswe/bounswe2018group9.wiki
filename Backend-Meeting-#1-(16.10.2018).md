@@ -37,7 +37,7 @@
 | **4.1.** | Nazmican | Research and coding about scripts for database usage | 23 October Tuesday 17:30 | 
 | **4.1.** | Özgür | Research on authentication tokens | 23 October Tuesday 17:30 |
 | **4.2.3.** | Yusuf | Sign In implementation | 23 October Tuesday 17:30 |
-| **4.2.3.** | Ümit | Event data model and controller | 23 October Tuesday 17:30 |
+| **4.2.3.** | Ümit | Event data model and controller initiation | 23 October Tuesday 17:30 |
 
 
 ## 5. Status
