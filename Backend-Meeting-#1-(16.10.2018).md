@@ -25,7 +25,7 @@
 * *3.1.* A document explaining the process of establishing database connection on local setup will be prepared.
 * *3.2.* The project structure is discussed and basic examplary code for the authentication router, user controller and user data model is written.
 * *3.3.* Everybody should have Studio 3T or equivalent software for easier interaction with the database.
-* *3.4.* Naming and scope of branches is discussed. A branch for each feature will be made with naming convention f-<feature name>.
+* *3.4.* Naming and scope of branches is discussed. A branch for each feature will be made with naming convention f- < feature name > .
 * *3.5.* Camel case will be used for variable and function naming
 * *3.5.* Tasks to be done for Sprint 1 are determined and distributed.
 
