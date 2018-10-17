@@ -22,7 +22,7 @@
 | 4.1. | Backend | JWT token generation | Monday 22 October |
 | 4.2. | Backend | Error handling | Friday 19 October |
 | 4.3. | Backend | User Validation | Friday 19 October |
-| 4.4. | Backend | Event creation, deletion and delivery | Sunday 21 October |
+| 4.4. | Backend | Event creation and delivery | Sunday 21 October |
 | 4.5. | Frontend | Local storage (JWT) | Monday 22 October |
 | 4.6. | Frontend | Ionic setup | Wednesday 17 October |
 | 4.7. | Frontend | Auth provider | Monday 22 October |
