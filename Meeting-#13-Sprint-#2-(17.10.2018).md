@@ -6,17 +6,33 @@
 
 ## 2. Agenda
 
-* *2.1.* Discussion of worklog usage for second semester
+* *2.1.* Backend/requirement/project plan status update
+* *2.2.* Backend and Frontend branches discussion
+* *2.3.* Discussion of backend deployment on heroku or AWS
+* *2.4.* Discussion of Sprint #2 tasks and user scenarios
 
 ## 3. Discussion
-
-* *3.1.* 
+* *3.1.* Branches called backend and frontend will be created. Developments willed be pushed there.
+* *3.2.* We decided to deploy the backend on heroku
 
 ## 4. Actions
 
 |    ID    | Who | What | Deadline | 
-| :------: | :-: | :--: | :------: | 
+| :------: | :-: | :--: | :------: |
+| 4.1. | Backend | JWT token generation ||
+| 4.2. | Backend | Error handling | |
+| 4.3. | Backend | User Validation | |
+| 4.4. | Backend | Event creation, deletion and delivery | |
+| 4.5. | Frontend | Local storage (JWT) ||
+| 4.6. | Frontend | Ionic setup ||
+| 4.7. | Frontend | Auth provider | |
+| 4.8. | Frontend | Data provider | |
+| 4.9. | Frontend | Intercept ||
 
+** Sprint 2: **
+* Authentication (Scenarios : 1, 2, 3)
+* Create Event (Scenario : 4)
+* Feed(Event list)
 
 ## 5. Status
 
