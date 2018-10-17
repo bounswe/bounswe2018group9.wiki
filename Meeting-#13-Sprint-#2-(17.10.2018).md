@@ -29,7 +29,7 @@
 | 4.8. | Frontend | Data provider | |
 | 4.9. | Frontend | Intercept ||
 
-** Sprint 2: **
+**Sprint 2:**
 * Authentication (Scenarios : 1, 2, 3)
 * Create Event (Scenario : 4)
 * Feed(Event list)
