@@ -19,15 +19,15 @@
 
 |    ID    | Who | What | Deadline | 
 | :------: | :-: | :--: | :------: |
-| 4.1. | Backend | JWT token generation ||
-| 4.2. | Backend | Error handling | |
-| 4.3. | Backend | User Validation | |
+| 4.1. | Backend | JWT token generation | Monday 22 October |
+| 4.2. | Backend | Error handling | Friday 26 October |
+| 4.3. | Backend | User Validation | Friday 26 October |
 | 4.4. | Backend | Event creation, deletion and delivery | |
-| 4.5. | Frontend | Local storage (JWT) ||
-| 4.6. | Frontend | Ionic setup ||
-| 4.7. | Frontend | Auth provider | |
+| 4.5. | Frontend | Local storage (JWT) | Monday 22 October |
+| 4.6. | Frontend | Ionic setup | Wednesday 17 October |
+| 4.7. | Frontend | Auth provider | Monday 22 October |
 | 4.8. | Frontend | Data provider | |
-| 4.9. | Frontend | Intercept ||
+| 4.9. | Frontend | Intercept | |
 
 **Sprint 2:**
 * Authentication (Scenarios : 1, 2, 3)
