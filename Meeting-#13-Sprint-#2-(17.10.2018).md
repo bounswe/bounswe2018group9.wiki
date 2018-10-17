@@ -4,10 +4,6 @@
 * Date: 17 October 2018
 * Time: 16:00 - 17:00
 
-### Attendees
-
-* 
-
 ## 2. Agenda
 
 * *2.1.* Discussion of worklog usage for second semester
