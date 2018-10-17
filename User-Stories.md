@@ -3,6 +3,7 @@
 * [1. Sign-up](https://github.com/bounswe/bounswe2018group9/wiki/User-Stories#1-sign-up)
 * [2. Sign-in](https://github.com/bounswe/bounswe2018group9/wiki/User-Stories#2-sign-in)
 * [3. Facebook Sign-in](https://github.com/bounswe/bounswe2018group9/wiki/User-Stories#3-facebook-sign-in)
+* [4. Event Creation](https://github.com/bounswe/bounswe2018group9/wiki/User-Stories#4-event-creation)
 
 ## Stories
 
@@ -40,3 +41,14 @@
 * **3.** System shall be able to retrieve **email, name, surname** information from the Facebook API.
 * **4.** System shall be able to save necessary Facebook API information for further sign-in requests.
 * **5.** System shall be able to utilize Facebook API to allow user to sign-in.
+
+#### 4. Event Creation
+
+> As a user, I want to create events so that I can share my enthusiasm about cultural activities.
+
+**Acceptance Criteria:**
+
+* **1.** User shall be able to create an event with a title and a text description.
+* **2.** User shall be able to view an event by accessing it with its unique identifier.
+* **3.** System shall be able to save an event information and assign unique identifier to each event.
+* **4.** System shall be able to serve an event information.
