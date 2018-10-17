@@ -48,7 +48,7 @@
 
 **Acceptance Criteria:**
 
-* **1.** User shall be able to create an event with a title and a text description.
+* **1.** User shall be able to create an event with a title, text description, performing artists, date and price.
 * **2.** User shall be able to view an event by accessing it with its unique identifier.
 * **3.** System shall be able to save an event information and assign unique identifier to each event.
 * **4.** System shall be able to serve an event information.
