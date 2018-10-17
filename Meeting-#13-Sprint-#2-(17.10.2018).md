@@ -26,8 +26,8 @@
 | 4.5. | Frontend | Local storage (JWT) | Monday 22 October |
 | 4.6. | Frontend | Ionic setup | Wednesday 17 October |
 | 4.7. | Frontend | Auth provider | Monday 22 October |
-| 4.8. | Frontend | Data provider | |
-| 4.9. | Frontend | Intercept | |
+| 4.8. | Frontend | Data provider | Wednesday 24 October |
+| 4.9. | Frontend | Intercept | Monday 22 October |
 
 **Sprint 2:**
 * Authentication (Scenarios : 1, 2, 3)
