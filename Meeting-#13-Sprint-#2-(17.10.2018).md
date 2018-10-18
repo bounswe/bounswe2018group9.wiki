@@ -4,6 +4,18 @@
 * Date: 17 October 2018
 * Time: 16:00 - 17:00
 
+### Attendees
+
+* Didem Öngü
+* Hamdi Özgür Akaoğlu
+* Nazmican Çalık
+* İlyas Demirkıran
+* Yusuf Kalaycı
+* Serkan Özel
+* Kemal Tulum
+* Galip Ümit Yolcu
+* Oğuz Kaan Yüksel
+
 ## 2. Agenda
 
 * *2.1.* Backend/requirement/project plan status update
