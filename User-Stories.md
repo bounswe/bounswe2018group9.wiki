@@ -4,6 +4,7 @@
 * [2. Sign-in](https://github.com/bounswe/bounswe2018group9/wiki/User-Stories#2-sign-in)
 * [3. Facebook Sign-in](https://github.com/bounswe/bounswe2018group9/wiki/User-Stories#3-facebook-sign-in)
 * [4. Event Creation](https://github.com/bounswe/bounswe2018group9/wiki/User-Stories#4-event-creation)
+* [5. Event Feed](https://github.com/bounswe/bounswe2018group9/wiki/User-Stories#5-event-feed)
 
 ## Stories
 
