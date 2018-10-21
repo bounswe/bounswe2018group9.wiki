@@ -31,7 +31,7 @@
 
 |    ID    | Who | What | Deadline |
 | :------: | :-: | :--: | :------: |
-| **4.1.** | **Everyone** | Setup development environment | 17 October 10:00 |
-| **4.2.** | Oğuz Kaan Yüksel | Revise `Project Plan` and `Requirements Analysis` | 17 October 10:00 |
-| **4.3.** | **Team Leaders** | Bootstrap project | 17 October 10:00 |
-
+| **4.1.** | **Everyone** | Setup development environment | Wednesday 17 October 10:00 |
+| **4.2.** | Oğuz Kaan Yüksel | Revise `Project Plan` and `Requirements Analysis` | Wednesday 17 October 10:00 |
+| **4.3.** | **Team Leaders** | Bootstrap project | Wednesday 17 October 10:00 |
+| **4.4.** | **Team Leaders** | `User Stories #1, #2, #3` | Wednesday 17 October 10:00 |
