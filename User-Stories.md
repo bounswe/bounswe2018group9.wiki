@@ -52,3 +52,12 @@
 * **2.** User shall be able to view an event by accessing it with its unique identifier.
 * **3.** System shall be able to save an event information and assign unique identifier to each event.
 * **4.** System shall be able to serve an event information.
+
+#### 5. Event Feed
+
+> As a user, I want to see events on the platform so that I can explore the contents provided in the platform.
+
+**Acceptance Criteria:**
+
+* **1.** User shall be able to view multiple events (only sees title, price, date) within the same page that can list further events as user request.
+* **2.** System shall be able to serve multiple event information with an indexing (i.e it can serve events within an arbitrary index range).
