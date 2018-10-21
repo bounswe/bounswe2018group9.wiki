@@ -2,6 +2,7 @@
 
 ## :hourglass: Timeline
 
+* **21.10.2018**, [Meeting #11](https://github.com/bounswe/bounswe2018group9/wiki/Meeting-%2311-Work-Breakdown-(08.10.2018)), [Meeting #12](https://github.com/bounswe/bounswe2018group9/wiki/Meeting-%2312-Sprint-%231-(10.10.2018)), [Meeting #13](https://github.com/bounswe/bounswe2018group9/wiki/Meeting-%2313-Sprint-%232-(17.10.2018)) are finalized.
 * **16.10.2018**, [Backend Meeting #1](https://github.com/bounswe/bounswe2018group9/wiki/Backend-Meeting-%231-(16.10.2018)) is now available.
 * **11.10.2018**, [Communication Plan](https://github.com/bounswe/bounswe2018group9/wiki/Communication-Plan) is updated. 
 * **11.10.2018**, You can access our `User Stories` [here](https://github.com/bounswe/bounswe2018group9/wiki/User-Stories).
