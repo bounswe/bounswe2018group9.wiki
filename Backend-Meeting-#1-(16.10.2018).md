@@ -39,14 +39,6 @@
 | **4.2.3.** | Yusuf | Sign In implementation | 23 October Tuesday 17:30 |
 | **4.2.3.** | Ümit | Event data model and controller initiation | 23 October Tuesday 17:30 |
 
+## 5. Resources
 
-## 5. Status
-
-|    ID    | Deadline | Finished on | Status | Workload |
-| :------: | :------: | :---------: | :----: | :------: |
-* **5.1.** Status 1
-* **5.2.** Status 2
-
-## 6. Resources
-
-* **6.1.** [Tabbed Postman for Google Chrome](https://chrome.google.com/webstore/detail/tabbed-postman-rest-clien/coohjcphdfgbiolnekdpbcijmhambjff?hl=en)
+* **5.1.** [Tabbed Postman for Google Chrome](https://chrome.google.com/webstore/detail/tabbed-postman-rest-clien/coohjcphdfgbiolnekdpbcijmhambjff?hl=en)
