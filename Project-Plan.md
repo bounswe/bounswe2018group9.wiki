@@ -160,7 +160,8 @@ Worklog holds the information such as _resource utilization and task workload_.
 
 * Recognize the tasks ahead and organize them into a trackable high-level plan.
 * Form sustainable and productive communication channels and habits.
-* Detect and organize the requirements that the software must comply. 
+* Detect and organize the requirements that the software must comply.
+* Setup local development environments for further implementation stages.
 
 **Deliverables:**
 * [Project Plan](https://github.com/bounswe/bounswe2018group9/wiki/Project-Plan)
