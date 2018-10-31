@@ -61,4 +61,19 @@ Our root repository holds both backend and frontend stack together. We have one 
 - [task-type]/[platform]/[name or desc of the task] __for example:__ feature/backend/auth
 - [feature|refactor|bug|test]/[backend|frontend|deployment]/[descriptive-name]
 
-## Evaluation of tools
+
+## Evaluation of Tools and Managing the Project
+### Tools
+We are using several tools for different areas of our development process from communication to code quality.
+* **Communication:** We try to use github issues as a platform to distribute the tasks. In order to make it efficient we use labels. Also, for urgent issues we use whatsapp.
+### Development (Frameworks/Stack)
+1) **Frontend**
+    *  Ionic: We use ionic for hybrid android and web application frontend. 
+2) **Backend**
+    * NodeJs: Nodejs is our server side strategy for this application. We use express framework for the backend. Express is very handy for api and basic server development.
+    * Mongo Db: We are using mongodb nosql database to hold our models and all kinds of data. After a discussion we decided that using a nosql database would be much better for horizontal scaling.
+    * Mongoose: Mongoose is the npm package that we use for database object relation model. Mongoose makes it easy for us to interact with the database collections. (Save,delete,find etc.)
+    * Passport Js: We use passport to handle the authentication, passport is a middleware npm package that can be used with different auth strategies (facebook, local, twitter etc), which makes the auth scalable.
+    * mLab: Mlab is a cloud database hosting service. We use it to speed up development and also it makes database easily maintainable.
+    * To be continued.
+
