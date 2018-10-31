@@ -5,6 +5,7 @@ The start phase of the project was challenging since it includes creating and or
 
 ## Status of Deliverables
 |Deliverable|Status|
+| ------ | ------ |
 |Authentication with JWT|Completed|
 |Create user and event models and APIs|Completed|
 |Sign In, Sign Up Pages|Completed|
