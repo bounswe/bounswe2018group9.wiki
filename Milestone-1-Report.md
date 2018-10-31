@@ -9,7 +9,7 @@
 | ------ | ------ |
 | Didem Öngü | - |
 | Kemal Tulum | - |
-| Oğuz Kaan Yüksel | - |
+| Oğuz Kaan Yüksel | Frontend Authentication & Data Services, Frontend-Backend integration, Frontend routing & feature modularization: Non-UI frontend base system |
 | İlyas Demirkıran | - |
 | Gökhan Tekel | - |
 | Özgür Akaoğlu | Event Data Model Delete Route, Authentication with JWT |
@@ -21,4 +21,3 @@
 ## Project Plan
 ## Code structe and Group Process
 ## Evaluation of tools
-
