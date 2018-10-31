@@ -33,6 +33,8 @@ The start phase of the project was challenging since it includes creating and or
 | Nazmican Çalık | Backend server initial structure, initial code with User Data model and route, JWT Authentication, Database Setup, mLab and Heroku Continuous Deployment |
 ## Requirements
 ## Design
+We have designed our application to behave as a full stack multi-platform application. Our application has 2 platforms: **Mobile application** and **Web Application**.
+They both share the same database on the backend side. One server for our application serves the database and necessary CRUD operations via api. We are using ionic framework for frontend and mobile application. Our backend serves the static files that ionic framework creates and also serves api endpoints under /api route. We used a nosql database (mongodb) fot the application. Also, we have created a continuous deployment using heroku services. We are planning to create CRUD operations for all data models and also create search and recommendation engines to make the platform more interactable.
 ## Project Plan
 ## Code structe and Group Process
 ## Evaluation of tools
