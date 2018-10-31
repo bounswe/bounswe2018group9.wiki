@@ -1,6 +1,8 @@
 # Milestone 1 Report
 
 ## Executive Summary
+The start phase of the project was challenging since it includes creating and organizing small teams,choosing technologies, training of the team members, installation and setup processes of necessary programs. It took a considerable time to begin working on the project in terms of implementation. The overhead due to initialization process causes creating less as a last product for the customer. Profile page, desktop web design and building Android app are obvious missing points in this milestone. However, we are able to show the basic logic of the platform.
+
 ## Status of Deliverables
 ## Evaluation of the status of Deliverables
 ## Summary of Coding Work Done
