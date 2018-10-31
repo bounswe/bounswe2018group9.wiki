@@ -50,9 +50,13 @@ They both share the same database on the backend side. One server for our applic
 We have two types of meetings: 
 - One for sprint meetings (Where all team meets)
 - The other is for sub-team meetings.(i.e. frontend meeting)
+
 Our root repository holds both backend and frontend stack together. We have one main branch for code development and production, which is master. Each task is solved/carried out under feature branches, and then they are deleted. For example: If authentication is a feature, the developer opens a new branch for the feature and works there. After completing the feature s/he opens a pull request and merges the feature to master if it is accepted.(Rebase strategy is used) We have an automated pr checker (codacy bot) for conventions and better pull requests.
+
 **User Stories and Tasks:** Each task corresponds to a user story. At the sprint meetings we decide about the main tasks and user stories. After that user stories are created as issues on the github. Then assigned to backend or frontend team leaders. After that team leaders decide about the technical specific tasks and assigns them to team members. This is the main workflow that we follow.
+
 **Folder Structure and Deployment:** Backend and frontend teams works under their corresponding folders, which are seperated under the repository. In the main project root. We have another package.json which is the entry point for our node environment. When there is a push to master (a successfull pull request), heroku installs the dependencies recursively in both backend and frontend folders. After getting the dependencies, it builds the frontend and starts up the backend server which serves the static frontend and api routes.
+
 **Branch Naming Convention:** We use the following format for branch naming: 
 - [task-type]/[platform]/[name or desc of the task] __for example:__ feature/backend/auth
 - [feature|refactor|bug|test]/[backend|frontend|deployment]/[descriptive-name]
