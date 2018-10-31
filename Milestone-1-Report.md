@@ -4,6 +4,18 @@
 The start phase of the project was challenging since it includes creating and organizing small teams,choosing technologies, training of the team members, installation and setup processes of necessary programs. It took a considerable time to begin working on the project in terms of implementation. The overhead due to initialization process causes creating less as a last product for the customer. Profile page, desktop web design and building Android app are obvious missing points in this milestone. However, we are able to show the basic logic of the platform.
 
 ## Status of Deliverables
+|Deliverable|Status|
+|Authentication with JWT|Completed|
+|Create user and event models and APIs|Completed|
+|Sign In, Sign Up Pages|Completed|
+|Feed page|Completed|
+|Event Detail & Creation Page|Completed|
+|User Profile Page|Not Complete|
+|Desktop Web Design|Not Complete|
+|Building Android App|Not Complete|
+|NodeJS Architecture Design and Setup|Completed|
+|Ionic Architecture Design and Setup|Completed|
+|Deployment|Completed|
 ## Evaluation of the status of Deliverables
 ## Summary of Coding Work Done
 
