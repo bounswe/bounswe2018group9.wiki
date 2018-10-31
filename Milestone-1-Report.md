@@ -19,7 +19,8 @@ The start phase of the project was challenging since it includes creating and or
 |Deployment|Completed|
 ## Evaluation of the status of Deliverables
 
-## Summary of Coding Work Done### Backend Structure
+## Summary of Coding Work Done
+### Backend Structure
 In backend, we desire to have a concise as well as flexible architecture enabling creating models for abstraction of data and dividing the code into modules via controllers. The current architecture is, for now, sufficient for creating our event share platform, Actopus. Moreover, all the backend deliverables are successfully completed in this milestone. For the next milestones, the
 ### Frontend Structure
 
