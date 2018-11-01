@@ -14,3 +14,7 @@ Faced with a long summer break ahead, Actopus team decided to check out the stat
 
 The following report is not yet available on wiki:
 * [System Design](https://github.com/bounswe/bounswe2018group9/wiki/Status-Report-%231-System-Design)
+
+### Customer Report #1 - 01.11.2018
+
+_You can access report [here](https://github.com/bounswe/bounswe2018group9/wiki/Customer-Milestone-Report-%231)._
