@@ -17,10 +17,14 @@ The start phase of the project was challenging since it includes creating and or
 |NodeJS Architecture Design and Setup|Completed|
 |Ionic Architecture Design and Setup|Completed|
 |Deployment|Completed|
+
 ## Evaluation of the status of Deliverables
-### Backend Structure
-In backend, we desire to have a concise as well as flexible architecture enabling creating models for abstraction of data and dividing the code into modules via controllers. The current architecture is, for now, sufficient for creating our event share platform, Actopus. Moreover, all the backend deliverables are successfully completed in this milestone. For the next milestones, the
-### Frontend Structure
+
+#### Backend Structure
+In backend, we desire to have a concise as well as flexible architecture enabling creating models for abstraction of data and dividing the code into modules via controllers. The current architecture is, for now, sufficient for creating our event share platform, Actopus. Moreover, all the backend deliverables are successfully completed in this milestone. For the next milestones, the prepared structure will help us to extend the code.
+
+#### Frontend Structure
+In frontend, we designed a very comprehensive architecture in terms of performance issues that will arise in the near future, being scalable and modularity. 
 
 ### User Experience
 
