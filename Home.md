@@ -1,3 +1,4 @@
+**Checkout **Actopus Alpha** [here](https://boun-actopus.herokuapp.com).
 **Click [here](https://github.com/bounswe/bounswe2018group9/wiki#link-index) to skip timeline.**
 
 ## :hourglass: Timeline
@@ -33,11 +34,10 @@
 * [Class Diagram](https://github.com/bounswe/bounswe2018group9/wiki/Class-Diagrams)
 * [Sequence Diagrams](https://github.com/bounswe/bounswe2018group9/wiki/Sequence-Diagrams)
 
-#### Implementation
-
 #### Products
 
 * [Twitter API](http://bounswegroup9api-env.2xbnu7imzw.eu-west-1.elasticbeanstalk.com)
+* [Actopus Alpha](https://boun-actopus.herokuapp.com)
 
 #### Team Documents
 
