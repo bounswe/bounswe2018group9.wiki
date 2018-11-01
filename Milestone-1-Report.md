@@ -46,11 +46,10 @@ In frontend, we designed a very comprehensive architecture in terms of performan
 | Nazmican Çalık | Backend server initial structure, initial code with User Data model and route, JWT Authentication, Database Setup, mLab and Heroku Continuous Deployment |
 | Serkan Özel | Event detail page and event create page: Initial event creation and posting code, event retrieval from backend and showing part, some part of JWT authentication control in other pages like feed and event detail|
 ## Requirements
-# **Project Requirements**
 
-## 1. Functional Requirements
+### 1. Functional Requirements
 
-### 1.1. User Requirements
+#### 1.1. User Requirements
 
 <ul>
 <details>
@@ -350,7 +349,7 @@ other.
 </details>
 </ul>
 
-## 2. Nonfunctional Requirements
+### 2. Nonfunctional Requirements
 
 <ul>
 <details>
