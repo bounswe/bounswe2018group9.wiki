@@ -42,8 +42,9 @@ In frontend, we designed a very comprehensive architecture in terms of performan
 | Gökhan Tekel | - |
 | Özgür Akaoğlu | Event Data Model Delete Route, Authentication with JWT |
 | Ümit Yolcu | Event Data Model Route / Controller Creation |
-| Yusuf Kalaycı | User Model Signin Route / Sesion Control |
+| Yusuf Kalaycı | User Model Signin Route / Session Control |
 | Nazmican Çalık | Backend server initial structure, initial code with User Data model and route, JWT Authentication, Database Setup, mLab and Heroku Continuous Deployment |
+| Serkan Özel | Event detail page and event create page: Initial event creation and posting code, event retrieval from backend and showing part, some part of JWT authentication control in other pages like feed and event detail|
 ## Requirements
 ## Design
 We have designed our application to behave as a full stack multi-platform application. Our application has 2 platforms: **Mobile application** and **Web Application**.
