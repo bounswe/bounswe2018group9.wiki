@@ -1,7 +1,9 @@
 **Date: 01.11.2018**
 
 ## Executive Summary
-The start phase of the project was challenging since it includes creating and organizing small teams,choosing technologies, training of the team members, installation and setup processes of necessary programs. It took a considerable time to begin working on the project in terms of implementation. The overhead due to initialization process causes creating less as a last product for the customer. Profile page, desktop web design and building Android app are obvious missing points in this milestone. However, we are able to show the basic logic of the platform.
+The start phase of the project was challenging since it includes creating and organizing small teams,choosing technologies, training of the team members, installation and setup processes of necessary programs. It took a considerable time to begin working on the project in terms of implementation. The overhead due to initialization process causes creating less as a last product for the customer. Profile page, desktop web design and building Android app are obvious missing points in this milestone. However, we are able to show the basic logic of the platform. We also initially planned to develop comments in this milestone but we couldn't make it in time.
+
+We are planning to continue by profile page, comments, multimedia usage etc.
 
 ## Status of Deliverables
 |Deliverable|Status|
@@ -14,6 +16,7 @@ The start phase of the project was challenging since it includes creating and or
 |User Profile Page|Not Complete|
 |Desktop Web Design|Not Complete|
 |Building Android App|Not Complete|
+|Comments|Not Complete|
 |NodeJS Architecture Design and Setup|Completed|
 |Ionic Architecture Design and Setup|Completed|
 |Deployment|Completed|
@@ -28,7 +31,7 @@ In frontend, we designed a very comprehensive architecture in terms of performan
 
 ### User Experience
 
-### Ionic Cordava Build
+### Ionic Cordova Build
 
 ## Summary of Coding Work Done
 
