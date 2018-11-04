@@ -2,7 +2,7 @@ When working with a team on a `Git` managed project, it’s important to make su
 
 
 ### Feature Branch Model
-* Create branch for any feature, fix, issue with meaningful names.
+* Create branch for any feature, fix, issue. Remember to follow `<type>/<platform>/<scope>` naming convention.
 * Try to preserve good quality of history for even the smallest branches.
 * Use pull requests to submit final changes.
 
