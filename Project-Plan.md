@@ -16,7 +16,9 @@ Worklog holds the information such as _resource utilization and task workload_.
 
 * [Milestone #11 Project Setup](https://github.com/bounswe/bounswe2018group9/wiki/project-plan#milestone-11-project-setup)
 * [Milestone #12 MVP](https://github.com/bounswe/bounswe2018group9/wiki/project-plan#milestone-12-mvp)
-* [Milestone #13]
+* [Milestone #13 Core](https://github.com/bounswe/bounswe2018group9/wiki/project-plan#milestone-13-core)
+* [Milestone #14 Full](https://github.com/bounswe/bounswe2018group9/wiki/project-plan#milestone-14-full)
+* [Milestone #15 Production Ready](https://github.com/bounswe/bounswe2018group9/wiki/project-plan#milestone-15-production-ready)
 
 #### Feb 2018 - May 2018 (First Semester)
 
@@ -177,3 +179,9 @@ Worklog holds the information such as _resource utilization and task workload_.
 
 **Deliverables:**
 * [Deployment](https://boun-actopus.herokuapp.com)
+
+### Milestone #13 Core
+
+### Milestone #14 Full
+
+### Milestone #15 Production-Ready
