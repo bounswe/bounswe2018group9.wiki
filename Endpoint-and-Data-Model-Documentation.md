@@ -1,7 +1,7 @@
 This document explains the current situation regarding our data models and endpoints. The document will be updated with changes over time.
 
 <details>
-<summary><strong>1. Data Models</strong></summary>
+<summary><h3><strong>1. Data Models</strong></h3></summary>
 
 ## 1.1. User
 ### 1.1.1. Fields
