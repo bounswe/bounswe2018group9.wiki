@@ -125,14 +125,14 @@ This sections lists the names of the endpoints and their inputs
 * lastName
 * password
 
-##2.1.2. POST /api/auth/signin
+## 2.1.2. POST /api/auth/signin
 ### 2.1.2.1. URL inputs:
 * None
 ### 2.1.2.2. Body inputs:
 * email
 * password
 
-##2.1.3. GET /api/auth/signout
+## 2.1.3. GET /api/auth/signout
 ### 2.1.3.1. URL inputs:
 * None
 ### 2.1.3.2. Body inputs:
@@ -140,7 +140,7 @@ This sections lists the names of the endpoints and their inputs
 
 # 2.2. /api/users
 
-##2.2.1. GET /api/users/:id (THIS IS NOT YET MERGED WITH MASTER!)
+## 2.2.1. GET /api/users/:id (THIS IS NOT YET MERGED WITH MASTER!)
 ### 2.2.1.1. URL inputs:
 * id
 ### 2.2.1.2. Body inputs:
@@ -148,10 +148,10 @@ This sections lists the names of the endpoints and their inputs
 
 # 2.3. /api/events
 
-##2.3.1. POST /api/events
-###2.3.2.1. URL inputs:
+## 2.3.1. POST /api/events
+### 2.3.2.1. URL inputs:
 * None
-###2.3.2.2. Body inputs:
+### 2.3.2.2. Body inputs:
 * name
 * price
 * owner
@@ -159,28 +159,28 @@ This sections lists the names of the endpoints and their inputs
 * description
 * date
 
-##2.3.2. GET /api/events
+## 2.3.2. GET /api/events
 ### 2.3.2.1. URL inputs:
 * None
 ### 2.3.2.2. Body inputs:
 * None
 
-##2.3.3. GET /api/events/getEventbyOwner/:id
+## 2.3.3. GET /api/events/getEventbyOwner/:id
 ### 2.3.3.1. URL inputs:
 * id
 ### 2.3.3.2. Body inputs:
 * None
 
-##2.3.4. GET /api/events/:id
+## 2.3.4. GET /api/events/:id
 ### 2.3.4.1. URL inputs:
 * id
 ### 2.3.4.2. Body inputs:
 * None
 
-##2.3.5. PUT /api/events/:id
-###2.3.5.1. URL inputs:
+## 2.3.5. PUT /api/events/:id
+### 2.3.5.1. URL inputs:
 * id
-###2.3.5.2. Body inputs:
+### 2.3.5.2. Body inputs:
 * name
 * price
 * description
@@ -189,8 +189,8 @@ This sections lists the names of the endpoints and their inputs
 * blokedUsers
 
 ##2.3.6. DELETE /api/events/:id (THIS IS NOT YET MERGED WITH MASTER!)
-###2.3.6.1 URL inputs:
+### 2.3.6.1 URL inputs:
 * id
-###2.3.6.2. Body inputs:
+### 2.3.6.2. Body inputs:
 * None
 </details>
