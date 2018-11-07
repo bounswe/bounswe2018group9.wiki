@@ -4,27 +4,107 @@ This document explains the current situation regarding our data models and endpo
 
 ## 1.1. User
 ### 1.1.1. Fields
-**1.1.1.1** E-mail:
+**1.1.1.1** E-mail
 * **Name :** email
 * **Type :** String
 * **Required :** True
 * **Unique :** True
 
-**1.1.1.2.** First name:
+**1.1.1.2.** First name
 * **Name :** firstName
 * **Type :** String
 * **Required :** True
 * **Unique :** False
 
-**1.1.1.3.** Last name:
+**1.1.1.3.** Last name
 * **Name :** lastName
 * **Type :** String
 * **Required :** True
 * **Unique :** False
 
-**1.1.1.4.** Password:
+**1.1.1.4.** Password
 * **Name :** password
 * **Type :** String
 * **Required :** True
 * **Unique :** False
     *Comments:*_Password is hashed before saving or comparing_
+
+### 1.1.2. CRUD Endpoints
+* **1.1.2.1.** Create : _POST /api/auth/signup_
+* **1.1.2.2.** Read : _GET /api/users/:id_ **(THIS IS NOT YET MERGED TO MASTER!)**
+* **1.1.2.3.** Update : Not implemented
+* **1.1.2.4.** Delete : Not implemented
+
+## 1.2. Event
+### 1.2.1. Fields
+**1.2.1.1** Name
+* **Name :** name
+* **Type :** String
+* **Required :** True
+* **Unique :** False
+
+**1.2.1.2.** Price
+* **Name :** price
+* **Type :** Number
+* **Required :** True
+* **Unique :** False
+
+**1.2.1.3.** Description
+* **Name :** description
+* **Type :** String
+* **Required :** True
+* **Unique :** False
+
+**1.2.1.4.** Date
+* **Name :** date
+* **Type :** MongoDB date
+* **Required :** True
+* **Unique :** False
+
+**1.2.1.5.** Owner
+* **Name :** owner
+* **Type :** String(Mongo object ID)
+* **Required :** True
+* **Unique :** False
+
+**1.2.1.6.** Artists
+* **Name :** artists
+* **Type :** Array of strings
+* **Required :** False
+* **Unique :** False
+
+**1.2.1.7.** Users that will attend
+* **Name :** willAttendUser
+* **Type :** Array of Mongo object IDs
+* **Required :** False
+* **Unique :** False
+
+**1.2.1.8.** Users that may attend
+* **Name :** maybeAttendUser
+* **Type :** Array of Mongo object IDs
+* **Required :** False
+* **Unique :** False
+
+**1.2.1.9.** Users that will/did not attend
+* **Name :** notAttendUser
+* **Type :** Array of Mongo object IDs
+* **Required :** False
+* **Unique :** False
+
+**1.2.1.10.** Users that did attend
+* **Name :** attendedUser
+* **Type :** Array of Mongo object IDs
+* **Required :** False
+* **Unique :** False
+
+**1.2.1.11.** Blocked users
+* **Name :** blockedUsers
+* **Type :** Array of Mongo object IDs
+* **Required :** False
+* **Unique :** False
+
+### 1.2.2. CRUD Endpoints
+* **1.2.2.1.** Create : _POST /api/events_
+* **1.2.2.2.** Read : _GET /api/events/:id_ or _GET /api/events/getEventbyOwner/:id_
+* **1.2.2.3.** Update : _GET /api/events/:id_
+* **1.2.2.4.** Delete : _DELETE /api/events/:id_ **(THIS IS NOT YET MERGED TO MASTER!)**
