@@ -188,7 +188,7 @@ This sections lists the names of the endpoints and their inputs
 * artists
 * blokedUsers
 
-##2.3.6. DELETE /api/events/:id (THIS IS NOT YET MERGED WITH MASTER!)
+## 2.3.6. DELETE /api/events/:id (THIS IS NOT YET MERGED WITH MASTER!)
 ### 2.3.6.1 URL inputs:
 * id
 ### 2.3.6.2. Body inputs:
