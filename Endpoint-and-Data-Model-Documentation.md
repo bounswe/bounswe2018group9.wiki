@@ -1,6 +1,7 @@
 This document explains the current situation regarding our data models and endpoints. The document will be updated with changes over time.
 
-# **1. Data Models**
+<details>
+<summary># **1. Data Models**</summary>
 
 ## 1.1. User
 ### 1.1.1. Fields
@@ -108,3 +109,4 @@ This document explains the current situation regarding our data models and endpo
 * **1.2.2.2.** Read : _GET /api/events/:id_ or _GET /api/events/getEventbyOwner/:id_
 * **1.2.2.3.** Update : _GET /api/events/:id_
 * **1.2.2.4.** Delete : _DELETE /api/events/:id_ **(THIS IS NOT YET MERGED TO MASTER!)**
+</details>
