@@ -47,5 +47,5 @@
 | **4.12.** | Mobile version initialisation | Kemal Tulum | - |
 | **4.13.1.** | Searching | Serkan Özel | - |
 | **4.13.2.** | Searching | Nazmican Çalık, Yusuf Kalaycı | - |
-| **4.14.1.** | Recommendation - Feed Page | Oğuz Kaan Yüksel |
-| **4.14.2.** | Recommendation - Feed Page | Nazmican Çalık, Galip Ümit Yolcu |
+| **4.14.1.** | Recommendation - Feed Page | Oğuz Kaan Yüksel | - |
+| **4.14.2.** | Recommendation - Feed Page | Nazmican Çalık, Galip Ümit Yolcu | - |
