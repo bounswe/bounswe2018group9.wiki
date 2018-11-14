@@ -23,17 +23,29 @@
 
 |    ID    | Who | What | Deadline |
 | :------: | :-: | :--: | :------: |
-| **4.1.** | Multimedia usage | Kemal Tulum - Galip Ümit Yolcu | - |
-| **4.2.** | Event location | Kemal Tulum - Yusuf Kalaycı | - |
-| **4.3.** | Comments | Oğuz Kaan Yüksel - Nazmican Çalık | - |
-| **4.4.** | Vote | Oğuz Kaan Yüksel - Nazmican Çalık | - |
-| **4.5.** | Attendance | Oğuz Kaan Yüksel - Nazmican Çalık | - |
-| **4.6.** | User interests | Serkan Özel - Gökhan Tekel | - |
-| **4.7.** | User follow | Serkan Özel, Oğuz Kaan Yüksel - Özgür Akaoğlu | - |
-| **4.8.** | Profile Page | Serkan Özel - Özgür Akaoğlu | - |
-| **4.9.** | Text annotaiton | Kemal Tulum - Nazmican Çalık | - |
+| **4.1.1.** | Multimedia usage | Kemal Tulum | - |
+| **4.1.2.** | Multimedia usage | Galip Ümit Yolcu | - |
+| **4.2.1.** | Event location | Yusuf Kalaycı | - |
+| **4.2.2.** | Event location | Kemal Tulum | - |
+| **4.3.1.** | Comments | Oğuz Kaan Yüksel | - |
+| **4.3.2.** | Comments | Nazmican Çalık | - |
+| **4.4.1.** | Vote | Oğuz Kaan Yüksel | - |
+| **4.4.2.** | Vote | Nazmican Çalık | - |
+| **4.5.1.** | Attendance | Oğuz Kaan Yüksel | - |
+| **4.5.2.** | Attendance | Nazmican Çalık | - |
+| **4.6.1.** | User interests | Serkan Özel | - |
+| **4.6.2.** | User interests | Gökhan Tekel | - |
+| **4.7.1.** | User follow | Serkan Özel, Oğuz Kaan Yüksel | - |
+| **4.7.2.** | User follow | Özgür Akaoğlu | - |
+| **4.8.1.** | Profile Page | Serkan Özel | - |
+| **4.8.2.** | Profile Page | Özgür Akaoğlu | - |
+| **4.9.1.** | Text annotation | Kemal Tulum | - |
+| **4.9.2.** | Text annotation | Nazmican Çalık | - |
 | **4.10.** | Presentation preparation | Kemal Tulum, Didem Öngü, Oğuz Kaan Yüksel | - |
-| **4.11.** | Amazon Deployment | Didem Öngü - Galip Ümit Yolcu | - |
+| **4.11.1.** | Amazon Deployment | Didem Öngü | - |
+| **4.11.2.** | Amazon Deployment | Galip Ümit Yolcu | - |
 | **4.12.** | Mobile version initialisation | Kemal Tulum | - |
-| **4.13.** | Searching | Serkan Özel - Nazmican Çalık, Yusuf Kalaycı | - |
-| **4.14.** | Recommendation - Feed Page | Oğuz Kaan Yüksel - Nazmican Çalık, Galip Ümit Yolcu |
+| **4.13.1.** | Searching | Serkan Özel | - |
+| **4.13.2.** | Searching | Nazmican Çalık, Yusuf Kalaycı | - |
+| **4.14.1.** | Recommendation - Feed Page | Oğuz Kaan Yüksel |
+| **4.14.2.** | Recommendation - Feed Page | Nazmican Çalık, Galip Ümit Yolcu |
