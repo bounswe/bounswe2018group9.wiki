@@ -21,7 +21,7 @@
 
 ## 4. Actions
 
-|    ID    | Who | What | Deadline |
+|    ID    | What | Who | Deadline |
 | :------: | :-: | :--: | :------: |
 | **4.1.1.** | Multimedia usage | Kemal Tulum | - |
 | **4.1.2.** | Multimedia usage | Galip Ümit Yolcu | - |
