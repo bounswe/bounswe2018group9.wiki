@@ -11,24 +11,37 @@ This document explains the current situation regarding our data models and endpo
 * **Required :** True
 * **Unique :** True
 
-**1.1.1.2.** First name
-* **Name :** firstName
+**1.1.1.2.** Name
+* **Name :** name
 * **Type :** String
 * **Required :** True
 * **Unique :** False
 
-**1.1.1.3.** Last name
-* **Name :** lastName
-* **Type :** String
-* **Required :** True
-* **Unique :** False
-
-**1.1.1.4.** Password
+**1.1.1.3.** Password
 * **Name :** password
 * **Type :** String
 * **Required :** True
 * **Unique :** False
     *Comments:*_Password is hashed before saving or comparing_
+
+**1.1.1.4.** BirthDate
+* **Name :** birth
+* **Type :** Date
+* **Required :** False
+* **Unique :** False
+
+**1.1.1.5.** Nationality
+* **Name :** nationality
+* **Type :** String
+* **Required :** False
+* **Unique :** False
+
+**1.1.1.4.** Location\City
+* **Name :** city
+* **Type :** String
+* **Required :** False
+* **Unique :** False
+
 
 ### 1.1.2. CRUD Endpoints
 * **1.1.2.1.** Create : _POST /api/auth/signup_
