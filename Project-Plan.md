@@ -158,7 +158,7 @@ Worklog holds the information such as _resource utilization and task workload_.
 **Deliverables:** _(restate)_
 
 ### Milestone #11 Project Setup
-**Timeline: 17.05.2018**
+**Timeline: 17.10.2018**
 
 * Recognize the tasks ahead and organize them into a trackable high-level plan.
 * Form sustainable and productive communication channels and habits.
@@ -171,6 +171,7 @@ Worklog holds the information such as _resource utilization and task workload_.
 * [Requirements Specification](https://github.com/bounswe/bounswe2018group9/wiki/Requirements-Specification)
 
 ### Milestone #12 MVP
+**Timeline: 31.10.2018**
 
 * Have an integrated (frontend - backend) application that is online.
 * Provide basic user authentication functionalities such as sign-in & sign-out.
@@ -181,7 +182,24 @@ Worklog holds the information such as _resource utilization and task workload_.
 * [Deployment](https://boun-actopus.herokuapp.com)
 
 ### Milestone #13 Core
+**Timeline: 21.11.2018**
+
+* Provide voting functionality on users, events, comments.
+* Provide attendance functionality on events, comments.
+* Provide complete event create functionalities (location, image).
+* Provide complete comment create functionalities (image).
+* Provide feed functionality to the user.
+* Provide basic string search functionality on events.
 
 ### Milestone #14 Full
+**Timeline: 05.12.2018**
+
+* Provide messaging functionality between users.
+* Provide search (all-types of search) functionality on users and events.
+* Provide annotation functionality on events.
 
 ### Milestone #15 Production-Ready
+**Timeline: 26.12.2018**
+
+* Provide notification mechanism for users.
+* Validate and test all features.
