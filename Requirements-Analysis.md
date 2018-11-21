@@ -14,7 +14,7 @@ Checkout [Requirements Analysis Grooming](https://github.com/bounswe/bounswe2018
 
 * **Attendee**: Number of users that have marked the event as "will attend".
 
-* **Attendence information**: Information of a user about attendence to an event. It can be "will attend", "may attend", "won't attend", "attended" or "didn't attend".
+* **Attendance information**: Information of a user about attendence to an event. It can be "will attend", "may attend", "won't attend", "attended" or "didn't attend".
 
 * **Application**: The whole project as seen by guests,  members and users.
 
@@ -126,14 +126,23 @@ Checkout [Requirements Analysis Grooming](https://github.com/bounswe/bounswe2018
 * **1.1.3.1. Personal**
   * **1.1.3.1.1.** Users shall have a profile page which includes their information. (name, surname, date of birth, nationality)
   * **1.1.3.1.2.** Users shall be able edit their activity preferences.
-  * **1.1.3.1.3.** Users shall have the choice between showing the activities they will attend or that they have attended in their profile page.
+  * **1.1.3.1.3.** Users shall be able to show or don't show the activities they will attend.
+  * **1.1.3.1.4.** Users shall be able to show or don't show the activities they attended.
 
 * **1.1.3.2. Settings**
   * **1.1.3.2.1.** Users should be able to select whether they want to take notification or not.
   * **1.1.3.2.2.** Users should be able to configure their privacy settings. 
 
 * **1.1.3.3. Timeline**
-  * **1.1.3.3.1.** Users shall be able to create events by providing necessary inputs(date,description,type,tag etc).
+  * **1.1.3.3.1.** Users shall be able to create events by providing necessary inputs:
+    * **1.1.3.3.1.1** Title explaining event shortly (required)
+    * **1.1.3.3.1.2** Description explaining event longer (optional)
+    * **1.1.3.3.1.3** Owner
+    * **1.1.3.3.1.4** Date
+    * **1.1.3.3.1.5** Price and currency
+    * **1.1.3.3.1.6** Media: image or video
+    * **1.1.3.3.1.7** Location base on google map api
+    * **1.1.3.3.1.8** Tags
   * **1.1.3.3.2.** Users shall be able to see past events that they attended.
   * **1.1.3.3.3.** Users shall be able to post comments on events which they attended.
   * **1.1.3.3.4.** Users shall be able to share particular events.
@@ -174,7 +183,28 @@ other.
 * **1.1.6.2. Tagging**
   * **1.1.6.2.1.** Users shall be able to attach a tag to the posts they created.
     * **1.1.6.2.1.1.** Some predetermined tags shall be provided by the system.
-        * **1.1.6.2.1.1.1** The predetermined tags are art, technology, culture, music, sport and speech.
+        * **1.1.6.2.1.1.1** The predetermined tags:
+            - Movie
+            - Music
+            - Jazz
+            - Biennial
+            - Theater
+            - Exhibition
+            - Modern Art
+            - Art Movie
+            - Photography
+            - Travel
+            - Festival
+            - Museum
+            - Workshop
+            - Ballet
+            - Dance
+            - Classical Music
+            - Opera
+            - Blues
+            - Turkish Folk Music
+            - Concert
+
     * **1.1.6.2.1.2.** Users shall be able to create their own tag if they prefer.
     
   
@@ -208,7 +238,7 @@ other.
 <summary> <strong>1.1.7. Searching</strong> </summary>
 <br>
 
-* **1.1.7.1.** Users shall be able to search with _Semantic_, _Content_ and _Location_ options.
+* **1.1.7.1.** Users shall be able to search with _Semantic_, _Content_, _Time_ and _Location_ options.
 * **1.1.7.2.** User should be able to filter the events in a city or district.
 * **1.1.7.3.** Users should be able to search for other users.
 
@@ -218,8 +248,9 @@ other.
 <summary> <strong>1.1.8. Verification</strong> </summary>
 <br>
 
-* **1.1.8.1.** Famous people,groups or cooperations(teams,communities etc.) should be able to verify their accounts.
-
+* **1.1.8.1.** Well known users that organizes a cultural activity should be able to verify their accounts.
+* **1.1.8.2** Cultural foundations should be able to verify their accounts.
+* **1.1.8.3** Verification shall be done to avoid fake accounts.
 </details>
 <br>
 <details>
@@ -236,14 +267,14 @@ other.
 
 * **1.1.10.1.** The system should provide an admin panel for admins with privileged rights
   * **1.1.10.1.1** An admin should be able to delete or edit events.
-      * **1.1.10.1.1.1** An event should be deleted when it contains illegal contents in 1.1.10.1.2.2.
-      * **1.1.10.1.1.2** An event should be deleted when it is not an actual event but used for another purpose like advertisement.
+      * **1.1.10.1.1.1** An event should be deleted by admins when it is not an actual event but used for another purpose like advertisement.
+      * **1.1.10.1.1.2** An event should be deleted by admins when it contains illegal contents in 1.1.10.1.2.1.
       * **1.1.10.1.1.3** An event should be blocked for a day when it contains illegal contents in 1.1.10.1.2.2. This is for user to change the content without removing the event.
   * **1.1.10.1.2** An admin should be able to block a user from logging a specific amount time.
       * **1.1.10.1.2.1** A member user should be blocked for a day when he or she spams messages and disturbs other users.
       * **1.1.10.1.2.2** A member user should be blocked for an appropriate time based on what he or she has done when he or she sends illegal contents like pornography, criminal activities.
   * **1.1.10.1.3** An admin should be able to view emails came from users. 
-       * **1.1.10.1.4** An admin should be able to respond the emails. The admin shall respond in 2 days.
+       * **1.1.10.1.4** An admin should be able to respond the emails. The admin shall respond in 7 days.
   * **1.1.10.1.4** Admins should be able to verify celebrities and well known users.
 
 </details>
@@ -280,8 +311,9 @@ other.
 
 * **1.2.3.1.** The system shall provide a way for the user to see "Trending" events.
 * **1.2.3.2.** The ranking procedure shall be calculated according to number of attendees, votes of an event, number of views of an event, and remaining time to an event.
-* **1.2.3.3.** The user should be able to filter the process. That is, the user should be able to see the top events ranked according to any non-empty subset of the parameters stated in 
-
+* **1.2.3.3.** The user should be able to control ranking process:
+    - by selecting any single one of the criteria stated **1.2.3.2**
+    - by not selecting one criterion, in this case overall ranking is done including all criteria in **1.2.3.2**
 </details>
 <br>
 <details>
@@ -301,7 +333,7 @@ other.
 * **1.2.5.3** System shall test the annotations to assure validity.
 * **1.2.5.4** System shall allow text formatted annotation.
 * **1.2.5.5** System shall allow image and a description message formatted annotation.
-* **1.2.5.6** System shall geographical references using Google Map API.
+* **1.2.5.6** System shall support geographical references using Google Map API.
 * **1.2.5.7** System shall  allow links to other web pages.
 
 </details>
@@ -318,6 +350,7 @@ other.
     * **1.2.6.3.3** It can be "won’t attend".
 * **1.2.6.4** System shall store attendance information for already passed events.
     * **1.2.6.4.1** It can be "attended".
+    * **1.2.6.4.2** It can be "did not attend".
 
 </details>
 <br>
@@ -345,8 +378,6 @@ other.
     * **1.2.8.3.3** System should show number of followers of a user while searching.
 * **1.2.8.4** Events
     * **1.2.8.4.1** System shall sort searching results according to like numbers of the events.
-* **1.2.8.5** Comments
-    * **1.2.8.5.1** System should hide comments which are disliked by more than 10 users.
 
 </details>
 <br>
@@ -370,7 +401,10 @@ other.
 
 * **1.2.10.1** A confirmation e-mail shall be send by system to complete the sign up.
 * **1.2.10.2** System shall provide remember me option for username and password.
-* **1.2.10.3** System hides users' information to other users if privacy activated.
+* **1.2.10.3** System hides users' information to other users if privacy activated:
+    * **1.2.10.3.1** If user does not allow his posts cannot be seen by any user, it can be seen by only friends of the user.
+    * **1.2.10.3.2** User should be able to choose to hide his personal information to hide from any user, only show to friends.
+    * **1.2.10.3.3** Other than name can be hided.
 
 </details>
 <br>
@@ -410,7 +444,6 @@ other.
 * **2.2.2.** The system should have a mean time to failure of at least 1 year.
 * **2.2.3.** The system shall achieve 99.5% uptime.
 * **2.2.4.** Starting of the maintenance hours, the system shall notify present users about the expected termination time of maintenance.
-* **2.2.5.** The system should be available to existing Facebook users.
 
 </details>
 <br>
