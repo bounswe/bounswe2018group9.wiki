@@ -48,6 +48,19 @@ This document explains the current situation regarding our data models and endpo
 * **Required :** False
 * **Unique :** False
 
+**1.1.1.6.** Following
+* **Name :** following
+* **Type :** Array of Mongo Object IDs
+* **Required :** False
+* **Unique :** False
+* **Default :** []
+
+**1.1.1.7.** Interests
+* **Name :** interests
+* **Type :** Array of strings
+* **Required :** False
+* **Unique :** False
+* **Default :** []
 
 ### 1.1.2. CRUD Endpoints
 * **1.1.2.1.** Create : _POST /api/auth/signup_
@@ -202,12 +215,76 @@ This document explains the current situation regarding our data models and endpo
 * **Unique :** False
 * **Default :** []
 
+**1.2.1.13.** Location
+* **Name :** locationConstruct
+* **Type :** Object
+* **Required :** False
+* **Unique :** False
+
+**1.2.1.13.1.** (Location.)Name
+* **Name :** locationName
+* **Type :** String
+* **Required :** False
+* **Unique :** False
+
+**1.2.1.13.2.** (Location.)Location
+* **Name :** location
+* **Type :** Object
+* **Required :** False
+* **Unique :** False
+
+**1.2.1.13.2.1.** (Location.Location.)Type
+* **Name :** locType
+* **Type :** Array of strings
+* **Required :** False
+* **Unique :** False
+
+**1.2.1.13.2.2.** (Location.Location.)Coordinates
+* **Name :** location
+* **Type :** Array of Numbers
+* **Required :** False
+* **Unique :** False
+
+**1.2.1.14.** Media Field
+* **Name :** medias
+* **Type :** Array of strings
+* **Required :** True
+* **Unique :** False
+* **Default :** []
 
 ### 1.2.2. CRUD Endpoints
 * **1.2.2.1.** Create : _POST /api/events_
 * **1.2.2.2.** Read : _GET /api/events/:id_ or _GET /api/events/getEventbyOwner/:id_
 * **1.2.2.3.** Update : _GET /api/events/:id_
 * **1.2.2.4.** Delete : _DELETE /api/events/:id_ **(THIS IS NOT YET MERGED TO MASTER!)**
+
+## 1.3. Comments
+### 1.3.1. Fields
+**1.3.1.1.** Author
+* **Name :** author
+* **Type :** Mongo Object ID
+* **Required :** True
+* **Unique :** False
+
+**1.3.1.2.** Parent ID
+* **Name :** parentId
+* **Type :** Mongo Object ID
+* **Required :** False
+* **Unique :** False
+
+**1.3.1.3.** Body
+* **Name :** body
+* **Type :** String
+* **Required :** True
+* **Unique :** False
+
+**1.3.1.4.** Creation Date
+* **Name :** created
+* **Type :** Date
+* **Required :** False
+* **Unique :** False
+* **Default :** Date.now()
+
 </details>
 <details>
 <summary><strong>2. Endpoints</strong></summary>
