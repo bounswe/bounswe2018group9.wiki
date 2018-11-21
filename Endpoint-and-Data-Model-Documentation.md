@@ -22,9 +22,9 @@ This document explains the current situation regarding our data models and endpo
 * **Type :** String
 * **Required :** True
 * **Unique :** False
-    *Comments:*_Password is hashed before saving or comparing_
+* Comments: _Password is hashed before saving or comparing_
 
-**1.1.1.4.** BirthDate
+**1.1.1.4.** Birth Date
 * **Name :** birth
 * **Type :** Date
 * **Required :** False
@@ -39,6 +39,12 @@ This document explains the current situation regarding our data models and endpo
 **1.1.1.4.** Location\City
 * **Name :** city
 * **Type :** String
+* **Required :** False
+* **Unique :** False
+
+**1.1.1.5.** Followers
+* **Name :** followers
+* **Type :** Array of Mongo object IDs
 * **Required :** False
 * **Unique :** False
 
@@ -59,7 +65,19 @@ This document explains the current situation regarding our data models and endpo
 
 **1.2.1.2.** Price
 * **Name :** price
+* **Type :** Object
+* **Required :** True
+* **Unique :** False
+
+**1.2.1.2.1.** (Price.)Amount
+* **Name :** amount
 * **Type :** Number
+* **Required :** True
+* **Unique :** False 
+
+**1.2.1.2.2.** (Price.)Currency
+* **Name :** currency
+* **Type :** String
 * **Required :** True
 * **Unique :** False
 
@@ -75,47 +93,115 @@ This document explains the current situation regarding our data models and endpo
 * **Required :** True
 * **Unique :** False
 
-**1.2.1.5.** Owner
-* **Name :** owner
+**1.2.1.5.** Duration
+* **Name :** duration
+* **Type :** Object
+* **Required :** True
+* **Unique :** False
+
+**1.2.1.5.1.** (Duration.) Length
+* **Name :** length
+* **Type :** Number
+* **Required :** True
+* **Unique :** False
+
+**1.2.1.5.2.** (Duration.) Unit
+* **Name :** unit
+* **Type :** String
+* **Required :** True
+* **Unique :** False
+
+**1.2.1.6.** Creation Date
+* **Name :** created
+* **Type :** Date
+* **Required :** False
+* **Unique :** False
+
+**1.2.1.7.** Creator
+* **Name :** creator
 * **Type :** String(Mongo object ID)
 * **Required :** True
 * **Unique :** False
 
-**1.2.1.6.** Artists
+**1.2.1.8.** Attendance
+* **Name :** attendance
+* **Type :** Array of objects
+* **Required :** True
+* **Unique :** False
+* **Default :** []
+
+**1.2.1.8.1.** (Attendance.) User
+* **Name :** user
+* **Type :** Mongo Object ID
+* **Required :** True
+* **Unique :** False
+
+**1.2.1.8.2.** (Attendance.) Attendance Type
+* **Name :** attendanceType
+* **Type :** Number
+* **Required :** True
+* **Unique :** False
+* **Default :** []
+
+**1.2.1.9.** Vote
+* **Name :** vote
+* **Type :** Object
+* **Required :** False
+* **Unique :** False
+
+**1.2.1.9.1.** (Vote.)Upvote Count
+* **Name :** upvoteCount
+* **Type :** Number
+* **Required :** False
+* **Unique :** False
+* **Default :** 0
+
+**1.2.1.9.2.** (Vote.)Downvote Count
+* **Name :** downvoteCount
+* **Type :** Number
+* **Required :** False
+* **Unique :** False
+* **Default :** 0
+
+**1.2.1.9.3.** (Vote.)Actual Votes
+* **Name :** votes
+* **Type :** Array of Objects
+* **Required :** True
+* **Unique :** False
+* **Default :** []
+
+**1.2.1.9.3.1.** (Vote.Votes.) Voting User
+* **Name :** user
+* **Type :** Mongo Object ID
+* **Required :** True
+* **Unique :** False
+
+**1.2.1.9.3.2.** (Vote.Votes.) Vote Type
+* **Name :** voteType
+* **Type :** Number
+* **Required :** True
+* **Unique :** False
+
+**1.2.1.10.** Comments
+* **Name :** comments
+* **Type :** Array of Comment objects
+* **Required :** False
+* **Unique :** False
+* **Default :** []
+
+**1.2.1.11.** Artists
 * **Name :** artists
 * **Type :** Array of strings
 * **Required :** False
 * **Unique :** False
 
-**1.2.1.7.** Users that will attend
-* **Name :** willAttendUser
-* **Type :** Array of Mongo object IDs
-* **Required :** False
+**1.2.1.12.** Semantic Tags
+* **Name :** tags
+* **Type :** Array of strings
+* **Required :** True
 * **Unique :** False
+* **Default :** []
 
-**1.2.1.8.** Users that may attend
-* **Name :** maybeAttendUser
-* **Type :** Array of Mongo object IDs
-* **Required :** False
-* **Unique :** False
-
-**1.2.1.9.** Users that will/did not attend
-* **Name :** notAttendUser
-* **Type :** Array of Mongo object IDs
-* **Required :** False
-* **Unique :** False
-
-**1.2.1.10.** Users that did attend
-* **Name :** attendedUser
-* **Type :** Array of Mongo object IDs
-* **Required :** False
-* **Unique :** False
-
-**1.2.1.11.** Blocked users
-* **Name :** blockedUsers
-* **Type :** Array of Mongo object IDs
-* **Required :** False
-* **Unique :** False
 
 ### 1.2.2. CRUD Endpoints
 * **1.2.2.1.** Create : _POST /api/events_
