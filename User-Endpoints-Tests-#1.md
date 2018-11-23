@@ -2,7 +2,7 @@
 
 **ATTENTION.**
 
-There was an inconsistency between the current User model and endpoints. The current user model has the field ";details"; whereas the endpoints expect the field ";userDetails";. I have changed the endpoints according to the data model before testing. These changes are available on the branch fix/backend/user-fix and I worked in this branch throughout the tests.
+There was an inconsistency between the current User model and endpoints. The current user model has the field "details" whereas the endpoints expect the field "userDetails". I have changed the endpoints according to the data model before testing. These changes are available on the branch fix/backend/user-fix and I worked in this branch throughout the tests.
 
 Tables below show summaries of tests on endpoints. Details are available further below tables for each endpoint.
 
@@ -25,19 +25,19 @@ Tables below show summaries of tests on endpoints. Details are available further
 
 {
 
-  ";name"; : ";Test User 1";,
+  "name" : "Test User 1",
 
-  ";email"; : ";test1@test.com";,
+  "email" : "test1@test.com",
 
-  ";password"; : ";pass1";,
+  "password" : "pass1",
 
-  ";userDetails"; : {
+  "userDetails" : {
 
-    ";birth";: ";1996-11-03T00:00:00.000Z";,
+    "birth": "1996-11-03T00:00:00.000Z",
 
-    ";nationality";: ";Turkish";,
+    "nationality": "Turkish",
 
-    ";city";: ";Istanbul";
+    "city": "Istanbul"
 
         }
 
@@ -47,39 +47,39 @@ Tables below show summaries of tests on endpoints. Details are available further
 
 {
 
-    ";err";: {
+    "err": {
 
-        ";errors";: {
+        "errors": {
 
-            ";name";: {
+            "name": {
 
-                ";message";: ";Path `name` is required.";,
+                "message": "Path `name` is required.",
 
-                ";name";: ";ValidatorError";,
+                "name": "ValidatorError",
 
-                ";properties";: {
+                "properties": {
 
-                    ";message";: ";Path `name` is required.";,
+                    "message": "Path `name` is required.",
 
-                    ";type";: ";required";,
+                    "type": "required",
 
-                    ";path";: ";name";
+                    "path": "name"
 
                 },
 
-                ";kind";: ";required";,
+                "kind": "required",
 
-                ";path";: ";name";
+                "path": "name"
 
             }
 
         },
 
-        ";\_message";: ";User validation failed";,
+        "\_message": "User validation failed",
 
-        ";message";: ";User validation failed: name: Path `name` is required.";,
+        "message": "User validation failed: name: Path `name` is required.",
 
-        ";name";: ";ValidationError";
+        "name": "ValidationError"
 
     }
 
@@ -95,11 +95,11 @@ The endpoint works after handling this issue.
 
 {
 
-  ";name"; : ";Test User 1";,
+  "name" : "Test User 1",
 
-  ";email"; : ";test1@test.com";,
+  "email" : "test1@test.com",
 
-  ";password"; : ";pass1";
+  "password" : "pass1"
 
 }
 
@@ -107,17 +107,17 @@ The endpoint works after handling this issue.
 
 {
 
-    ";err";: {
+    "err": {
 
-        ";driver";: true,
+        "driver": true,
 
-        ";name";: ";MongoError";,
+        "name": "MongoError",
 
-        ";index";: 0,
+        "index": 0,
 
-        ";code";: 11000,
+        "code": 11000,
 
-        ";errmsg";: ";E11000 duplicate key error index: actopus2018.users.$email\_1 dup key: { : \";test1@test.com\"; }";
+        "errmsg": "E11000 duplicate key error index: actopus2018.users.$email\_1 dup key: { : \"test1@test.com\" }"
 
     }
 
@@ -131,11 +131,11 @@ Duplicate email field is tested. Test passed.
 
 {
 
-  ";name"; : ";Test User 2";,
+  "name" : "Test User 2",
 
-  ";email"; : ";test2@test.com";,
+  "email" : "test2@test.com",
 
-  ";password"; : ";pass1";
+  "password" : "pass1"
 
 }
 
@@ -143,21 +143,21 @@ Duplicate email field is tested. Test passed.
 
 {
 
-    ";followers";: [],
+    "followers": [],
 
-    ";following";: [],
+    "following": [],
 
-    ";interests";: [],
+    "interests": [],
 
-    ";\_id";: ";5bf80468be2e9f5045c7d48c";,
+    "\_id": "5bf80468be2e9f5045c7d48c",
 
-    ";name";: ";Test User 2";,
+    "name": "Test User 2",
 
-    ";email";: ";test2@test.com";,
+    "email": "test2@test.com",
 
-    ";password";: ";$2b$10$UZixvenkBT5E/HyIQ/dviuJXNM0vhyfIDvC1jQx89ix4T2xQrZssK";,
+    "password": "$2b$10$UZixvenkBT5E/HyIQ/dviuJXNM0vhyfIDvC1jQx89ix4T2xQrZssK",
 
-    ";\_\_v";: 0
+    "\_\_v": 0
 
 }
 
@@ -169,11 +169,11 @@ Test passed.
 
 {
 
-  ";name"; : ";Test User 2";,
+  "name" : "Test User 2",
 
-  ";email"; : ";test3@test.com";,
+  "email" : "test3@test.com",
 
-  ";password"; : ";";
+  "password" : ""
 
 }
 
@@ -181,43 +181,43 @@ Test passed.
 
 {
 
-    ";err";: {
+    "err": {
 
-        ";errors";: {
+        "errors": {
 
-            ";password";: {
+            "password": {
 
-                ";message";: ";Path `password` is required.";,
+                "message": "Path `password` is required.",
 
-                ";name";: ";ValidatorError";,
+                "name": "ValidatorError",
 
-                ";properties";: {
+                "properties": {
 
-                    ";message";: ";Path `password` is required.";,
+                    "message": "Path `password` is required.",
 
-                    ";type";: ";required";,
+                    "type": "required",
 
-                    ";path";: ";password";,
+                    "path": "password",
 
-                    ";value";: ";";
+                    "value": ""
 
                 },
 
-                ";kind";: ";required";,
+                "kind": "required",
 
-                ";path";: ";password";,
+                "path": "password",
 
-                ";value";: ";";
+                "value": ""
 
             }
 
         },
 
-        ";\_message";: ";User validation failed";,
+        "\_message": "User validation failed",
 
-        ";message";: ";User validation failed: password: Path `password` is required.";,
+        "message": "User validation failed: password: Path `password` is required.",
 
-        ";name";: ";ValidationError";
+        "name": "ValidationError"
 
     }
 
@@ -275,7 +275,7 @@ The endpoint currently returns all users, we need to use mongoose paginate and a
 
 {
 
-  ";id";: ";5bf80468be2e9f5045c7d48c";
+  "id": "5bf80468be2e9f5045c7d48c"
 
 }
 
@@ -283,9 +283,9 @@ The endpoint currently returns all users, we need to use mongoose paginate and a
 
 {
 
-    ";following";: [
+    "following": [
 
-        ";5bf80468be2e9f5045c7d48c";
+        "5bf80468be2e9f5045c7d48c"
 
     ]
 
@@ -301,11 +301,11 @@ Test passed.
 
 {
 
-    ";following";: [
+    "following": [
 
-        ";5bf80468be2e9f5045c7d48c";,
+        "5bf80468be2e9f5045c7d48c",
 
-        ";5bf80468be2e9f5045c7d48c";
+        "5bf80468be2e9f5045c7d48c"
 
     ]
 
@@ -319,7 +319,7 @@ Test failed. In this test, a user follows a user that she already follows. I am 
 
 {
 
-  ";id";: ";";
+  "id": ""
 
 }
 
@@ -337,11 +337,11 @@ Test failed. In this test, a user follows a user that she already follows. I am 
 
 {
 
-    ";following";: [
+    "following": [
 
-        ";5bf80468be2e9f5045c7d48c";,
+        "5bf80468be2e9f5045c7d48c",
 
-        ";5bf80468be2e9f5045c7d48c";,
+        "5bf80468be2e9f5045c7d48c",
 
         null
 
@@ -382,7 +382,7 @@ A null value is added to the array. Test failed.
 
 {
 
-  ";id";: ";5bf80468be2e9f5045c7d48c";
+  "id": "5bf80468be2e9f5045c7d48c"
 
 }
 
@@ -412,7 +412,7 @@ Test failed. Response should contain the last version of _following_ field.
 
 {
 
-  ";id";: ";";
+  "id": ""
 
 }
 
@@ -462,7 +462,7 @@ I am assuming addFollower and removeFollower will be used to update the user obj
 
 {
 
-  ";id";: ";5bf802ecbe2e9f5045c7d48a";
+  "id": "5bf802ecbe2e9f5045c7d48a"
 
 }
 
@@ -486,7 +486,7 @@ Test failed. Nothing is changed, no error returned.
 
 {
 
-  ";id";: ";5bf802ecbe2e9f5045c7d48a";
+  "id": "5bf802ecbe2e9f5045c7d48a"
 
 }
 
@@ -514,27 +514,27 @@ Test failed. Nothing is changed, no error returned.
 
 {
 
-  ";user";:{
+  "user":{
 
-      ";followers";: [],
+      "followers": [],
 
-      ";following";: [
+      "following": [
 
-          ";5bf80468be2e9f5045c7d48c";
+          "5bf80468be2e9f5045c7d48c"
 
       ],
 
-      ";interests";: [],
+      "interests": [],
 
-      ";\_id";: ";5bf802ecbe2e9f5045c7d48a";,
+      "\_id": "5bf802ecbe2e9f5045c7d48a",
 
-      ";name";: ";User 1";,
+      "name": "User 1",
 
-      ";email";: ";test1@test.com";,
+      "email": "test1@test.com",
 
-      ";password";: ";$2b$10$sqQ2jDSwDf.URvUtR79d..T5Id0yQdvwmOQMs87aG/uWnB8yZoIze";,
+      "password": "$2b$10$sqQ2jDSwDf.URvUtR79d..T5Id0yQdvwmOQMs87aG/uWnB8yZoIze",
 
-      ";\_\_v";: 0
+      "\_\_v": 0
 
         }
 
@@ -546,27 +546,27 @@ Test failed. Nothing is changed, no error returned.
 
 {
 
-    ";updatedUser";: {
+    "updatedUser": {
 
-        ";followers";: [],
+        "followers": [],
 
-        ";following";: [
+        "following": [
 
-            ";5bf80468be2e9f5045c7d48c";
+            "5bf80468be2e9f5045c7d48c"
 
         ],
 
-        ";interests";: [],
+        "interests": [],
 
-        ";\_id";: ";5bf802ecbe2e9f5045c7d48a";,
+        "\_id": "5bf802ecbe2e9f5045c7d48a",
 
-        ";name";: ";User 1";,
+        "name": "User 1",
 
-        ";email";: ";test1@test.com";,
+        "email": "test1@test.com",
 
-        ";password";: ";$2b$10$sqQ2jDSwDf.URvUtR79d..T5Id0yQdvwmOQMs87aG/uWnB8yZoIze";,
+        "password": "$2b$10$sqQ2jDSwDf.URvUtR79d..T5Id0yQdvwmOQMs87aG/uWnB8yZoIze",
 
-        ";\_\_v";: 0
+        "\_\_v": 0
 
     }
 
@@ -580,9 +580,9 @@ Test passed.
 
 {
 
-  ";user";:{
+  "user":{
 
-    ";\_id";: ";5bf802ecbe2e9f5045c7d48aa";
+    "\_id": "5bf802ecbe2e9f5045c7d48aa"
 
   }
 
@@ -598,11 +598,11 @@ Error. Test passed.
 
 {
 
-  ";user";:{
+  "user":{
 
-      ";following";: [
+      "following": [
 
-          ";5bf80468be2e9f5045c7d48c";,";randomstring";
+          "5bf80468be2e9f5045c7d48c","randomstring"
 
       ]
 
@@ -614,29 +614,29 @@ Error. Test passed.
 
 {
 
-    ";updatedUser";: {
+    "updatedUser": {
 
-        ";followers";: [],
+        "followers": [],
 
-        ";following";: [
+        "following": [
 
-            ";5bf80468be2e9f5045c7d48c";,
+            "5bf80468be2e9f5045c7d48c",
 
-            ";72616e646f6d737472696e67";
+            "72616e646f6d737472696e67"
 
         ],
 
-        ";interests";: [],
+        "interests": [],
 
-        ";\_id";: ";5bf802ecbe2e9f5045c7d48a";,
+        "\_id": "5bf802ecbe2e9f5045c7d48a",
 
-        ";name";: ";User 1";,
+        "name": "User 1",
 
-        ";email";: ";test1@test.com";,
+        "email": "test1@test.com",
 
-        ";password";: ";$2b$10$sqQ2jDSwDf.URvUtR79d..T5Id0yQdvwmOQMs87aG/uWnB8yZoIze";,
+        "password": "$2b$10$sqQ2jDSwDf.URvUtR79d..T5Id0yQdvwmOQMs87aG/uWnB8yZoIze",
 
-        ";\_\_v";: 0
+        "\_\_v": 0
 
     }
 
@@ -651,7 +651,7 @@ Test failed. This is just weird.
 | **Test No.** | **Request** | **Response** | **Status** | **Comments** |
 | --- | --- | --- | --- | --- |
 | **1** | Existing :id | Correct Response | Test passed |   |
-| **2** | Already deleted :id | {    ";deletedUser";: null} | Test failed | We should return error response |
+| **2** | Already deleted :id | {    "deletedUser": null} | Test failed | We should return error response |
 
 **Test1:**
 
@@ -661,29 +661,29 @@ Test failed. This is just weird.
 
 {
 
-    ";deletedUser";: {
+    "deletedUser": {
 
-        ";followers";: [],
+        "followers": [],
 
-        ";following";: [
+        "following": [
 
-            ";5bf80468be2e9f5045c7d48c";,
+            "5bf80468be2e9f5045c7d48c",
 
-            ";72616e646f6d737472696e67";
+            "72616e646f6d737472696e67"
 
         ],
 
-        ";interests";: [],
+        "interests": [],
 
-        ";\_id";: ";5bf802ecbe2e9f5045c7d48a";,
+        "\_id": "5bf802ecbe2e9f5045c7d48a",
 
-        ";name";: ";User 1";,
+        "name": "User 1",
 
-        ";email";: ";test1@test.com";,
+        "email": "test1@test.com",
 
-        ";password";: ";$2b$10$sqQ2jDSwDf.URvUtR79d..T5Id0yQdvwmOQMs87aG/uWnB8yZoIze";,
+        "password": "$2b$10$sqQ2jDSwDf.URvUtR79d..T5Id0yQdvwmOQMs87aG/uWnB8yZoIze",
 
-        ";\_\_v";: 0
+        "\_\_v": 0
 
     }
 
@@ -699,7 +699,7 @@ Test passed.
 
 {
 
-    ";deletedUser";: null
+    "deletedUser": null
 
 }
 
