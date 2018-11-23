@@ -23,67 +23,67 @@ Tables below show summaries of tests on endpoints. Details are available further
 
 **Request:**
 
-_{_
+{
 
-_  &quot;name&quot; : &quot;Test User 1&quot;,_
+  &quot;name&quot; : &quot;Test User 1&quot;,
 
-_  &quot;email&quot; : &quot;test1@test.com&quot;,_
+  &quot;email&quot; : &quot;test1@test.com&quot;,
 
-_  &quot;password&quot; : &quot;pass1&quot;,_
+  &quot;password&quot; : &quot;pass1&quot;,
 
-_  &quot;userDetails&quot; : {_
+  &quot;userDetails&quot; : {
 
-_    &quot;birth&quot;: &quot;1996-11-03T00:00:00.000Z&quot;,_
+    &quot;birth&quot;: &quot;1996-11-03T00:00:00.000Z&quot;,
 
-_    &quot;nationality&quot;: &quot;Turkish&quot;,_
+    &quot;nationality&quot;: &quot;Turkish&quot;,
 
-_    &quot;city&quot;: &quot;Istanbul&quot;_
+    &quot;city&quot;: &quot;Istanbul&quot;
 
-_        }_
+        }
 
-_}_
+}
 
 **Response:**
 
-_{_
+{
 
-_    &quot;err&quot;: {_
+    &quot;err&quot;: {
 
-_        &quot;errors&quot;: {_
+        &quot;errors&quot;: {
 
-_            &quot;name&quot;: {_
+            &quot;name&quot;: {
 
-_                &quot;message&quot;: &quot;Path `name` is required.&quot;,_
+                &quot;message&quot;: &quot;Path `name` is required.&quot;,
 
-_                &quot;name&quot;: &quot;ValidatorError&quot;,_
+                &quot;name&quot;: &quot;ValidatorError&quot;,
 
-_                &quot;properties&quot;: {_
+                &quot;properties&quot;: {
 
-_                    &quot;message&quot;: &quot;Path `name` is required.&quot;,_
+                    &quot;message&quot;: &quot;Path `name` is required.&quot;,
 
-_                    &quot;type&quot;: &quot;required&quot;,_
+                    &quot;type&quot;: &quot;required&quot;,
 
-_                    &quot;path&quot;: &quot;name&quot;_
+                    &quot;path&quot;: &quot;name&quot;
 
-_                },_
+                },
 
-_                &quot;kind&quot;: &quot;required&quot;,_
+                &quot;kind&quot;: &quot;required&quot;,
 
-_                &quot;path&quot;: &quot;name&quot;_
+                &quot;path&quot;: &quot;name&quot;
 
-_            }_
+            }
 
-_        },_
+        },
 
-_        &quot;\_message&quot;: &quot;User validation failed&quot;,_
+        &quot;\_message&quot;: &quot;User validation failed&quot;,
 
-_        &quot;message&quot;: &quot;User validation failed: name: Path `name` is required.&quot;,_
+        &quot;message&quot;: &quot;User validation failed: name: Path `name` is required.&quot;,
 
-_        &quot;name&quot;: &quot;ValidationError&quot;_
+        &quot;name&quot;: &quot;ValidationError&quot;
 
-_    }_
+    }
 
-_}_
+}
 
 The current POST /api/auth/signup endpoint doesn&#39;t register the name field -which is required- to the object to be saved, database complains.
 
@@ -93,35 +93,35 @@ The endpoint works after handling this issue.
 
 **Request:**
 
-_{_
+{
 
-_  &quot;name&quot; : &quot;Test User 1&quot;,_
+  &quot;name&quot; : &quot;Test User 1&quot;,
 
-_  &quot;email&quot; : &quot;test1@test.com&quot;,_
+  &quot;email&quot; : &quot;test1@test.com&quot;,
 
-_  &quot;password&quot; : &quot;pass1&quot;_
+  &quot;password&quot; : &quot;pass1&quot;
 
-_}_
+}
 
 **Response:**
 
-_{_
+{
 
-_    &quot;err&quot;: {_
+    &quot;err&quot;: {
 
-_        &quot;driver&quot;: true,_
+        &quot;driver&quot;: true,
 
-_        &quot;name&quot;: &quot;MongoError&quot;,_
+        &quot;name&quot;: &quot;MongoError&quot;,
 
-_        &quot;index&quot;: 0,_
+        &quot;index&quot;: 0,
 
-_        &quot;code&quot;: 11000,_
+        &quot;code&quot;: 11000,
 
-_        &quot;errmsg&quot;: &quot;E11000 duplicate key error index: actopus2018.users.$email\_1 dup key: { : \&quot;test1@test.com\&quot; }&quot;_
+        &quot;errmsg&quot;: &quot;E11000 duplicate key error index: actopus2018.users.$email\_1 dup key: { : \&quot;test1@test.com\&quot; }&quot;
 
-_    }_
+    }
 
-_}_
+}
 
 Duplicate email field is tested. Test passed.
 
@@ -129,37 +129,37 @@ Duplicate email field is tested. Test passed.
 
 **Request:**
 
-_{_
+{
 
-_  &quot;name&quot; : &quot;Test User 2&quot;,_
+  &quot;name&quot; : &quot;Test User 2&quot;,
 
-_  &quot;email&quot; : &quot;test2@test.com&quot;,_
+  &quot;email&quot; : &quot;test2@test.com&quot;,
 
-_  &quot;password&quot; : &quot;pass1&quot;_
+  &quot;password&quot; : &quot;pass1&quot;
 
-_}_
+}
 
 **Response:**
 
-_{_
+{
 
-_    &quot;followers&quot;: [],_
+    &quot;followers&quot;: [],
 
-_    &quot;following&quot;: [],_
+    &quot;following&quot;: [],
 
-_    &quot;interests&quot;: [],_
+    &quot;interests&quot;: [],
 
-_    &quot;\_id&quot;: &quot;5bf80468be2e9f5045c7d48c&quot;,_
+    &quot;\_id&quot;: &quot;5bf80468be2e9f5045c7d48c&quot;,
 
-_    &quot;name&quot;: &quot;Test User 2&quot;,_
+    &quot;name&quot;: &quot;Test User 2&quot;,
 
-_    &quot;email&quot;: &quot;test2@test.com&quot;,_
+    &quot;email&quot;: &quot;test2@test.com&quot;,
 
-_    &quot;password&quot;: &quot;$2b$10$UZixvenkBT5E/HyIQ/dviuJXNM0vhyfIDvC1jQx89ix4T2xQrZssK&quot;,_
+    &quot;password&quot;: &quot;$2b$10$UZixvenkBT5E/HyIQ/dviuJXNM0vhyfIDvC1jQx89ix4T2xQrZssK&quot;,
 
-_    &quot;\_\_v&quot;: 0_
+    &quot;\_\_v&quot;: 0
 
-_}_
+}
 
 Test passed.
 
@@ -167,61 +167,61 @@ Test passed.
 
 **Request:**
 
-_{_
+{
 
-_  &quot;name&quot; : &quot;Test User 2&quot;,_
+  &quot;name&quot; : &quot;Test User 2&quot;,
 
-_  &quot;email&quot; : &quot;test3@test.com&quot;,_
+  &quot;email&quot; : &quot;test3@test.com&quot;,
 
-_  &quot;password&quot; : &quot;&quot;_
+  &quot;password&quot; : &quot;&quot;
 
-_}_
+}
 
 **Response:**
 
-_{_
+{
 
-_    &quot;err&quot;: {_
+    &quot;err&quot;: {
 
-_        &quot;errors&quot;: {_
+        &quot;errors&quot;: {
 
-_            &quot;password&quot;: {_
+            &quot;password&quot;: {
 
-_                &quot;message&quot;: &quot;Path `password` is required.&quot;,_
+                &quot;message&quot;: &quot;Path `password` is required.&quot;,
 
-_                &quot;name&quot;: &quot;ValidatorError&quot;,_
+                &quot;name&quot;: &quot;ValidatorError&quot;,
 
-_                &quot;properties&quot;: {_
+                &quot;properties&quot;: {
 
-_                    &quot;message&quot;: &quot;Path `password` is required.&quot;,_
+                    &quot;message&quot;: &quot;Path `password` is required.&quot;,
 
-_                    &quot;type&quot;: &quot;required&quot;,_
+                    &quot;type&quot;: &quot;required&quot;,
 
-_                    &quot;path&quot;: &quot;password&quot;,_
+                    &quot;path&quot;: &quot;password&quot;,
 
-_                    &quot;value&quot;: &quot;&quot;_
+                    &quot;value&quot;: &quot;&quot;
 
-_                },_
+                },
 
-_                &quot;kind&quot;: &quot;required&quot;,_
+                &quot;kind&quot;: &quot;required&quot;,
 
-_                &quot;path&quot;: &quot;password&quot;,_
+                &quot;path&quot;: &quot;password&quot;,
 
-_                &quot;value&quot;: &quot;&quot;_
+                &quot;value&quot;: &quot;&quot;
 
-_            }_
+            }
 
-_        },_
+        },
 
-_        &quot;\_message&quot;: &quot;User validation failed&quot;,_
+        &quot;\_message&quot;: &quot;User validation failed&quot;,
 
-_        &quot;message&quot;: &quot;User validation failed: password: Path `password` is required.&quot;,_
+        &quot;message&quot;: &quot;User validation failed: password: Path `password` is required.&quot;,
 
-_        &quot;name&quot;: &quot;ValidationError&quot;_
+        &quot;name&quot;: &quot;ValidationError&quot;
 
-_    }_
+    }
 
-_}_
+}
 
 Test passed. This test is passed also for empty name and email fields.
 
@@ -273,23 +273,23 @@ The endpoint currently returns all users, we need to use mongoose paginate and a
 
 **Request:**
 
-_{_
+{
 
-_  &quot;id&quot;: &quot;5bf80468be2e9f5045c7d48c&quot;_
+  &quot;id&quot;: &quot;5bf80468be2e9f5045c7d48c&quot;
 
-_}_
+}
 
 **Response:**
 
-_{_
+{
 
-_    &quot;following&quot;: [_
+    &quot;following&quot;: [
 
-_        &quot;5bf80468be2e9f5045c7d48c&quot;_
+        &quot;5bf80468be2e9f5045c7d48c&quot;
 
-_    ]_
+    ]
 
-_}_
+}
 
 Test passed.
 
@@ -299,17 +299,17 @@ Test passed.
 
 **Response:**
 
-_{_
+{
 
-_    &quot;following&quot;: [_
+    &quot;following&quot;: [
 
-_        &quot;5bf80468be2e9f5045c7d48c&quot;,_
+        &quot;5bf80468be2e9f5045c7d48c&quot;,
 
-_        &quot;5bf80468be2e9f5045c7d48c&quot;_
+        &quot;5bf80468be2e9f5045c7d48c&quot;
 
-_    ]_
+    ]
 
-_}_
+}
 
 Test failed. In this test, a user follows a user that she already follows. I am not sure if we trust frontend that this case is impossible.
 
@@ -317,9 +317,9 @@ Test failed. In this test, a user follows a user that she already follows. I am 
 
 **Request:**
 
-_{_
+{
 
-_  &quot;id&quot;: &quot;&quot;_
+  &quot;id&quot;: &quot;&quot;
 
 }
 
@@ -329,25 +329,25 @@ _  &quot;id&quot;: &quot;&quot;_
 
 **Request:**
 
-_{_
+{
 
-_}_
+}
 
 **Response:**
 
-_{_
+{
 
-_    &quot;following&quot;: [_
+    &quot;following&quot;: [
 
-_        &quot;5bf80468be2e9f5045c7d48c&quot;,_
+        &quot;5bf80468be2e9f5045c7d48c&quot;,
 
-_        &quot;5bf80468be2e9f5045c7d48c&quot;,_
+        &quot;5bf80468be2e9f5045c7d48c&quot;,
 
-_        null_
+        null
 
-_    ]_
+    ]
 
-_}_
+}
 
 A null value is added to the array. Test failed.
 
@@ -380,17 +380,17 @@ A null value is added to the array. Test failed.
 
 **Request:**
 
-_{_
+{
 
-_  &quot;id&quot;: &quot;5bf80468be2e9f5045c7d48c&quot;_
+  &quot;id&quot;: &quot;5bf80468be2e9f5045c7d48c&quot;
 
-_}_
+}
 
 **Response:**
 
-_{_
+{
 
-_}_
+}
 
 Test passed. (Because database is correctly updated. For empty response body error see Test2.)
 
@@ -410,9 +410,9 @@ Test failed. Response should contain the last version of _following_ field.
 
 **Request:**
 
-_{_
+{
 
-_  &quot;id&quot;: &quot;&quot;_
+  &quot;id&quot;: &quot;&quot;
 
 }
 
@@ -422,15 +422,15 @@ _  &quot;id&quot;: &quot;&quot;_
 
 **Request:**
 
-_{_
+{
 
-_}_
+}
 
 **Response:**
 
-_{_
+{
 
-_}_
+}
 
 Test failed. Actually nothing changes but we should return an error response.
 
@@ -460,17 +460,17 @@ I am assuming addFollower and removeFollower will be used to update the user obj
 
 **Request:**
 
-_{_
+{
 
-_  &quot;id&quot;: &quot;5bf802ecbe2e9f5045c7d48a&quot;_
+  &quot;id&quot;: &quot;5bf802ecbe2e9f5045c7d48a&quot;
 
-_}_
+}
 
 **Response:**
 
-_{_
+{
 
-_}_
+}
 
 Test failed. Nothing is changed, no error returned.
 
@@ -484,17 +484,17 @@ Test failed. Nothing is changed, no error returned.
 
 **Request:**
 
-_{_
+{
 
-_  &quot;id&quot;: &quot;5bf802ecbe2e9f5045c7d48a&quot;_
+  &quot;id&quot;: &quot;5bf802ecbe2e9f5045c7d48a&quot;
 
-_}_
+}
 
 **Response:**
 
-_{_
+{
 
-_}_
+}
 
 Test failed. Nothing is changed, no error returned.
 
@@ -512,65 +512,65 @@ Test failed. Nothing is changed, no error returned.
 
 **Request:**
 
-_{_
+{
 
-_  &quot;user&quot;:{_
+  &quot;user&quot;:{
 
-_      &quot;followers&quot;: [],_
+      &quot;followers&quot;: [],
 
-_      &quot;following&quot;: [_
+      &quot;following&quot;: [
 
-_          &quot;5bf80468be2e9f5045c7d48c&quot;_
+          &quot;5bf80468be2e9f5045c7d48c&quot;
 
-_      ],_
+      ],
 
-_      &quot;interests&quot;: [],_
+      &quot;interests&quot;: [],
 
-_      &quot;\_id&quot;: &quot;5bf802ecbe2e9f5045c7d48a&quot;,_
+      &quot;\_id&quot;: &quot;5bf802ecbe2e9f5045c7d48a&quot;,
 
-_      &quot;name&quot;: &quot;User 1&quot;,_
+      &quot;name&quot;: &quot;User 1&quot;,
 
-_      &quot;email&quot;: &quot;test1@test.com&quot;,_
+      &quot;email&quot;: &quot;test1@test.com&quot;,
 
-_      &quot;password&quot;: &quot;$2b$10$sqQ2jDSwDf.URvUtR79d..T5Id0yQdvwmOQMs87aG/uWnB8yZoIze&quot;,_
+      &quot;password&quot;: &quot;$2b$10$sqQ2jDSwDf.URvUtR79d..T5Id0yQdvwmOQMs87aG/uWnB8yZoIze&quot;,
 
-_      &quot;\_\_v&quot;: 0_
+      &quot;\_\_v&quot;: 0
 
-_        }_
+        }
 
-_}_
+}
 
 
 
 **Response:**
 
-_{_
+{
 
-_    &quot;updatedUser&quot;: {_
+    &quot;updatedUser&quot;: {
 
-_        &quot;followers&quot;: [],_
+        &quot;followers&quot;: [],
 
-_        &quot;following&quot;: [_
+        &quot;following&quot;: [
 
-_            &quot;5bf80468be2e9f5045c7d48c&quot;_
+            &quot;5bf80468be2e9f5045c7d48c&quot;
 
-_        ],_
+        ],
 
-_        &quot;interests&quot;: [],_
+        &quot;interests&quot;: [],
 
-_        &quot;\_id&quot;: &quot;5bf802ecbe2e9f5045c7d48a&quot;,_
+        &quot;\_id&quot;: &quot;5bf802ecbe2e9f5045c7d48a&quot;,
 
-_        &quot;name&quot;: &quot;User 1&quot;,_
+        &quot;name&quot;: &quot;User 1&quot;,
 
-_        &quot;email&quot;: &quot;test1@test.com&quot;,_
+        &quot;email&quot;: &quot;test1@test.com&quot;,
 
-_        &quot;password&quot;: &quot;$2b$10$sqQ2jDSwDf.URvUtR79d..T5Id0yQdvwmOQMs87aG/uWnB8yZoIze&quot;,_
+        &quot;password&quot;: &quot;$2b$10$sqQ2jDSwDf.URvUtR79d..T5Id0yQdvwmOQMs87aG/uWnB8yZoIze&quot;,
 
-_        &quot;\_\_v&quot;: 0_
+        &quot;\_\_v&quot;: 0
 
-_    }_
+    }
 
-_}_
+}
 
 Test passed.
 
@@ -578,15 +578,15 @@ Test passed.
 
 **Request:**
 
-_{_
+{
 
-_  &quot;user&quot;:{_
+  &quot;user&quot;:{
 
-_    &quot;\_id&quot;: &quot;5bf802ecbe2e9f5045c7d48aa&quot;_
+    &quot;\_id&quot;: &quot;5bf802ecbe2e9f5045c7d48aa&quot;
 
-_  }_
+  }
 
-_}_
+}
 
 **Response:**
 
@@ -596,51 +596,51 @@ Error. Test passed.
 
 **Request:**
 
-_{_
+{
 
-_  &quot;user&quot;:{_
+  &quot;user&quot;:{
 
-_      &quot;following&quot;: [_
+      &quot;following&quot;: [
 
-_          &quot;5bf80468be2e9f5045c7d48c&quot;,&quot;randomstring&quot;_
+          &quot;5bf80468be2e9f5045c7d48c&quot;,&quot;randomstring&quot;
 
-_      ]_
+      ]
 
-_        }_
+        }
 
-_}_
+}
 
 **Response:**
 
-_{_
+{
 
-_    &quot;updatedUser&quot;: {_
+    &quot;updatedUser&quot;: {
 
-_        &quot;followers&quot;: [],_
+        &quot;followers&quot;: [],
 
-_        &quot;following&quot;: [_
+        &quot;following&quot;: [
 
-_            &quot;5bf80468be2e9f5045c7d48c&quot;,_
+            &quot;5bf80468be2e9f5045c7d48c&quot;,
 
-_            &quot;72616e646f6d737472696e67&quot;_
+            &quot;72616e646f6d737472696e67&quot;
 
-_        ],_
+        ],
 
-_        &quot;interests&quot;: [],_
+        &quot;interests&quot;: [],
 
-_        &quot;\_id&quot;: &quot;5bf802ecbe2e9f5045c7d48a&quot;,_
+        &quot;\_id&quot;: &quot;5bf802ecbe2e9f5045c7d48a&quot;,
 
-_        &quot;name&quot;: &quot;User 1&quot;,_
+        &quot;name&quot;: &quot;User 1&quot;,
 
-_        &quot;email&quot;: &quot;test1@test.com&quot;,_
+        &quot;email&quot;: &quot;test1@test.com&quot;,
 
-_        &quot;password&quot;: &quot;$2b$10$sqQ2jDSwDf.URvUtR79d..T5Id0yQdvwmOQMs87aG/uWnB8yZoIze&quot;,_
+        &quot;password&quot;: &quot;$2b$10$sqQ2jDSwDf.URvUtR79d..T5Id0yQdvwmOQMs87aG/uWnB8yZoIze&quot;,
 
-_        &quot;\_\_v&quot;: 0_
+        &quot;\_\_v&quot;: 0
 
-_    }_
+    }
 
-_}_
+}
 
 Test failed. This is just weird.
 
@@ -659,35 +659,35 @@ Test failed. This is just weird.
 
 **Response :**
 
-_{_
+{
 
-_    &quot;deletedUser&quot;: {_
+    &quot;deletedUser&quot;: {
 
-_        &quot;followers&quot;: [],_
+        &quot;followers&quot;: [],
 
-_        &quot;following&quot;: [_
+        &quot;following&quot;: [
 
-_            &quot;5bf80468be2e9f5045c7d48c&quot;,_
+            &quot;5bf80468be2e9f5045c7d48c&quot;,
 
-_            &quot;72616e646f6d737472696e67&quot;_
+            &quot;72616e646f6d737472696e67&quot;
 
-_        ],_
+        ],
 
-_        &quot;interests&quot;: [],_
+        &quot;interests&quot;: [],
 
-_        &quot;\_id&quot;: &quot;5bf802ecbe2e9f5045c7d48a&quot;,_
+        &quot;\_id&quot;: &quot;5bf802ecbe2e9f5045c7d48a&quot;,
 
-_        &quot;name&quot;: &quot;User 1&quot;,_
+        &quot;name&quot;: &quot;User 1&quot;,
 
-_        &quot;email&quot;: &quot;test1@test.com&quot;,_
+        &quot;email&quot;: &quot;test1@test.com&quot;,
 
-_        &quot;password&quot;: &quot;$2b$10$sqQ2jDSwDf.URvUtR79d..T5Id0yQdvwmOQMs87aG/uWnB8yZoIze&quot;,_
+        &quot;password&quot;: &quot;$2b$10$sqQ2jDSwDf.URvUtR79d..T5Id0yQdvwmOQMs87aG/uWnB8yZoIze&quot;,
 
-_        &quot;\_\_v&quot;: 0_
+        &quot;\_\_v&quot;: 0
 
-_    }_
+    }
 
-_}_
+}
 
 Test passed.
 
