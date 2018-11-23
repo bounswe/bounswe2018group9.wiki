@@ -6,7 +6,7 @@ There was an inconsistency between the current User model and endpoints. The cur
 
 Tables below show summaries of tests on endpoints. Details are available further below tables for each endpoint.
 
-**POST /api/auth/ ****signup:**
+**POST /api/auth/signup:**
 
 | **Test No.** | **Request** | **Response** | **Status** | **Comments** |
 | --- | --- | --- | --- | --- |
