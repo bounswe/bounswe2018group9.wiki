@@ -291,7 +291,6 @@ other.
     * **1.2.1.1.1** If semantic search is selected, system will bring related events depending on tags of events.
     * **1.2.1.1.2** If content search is selected, system will bring exact matches in usernames and event names. 
     * **1.2.1.1.3** If location search is selected, system will bring events which are in the location.
-    * **1.2.1.1.4** If top search is selected, System will search information that are mixture of the other three options based on their popularity.
 * **1.2.1.2.** System should sort search results according to the criteria given in 1.2.3.
 
 </details>
