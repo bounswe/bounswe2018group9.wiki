@@ -2,7 +2,7 @@
 
 **ATTENTION.**
 
-There were a minor bug in the attendance endpoints. I have handled them during testing. These tests are thus done under the branch backend/feature/attendance-fix for which the pull request is [here](https://github.com/bounswe/bounswe2018group9/pull/348).
+There was a minor bug in the GET attendance endpoint. I have handled it during testing. These tests are thus done under the branch backend/feature/attendance-fix for which the pull request is [here](https://github.com/bounswe/bounswe2018group9/pull/348).
 
 Tables below show summaries of tests on endpoints. Details are available further below tables for each endpoint.
 
