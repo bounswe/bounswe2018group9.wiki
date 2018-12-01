@@ -156,4 +156,4 @@ A new attendance record with null attendanceType field is created. Test failed.
 
 
 **PUT /api/event/:id/attendance**
-Currently the endpoint doesn’t work and adds new entries when a valid to request to edit an attendance.
+Currently the endpoint doesn’t work and adds new entries when a valid request to edit an attendance is sent.
