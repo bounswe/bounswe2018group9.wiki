@@ -297,8 +297,7 @@ This sections lists the names of the endpoints and their inputs
 * None
 ### 2.1.1.2. Body inputs:
 * email
-* firstName
-* lastName
+* name
 * password
 
 ## 2.1.2. POST /api/auth/signin
@@ -308,17 +307,11 @@ This sections lists the names of the endpoints and their inputs
 * email
 * password
 
-## 2.1.3. GET /api/auth/signout
-### 2.1.3.1. URL inputs:
-* None
-### 2.1.3.2. Body inputs:
-* None
-
 # 2.2. /api/users
 
-## 2.2.1. GET /api/users/:id (THIS IS NOT YET MERGED WITH MASTER!)
+## 2.2.1. GET /api/users/:id 
 ### 2.2.1.1. URL inputs:
-* id
+* id of the user
 ### 2.2.1.2. Body inputs:
 * None
 
@@ -328,12 +321,7 @@ This sections lists the names of the endpoints and their inputs
 ### 2.3.2.1. URL inputs:
 * None
 ### 2.3.2.2. Body inputs:
-* name
-* price
-* owner
-* artists
-* description
-* date
+* Event data model as a req body
 
 ## 2.3.2. GET /api/events
 ### 2.3.2.1. URL inputs:
