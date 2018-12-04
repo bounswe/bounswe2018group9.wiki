@@ -3,7 +3,7 @@
 ## :hourglass: Timeline
 
 _[Click to skip timeline](https://github.com/bounswe/bounswe2018group9/wiki#link-index)._
-* **06.12.2018**, [Customer Milestone Report #2](https://github.com/bounswe/bounswe2018group9/wiki/Customer-Milestone-Report-2) is on progress.
+* **05.12.2018**, [Customer Milestone Report #2](https://github.com/bounswe/bounswe2018group9/wiki/Customer-Milestone-Report-2) is on progress.
 * **23.11.2018** [User Endpoints Test Document](https://github.com/bounswe/bounswe2018group9/wiki/User-Endpoints-Tests-%231) is available.
 * **15.11.2018** [Endpoint and Data Model Documentation](https://github.com/bounswe/bounswe2018group9/wiki/Endpoint-and-Data-Model-Documentation) is available.
 * **14.11.2018** [Meeting 14 is online.](https://github.com/bounswe/bounswe2018group9/wiki/Meeting-%2315-Sprint-%233-(14.11.2018))
