@@ -6,7 +6,23 @@
 
 
 ## Status of Deliverables
-|Deliverable|Status|
+|Deliverable|Status For Milestone 2|
+| ------ | ------ |
+|Amazon(AWS) Deployment|Completed|
+|Circle CI Deployment|Completed|
+|Multimedia Usage|On Progress|
+|Event Location|On progress|
+|Event Comments|Completed|
+|Event Vote|On Progress|
+|Event Attendance|Completed|
+|Event Tags|Completed|
+|User Interests|Completed|
+|User Follow|Completed|
+|User Profile Page|Completed|
+|Text Annotation|On progress|
+|Mobile Version Initialisation|On progress|
+|Searching|On progress|
+|Deliverable|Status For Milestone 1|
 | ------ | ------ |
 |Authentication with JWT|Completed|
 |Create user and event models and APIs|Completed|
@@ -15,8 +31,6 @@
 |Event Detail & Creation Page|Completed|
 |User Profile Page|Completed|
 |Desktop Web Design|Completed|
-|Building Android App|Not Complete|
-|Comments|Completed|
 |NodeJS Architecture Design and Setup|Completed|
 |Deployment|Completed|
 
