@@ -532,6 +532,7 @@ other.
 ## Design
 
 ## Project Plan
+[Plan](https://prod.teamgantt.com/gantt/schedule/?ids=1068242&public_keys=FEDRISmQt6FI&zoom=d100&font_size=12&estimated_hours=0&assigned_resources=1&percent_complete=1&documents=0&comments=0&col_width=355&menu_view=1&resource_filter=1&name_in_bar=0&name_next_to_bar=1&resource_names=1#user=&company=&custom=&date_filter=&hide_completed=false&color_filter=&ids=1068242)
 ## Code structure and Group Process
 **Teams, Workflow and General Overview** In the project we have two main teams. One for frontend and one for backend. 
 We have two types of meetings: 
@@ -555,7 +556,8 @@ We are using several tools for different areas of our development process from c
 * **Communication:** We try to use github issues as a platform to distribute the tasks. In order to make it efficient we use labels. Also, for urgent issues we use whatsapp.
 ### Development (Frameworks/Stack)
 1) **Frontend**
-    *  
+    * Ionic/Angular: Angular is a single page web application developed by google, it has modular structure which makes it having good performance. 
+    * Jwt Authentication: We use Json Web Token for authentication. 
 2) **Backend**
     * NodeJs: Nodejs is our server side strategy for this application. We use express framework for the backend. Express is very handy for api and basic server development.
     * Mongo Db: We are using mongodb nosql database to hold our models and all kinds of data. After a discussion we decided that using a nosql database would be much better for horizontal scaling.
