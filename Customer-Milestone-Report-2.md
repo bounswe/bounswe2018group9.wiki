@@ -33,10 +33,10 @@ In backend, we desire to have a concise as well as flexible architecture enablin
 
 #### Frontend Structure
 In frontend, we designed a very comprehensive architecture in terms of performance issues that will arise in the near future, being scalable and modularity in the previous milestone. In this milestone we handled the frontend styling including event creation, event detail and feed pages. We also add new features such as profile page including a (settings page and a timeline page), public profile pages of users and being able to be followed (both at the early stages of development), searching events and users feature (again at the early stages of development). Events can be searched according to : 
-1 - Time
-2 - Content(keyword)
-3 - Location
-4 - Tags
+1. Time
+1. Content(keyword)
+1. Location
+1. Tags
 and selecting multiple filters (like time and location) will be included in the future development.
 
 Also in feed, we changed the structure completely and added comment posts(not events just comment). We allow users to see comments, votes, summary of events in feed.
@@ -59,7 +59,7 @@ Coming to profile page, we allow users to add/change/delete their personal infor
 | Ümit Yolcu |  |
 | Yusuf Kalaycı |  |
 | Nazmican Çalık |  |
-| Serkan Özel | |
+| Serkan Özel |THE FOLLOWING ARE ALL FRONTEND PARTS Profile page: settings(almost full page, backend linked), timeline(trivial page), public profile; Following: in public profile page; Searching: 4 options for event: Time, Location, Keyword, Tags(Backend not finished yet), User search by username(not linked yet)|
 
 ## Requirements
 
