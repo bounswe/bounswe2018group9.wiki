@@ -50,16 +50,16 @@ Coming to profile page, we allow users to add/change/delete their personal infor
 
 | Person | Coding Summary |
 | ------ | ------ |
-| Didem Öngü | |
-| Kemal Tulum |  |
-| Oğuz Kaan Yüksel |  |
-| İlyas Demirkıran |  |
-| Gökhan Tekel |  |
-| Özgür Akaoğlu |  |
-| Ümit Yolcu |  |
-| Yusuf Kalaycı |  |
-| Nazmican Çalık |  |
-| Serkan Özel |THE FOLLOWING ARE ALL FRONTEND PARTS Profile page: settings(almost full page, backend linked), timeline(trivial page), public profile; Following: in public profile page; Searching: 4 options for event: Time, Location, Keyword, Tags(Backend not finished yet), User search by username(not linked yet)|
+| Didem Öngü |FRONTEND- |
+| Kemal Tulum |FRONTEND-  |
+| Oğuz Kaan Yüksel |FRONTEND-  |
+| İlyas Demirkıran |FRONTEND-  |
+| Gökhan Tekel |BACKEND-  |
+| Özgür Akaoğlu |BACKEND-  |
+| Ümit Yolcu |BACKEND-  |
+| Yusuf Kalaycı | BACKEND- Profile page user missing information updated(Birth,Nationality etc.),Location data model is created,Location Endpoints,Vote data model created,Vote Endpoints,Jwt Token Bug Resolved,User name field change done,Code review for the project done,Some part of Event Data Model testing done,Searching is not yet implemented but research infrastructures is done.    |
+| Nazmican Çalık |BACKEND-  |
+| Serkan Özel |FRONTEND- Profile page: settings(almost full page, backend linked), timeline(trivial page), public profile; Following: in public profile page; Searching: 4 options for event: Time, Location, Keyword, Tags(Backend not finished yet), User search by username(not linked yet)|
 
 ## Requirements
 
