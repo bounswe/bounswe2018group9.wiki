@@ -52,7 +52,7 @@ Coming to profile page, we allow users to add/change/delete their personal infor
 | ------ | ------ |
 | Didem Öngü |FRONTEND- |
 | Kemal Tulum |FRONTEND-  |
-| Oğuz Kaan Yüksel |FRONTEND-  |
+| Oğuz Kaan Yüksel |Configuration of continuous integration & continuous deployment, client data model initialization, mobile platform initialization, backend linting setup, refactor some of the backend code, frontend comment & event card interfaces, media interfaces|
 | İlyas Demirkıran |FRONTEND-  |
 | Gökhan Tekel |BACKEND-  |
 | Özgür Akaoğlu |BACKEND-  |
