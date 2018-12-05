@@ -29,7 +29,9 @@ Our implementations for this milestone as follows:
 ## Evaluation of the status of Deliverables
 
 #### Backend Structure
-In backend, we desire to have a concise as well as flexible architecture enabling creating models for abstraction of data and dividing the code into modules via controllers. The current architecture is, for now, sufficient for creating our event share platform, Actopus. Moreover, all the backend deliverables are successfully completed in previous milestone.For this milestone, we prepared structure that will help us to extend the code. We finalized data endpoints for the user and event. We tested the endpoints via Postman. 
+In backend, we desire to have a concise as well as flexible architecture enabling creating models for abstraction of data and dividing the code into modules via controllers. The current architecture is, for now, sufficient for creating our event share platform, Actopus. Moreover, all the backend deliverables are successfully completed in previous milestone. For this milestone, we prepared structure that will help us to extend the code.  
+
+Attendance, follow and comment endpoints have been extensively tested for function and validation. Location, attendance, comment and vote data structures have been finalized.
 
 #### Frontend Structure
 In frontend, we designed a very comprehensive architecture in terms of performance issues that will arise in the near future, being scalable and modularity in the previous milestone. In this milestone we handled the frontend styling including event creation, event detail and feed pages. We also add new features such as profile page including a (settings page and a timeline page), public profile pages of users and being able to be followed (both at the early stages of development), searching events and users feature (again at the early stages of development). Events can be searched according to : 
@@ -59,7 +61,7 @@ User Experience will write here(Kemal Tulum)
 | İlyas Demirkıran |FRONTEND-  |
 | Gökhan Tekel |BACKEND-  |
 | Özgür Akaoğlu |BACKEND-  |
-| Ümit Yolcu |BACKEND- AWS Deployment ,Circle CI Deployment .....  |
+| Ümit Yolcu |Circle CI configuration file and update script with ssh keys, User endpoints testing and documentation, Attendance endpoints testing and documentation, Media data model, attendance endpoints finalisation, configuration of backend for deployment on ports 80 and 3000|
 | Yusuf Kalaycı | BACKEND- Profile page user missing information updated(Birth,Nationality etc.),Location data model is created,Location Endpoints,Vote data model created,Vote Endpoints,Jwt Token Bug Resolved,User name field change done,Code review for the project done,Some part of Event Data Model testing done,Searching is not yet implemented but research infrastructures is done.    |
 | Nazmican Çalık |BACKEND- User follow/unfollow, User Attendance, Testing Event Data Models, Testing User Data Models ....... |
 | Serkan Özel |FRONTEND- Profile page: settings(almost full page, backend linked), timeline(trivial page), public profile; Following: in public profile page; Searching: 4 options for event: Time, Location, Keyword, Tags(Backend not finished yet), User search by username(not linked yet)|
