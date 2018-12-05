@@ -29,7 +29,7 @@ Our implementations for this milestone as follows:
 ## Evaluation of the status of Deliverables
 
 #### Backend Structure
-In backend, we desire to have a concise as well as flexible architecture enabling creating models for abstraction of data and dividing the code into modules via controllers. The current architecture is, for now, sufficient for creating our event share platform, Actopus. Moreover, all the backend deliverables are successfully completed in previous milestone.For this milestone, we prepared structure will help us to extend the code. We finalized data endpoints for the user and event. We tested the endpoints via Postman. 
+In backend, we desire to have a concise as well as flexible architecture enabling creating models for abstraction of data and dividing the code into modules via controllers. The current architecture is, for now, sufficient for creating our event share platform, Actopus. Moreover, all the backend deliverables are successfully completed in previous milestone.For this milestone, we prepared structure that will help us to extend the code. We finalized data endpoints for the user and event. We tested the endpoints via Postman. 
 
 #### Frontend Structure
 In frontend, we designed a very comprehensive architecture in terms of performance issues that will arise in the near future, being scalable and modularity in the previous milestone. In this milestone we handled the frontend styling development, add new features such as media upload, event creation innovations etc.
