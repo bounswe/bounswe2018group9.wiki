@@ -32,16 +32,25 @@ Our implementations for this milestone as follows:
 In backend, we desire to have a concise as well as flexible architecture enabling creating models for abstraction of data and dividing the code into modules via controllers. The current architecture is, for now, sufficient for creating our event share platform, Actopus. Moreover, all the backend deliverables are successfully completed in previous milestone.For this milestone, we prepared structure that will help us to extend the code. We finalized data endpoints for the user and event. We tested the endpoints via Postman. 
 
 #### Frontend Structure
-In frontend, we designed a very comprehensive architecture in terms of performance issues that will arise in the near future, being scalable and modularity in the previous milestone. In this milestone we handled the frontend styling development, add new features such as media upload, event creation innovations etc.
+In frontend, we designed a very comprehensive architecture in terms of performance issues that will arise in the near future, being scalable and modularity in the previous milestone. In this milestone we handled the frontend styling including event creation, event detail and feed pages. We also add new features such as profile page including a (settings page and a timeline page), public profile pages of users and being able to be followed (both at the early stages of development), searching events and users feature (again at the early stages of development). Events can be searched according to : 
+1 - Time
+2 - Content(keyword)
+3 - Location
+4 - Tags
+and selecting multiple filters (like time and location) will be included in the future development.
 
+Also in feed, we changed the structure completely and added comment posts(not events just comment). We allow users to see comments, votes, summary of events in feed.
+
+Coming to profile page, we allow users to add/change/delete their personal information on settings page. These information consist of name, birth date, e-mail, interests, nationality, city. On the other hand, the timeline page is just empty, there will be events that logged-in user has attended.
 ### User Experience
+
 
 ## Summary of Coding Work Done
 
 
 | Person | Coding Summary |
 | ------ | ------ |
-| Didem Öngü |  |
+| Didem Öngü | |
 | Kemal Tulum |  |
 | Oğuz Kaan Yüksel |  |
 | İlyas Demirkıran |  |
@@ -51,6 +60,7 @@ In frontend, we designed a very comprehensive architecture in terms of performan
 | Yusuf Kalaycı |  |
 | Nazmican Çalık |  |
 | Serkan Özel | |
+
 ## Requirements
 
 ### 1. Functional Requirements
