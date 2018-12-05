@@ -56,9 +56,9 @@ Coming to profile page, we allow users to add/change/delete their personal infor
 | İlyas Demirkıran |FRONTEND-  |
 | Gökhan Tekel |BACKEND-  |
 | Özgür Akaoğlu |BACKEND-  |
-| Ümit Yolcu |BACKEND-  |
+| Ümit Yolcu |BACKEND- AWS Deployment ,Circle CI Deployment .....  |
 | Yusuf Kalaycı | BACKEND- Profile page user missing information updated(Birth,Nationality etc.),Location data model is created,Location Endpoints,Vote data model created,Vote Endpoints,Jwt Token Bug Resolved,User name field change done,Code review for the project done,Some part of Event Data Model testing done,Searching is not yet implemented but research infrastructures is done.    |
-| Nazmican Çalık |BACKEND-  |
+| Nazmican Çalık |BACKEND- User follow/unfollow, User Attendance, Testing Event Data Models, Testing User Data Models ....... |
 | Serkan Özel |FRONTEND- Profile page: settings(almost full page, backend linked), timeline(trivial page), public profile; Following: in public profile page; Searching: 4 options for event: Time, Location, Keyword, Tags(Backend not finished yet), User search by username(not linked yet)|
 
 ## Requirements
