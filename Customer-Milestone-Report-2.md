@@ -47,8 +47,8 @@ Coming to profile page, we allow users to add/change/delete their personal infor
 ### User Experience
 User Experience will write here(Kemal Tulum)
 
-### AWS Deployment & Circle CI Deployment
-Ümit Yolcu
+### Digital Ocean Deployment via Circle CI
+We had deployed the project by hand in our Digital Ocean server. We wanted to use Circle CI for automatic testing and deployment. We generated SSH keys in order to have easier access to the server. We configured Circle CI to have different jobs for building, testing and deployment. We had problems with SSH keys and starting the server as a background service so that deployment can be completed. 
 
 ## Summary of Coding Work Done
 
