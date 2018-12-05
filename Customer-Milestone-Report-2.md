@@ -8,21 +8,21 @@ Our implementations for this milestone as follows:
 ## Status of Deliverables
 |Deliverable|Status For Milestone 2|
 | ------ | ------ |
-|Amazon(AWS) Deployment|Completed|
-|Circle CI Deployment|Completed|
-|Multimedia Usage|On Progress|
-|Event Location|On progress|
+|DigitalOcean Deployment|Completed|
+|Circle CI Configuration|Completed|
+|Multimedia Usage|In progress|
+|Event Location|In progress|
 |Event Comments|Completed|
-|Event Vote|On Progress|
+|Event Vote|Implemented|
 |Event Attendance|Completed|
 |Event Tags|Completed|
 |User Interests|Completed|
 |User Follow|Completed|
 |User Profile Page|Completed|
-|Text Annotation|On progress|
-|Mobile Version Initialization|On progress|
+|Text Annotation|In progress|
+|Mobile Version Initialization|In progress|
 |Searching|On progress|
-|Backend Transferring Heroku to AWS|Completed|
+|Backend Transferring Heroku to DigitalOcean|Completed|
 |Frontend Styling Development|Completed|
 
 
