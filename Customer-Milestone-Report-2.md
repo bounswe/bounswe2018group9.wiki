@@ -45,7 +45,11 @@ Also in feed, we changed the structure completely and added comment posts(not ev
 
 Coming to profile page, we allow users to add/change/delete their personal information on settings page. These information consist of name, birth date, e-mail, interests, nationality, city. On the other hand, the timeline page is just empty, there will be events that logged-in user has attended.
 ### User Experience
-User Experience will write here(Kemal Tulum)
+Ceyda Beylice is our user in the milestone scanerio;
+* User can create event with image and with whole other necessary staff
+* User can make comment under the events
+* User can follow/unfollow other users
+* User can see the new cosy frontend styling
 
 ### Digital Ocean Deployment via Circle CI
 We had deployed the project by hand in our Digital Ocean server. We wanted to use Circle CI for automatic testing and deployment. We generated SSH keys in order to have easier access to the server. We configured Circle CI to have different jobs for building, testing and deployment. We had problems with SSH keys and starting the server as a background service so that deployment can be completed. 
