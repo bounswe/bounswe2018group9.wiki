@@ -60,7 +60,7 @@ We had deployed the project by hand in our Digital Ocean server. We wanted to us
 | Person | Coding Summary |
 | ------ | ------ |
 | Didem Öngü |FRONTEND- |
-| Kemal Tulum |FRONTEND-  |
+| Kemal Tulum |Overall design of the frontend pages. The logic and the design of the pages of event-detail, event-card, event-create. Attendance, Voting, Commenting functionalities with their logic, interfaces, designs   |
 | Oğuz Kaan Yüksel |Configuration of continuous integration & continuous deployment, client data model initialization, mobile platform initialization, backend linting setup, refactor some of the backend code, frontend comment & event card interfaces, media interfaces|
 | İlyas Demirkıran |FRONTEND-  |
 | Gökhan Tekel |BACKEND-  |
