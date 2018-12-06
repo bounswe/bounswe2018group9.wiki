@@ -63,7 +63,7 @@ We had deployed the project by hand in our Digital Ocean server. We wanted to us
 | Kemal Tulum |Overall design of the frontend pages. The logic and the design of the pages of event-detail, event-card, event-create. Attendance, Voting, Commenting functionalities with their logic, interfaces, designs   |
 | Oğuz Kaan Yüksel |Configuration of continuous integration & continuous deployment, client data model initialization, mobile platform initialization, backend linting setup, refactor some of the backend code, frontend comment & event card interfaces, media interfaces|
 | İlyas Demirkıran |FRONTEND-  |
-| Gökhan Tekel |BACKEND-  |
+| Gökhan Tekel |Taking information about email service.Authentication Email,Sending user an email to update the password |
 | Özgür Akaoğlu |Documenting related endpoints for testing, and actual testing of attendance, vote and event related endpoints.  Reseraching express body validation for response's body validation.|
 | Ümit Yolcu |Circle CI configuration file and update script with ssh keys, User endpoints testing and documentation, Attendance endpoints testing and documentation, Media data model, attendance endpoints finalisation, configuration of backend for deployment on ports 80 and 3000|
 | Yusuf Kalaycı | BACKEND- Profile page user missing information updated(Birth,Nationality etc.),Location data model is created,Location Endpoints,Vote data model created,Vote Endpoints,Jwt Token Bug Resolved,User name field change done,Code review for the project done,Some part of Event Data Model testing done,Searching is not yet implemented but research infrastructures is done.    |
