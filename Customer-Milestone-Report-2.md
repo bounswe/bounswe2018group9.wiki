@@ -67,7 +67,7 @@ We had deployed the project by hand in our Digital Ocean server. We wanted to us
 | Özgür Akaoğlu |Documenting related endpoints for testing, and actual testing of attendance, vote and event related endpoints.  Reseraching express body validation for response's body validation.|
 | Ümit Yolcu |Circle CI configuration file and update script with ssh keys, User endpoints testing and documentation, Attendance endpoints testing and documentation, Media data model, attendance endpoints finalisation, configuration of backend for deployment on ports 80 and 3000|
 | Yusuf Kalaycı | BACKEND- Profile page user missing information updated(Birth,Nationality etc.),Location data model is created,Location Endpoints,Vote data model created,Vote Endpoints,Jwt Token Bug Resolved,User name field change done,Code review for the project done,Some part of Event Data Model testing done,Searching is not yet implemented but research infrastructures is done.    |
-| Nazmican Çalık |BACKEND- User follow/unfollow, User Attendance, Testing Event Data Models, Testing User Data Models ....... |
+| Nazmican Çalık |BACKEND- User Follow/Unfollow, Event Data model refactor (comments,vote model,attendance model) Subschemas are added. Tested event data model, resolved bugs. Search architecture |
 | Serkan Özel |FRONTEND- Profile page: settings(almost full page, backend linked), timeline(trivial page), public profile; Following: in public profile page; Searching: 4 options for event: Time, Location, Keyword, Tags(Backend not finished yet), User search by username(not linked yet)|
 
 ## Requirements
