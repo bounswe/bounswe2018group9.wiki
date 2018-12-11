@@ -1,4 +1,4 @@
-**Checkout [Actopus Alpha](https://boun-actopus.herokuapp.com).**
+**Checkout [Actopus Alpha](http://46.101.223.116).**
 
 ## :hourglass: Timeline
 
