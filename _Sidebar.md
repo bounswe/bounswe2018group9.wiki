@@ -21,5 +21,5 @@
 
 ### Products
 
-* :octopus: [Actopus Alpha](https://boun-actopus.herokuapp.com)
+* :octopus: [Actopus Alpha](http://46.101.223.116)
 * :flags: [Twitter API](http://bounswegroup9api-env.2xbnu7imzw.eu-west-1.elasticbeanstalk.com/)
