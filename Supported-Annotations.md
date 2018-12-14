@@ -17,4 +17,11 @@ For annotations in Actopus, we will use the model this way:
 * There will be exactly 1 target per annotation.
 * The target's IRI('source' field) will be the URL to the web page of the object the user is annotating. For an event, for example, it will be http:/..../events/:eventid
 * The target's selector will be of type XPathSelector and will select the annotated part of the object(description, images, artists, location).
-* The selector that refines the target's selector will be a Text Position selector or a Fragment selector that acts on text or image. 
+* The selector that refines the target's selector will be a Text Position selector or a Fragment selector that acts on text or image.
+
+
+# 3. References
+* [Web Annotation Data Model](https://www.w3.org/TR/2017/REC-annotation-model-20170223/#range-selector)
+* Document to consult for body formats: http://www.iana.org/assignments/media-types/media-types.xhtml
+* Document to consult for body languages: https://www.w3.org/International/articles/language-tags/
+* Document to consult for fragment selectors: http://www.w3.org/TR/media-frags/
