@@ -2,8 +2,7 @@
  
 Our annotation data model is composed of many data schemas. 
 
-**1.1. Annotation Data Model**//
-**Fields:**
+**1.1. Annotation Data Model Fields:**
 1. '@context':
 * Type: String
 * Required: True
@@ -19,8 +18,7 @@ Our annotation data model is composed of many data schemas.
 * Type: [SpecificResourceSchema]
 * Required: True
 
-**1.2. BodySchema Data Schema**
-**Fields:**
+**1.2. BodySchema Data Schema Fields:**
 1. 'format':
 * Type: String
 * Required: False
@@ -40,8 +38,7 @@ BodySchema schema is discriminated by type field into two different objects for 
 For type:'TextualBody', we have a required field 'value' of type String.
 For type:'Image', we have a required field 'id' of type String.
 
-** 1.3. SpecificResourceSchema Data Schema **
-** Fields: **
+**1.3. SpecificResourceSchema Data Schema Fields:**
 1. 'source':
 * Type: String
 * Required: True
@@ -50,8 +47,7 @@ For type:'Image', we have a required field 'id' of type String.
 * Type: RefinedSelectorSchema
 * Required: True
 
-** 1.4. RefinedSelectorSchema Data Schema **
-** Fields: **
+**1.4. RefinedSelectorSchema Data Schema Fields:**
 1. 'refinedBy':
 * Type: SelectorSchema
 * Required : False
@@ -66,20 +62,20 @@ For types discriminated with type:'FragmentSelector' we have required field 'val
  
 
 # 2. Endpoints
-** 2.1. POST /api/annotations **
+**2.1. POST /api/annotations**
 This endpoint is used for creating an annotation. Request body should be in accordance with the data model explained above.
 
-** 2.2. GET /api/annotations/:id **
+**2.2. GET /api/annotations/:id**
 This endpoint is used for reading an annotation with id=:id from the database.
 
-** 2.3. PUT /api/annotations/:id **
+**2.3. PUT /api/annotations/:id**
 This endpoint is used for updating an annotation with id=:id from the database. Request body should be in accordance with the data model explained above.
 
-** 2.4. DELETE /api/annotations/:id **
+**2.4. DELETE /api/annotations/:id**
 This endpoint is used for deleting an annotation with id=:di from the database.
 
 # 3. Supported Annotations
-** 3.1. Body **
+**3.1. Body**
 We support annotations with no body. If there is a body, it should be an array of TextualBody objects or Image type External Web Resources. These types will be used to annotate objects with text and image respectively in our platform.
 
 Note that even if we will not be using these in our platform, the backend annotation data model supports all External Web Resources with single or no language.
