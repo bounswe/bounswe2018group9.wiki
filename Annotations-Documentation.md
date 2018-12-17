@@ -80,7 +80,7 @@ We support annotations with no body. If there is a body, it should be an array o
 
 Note that even if we will not be using these in our platform, the backend annotation data model supports all External Web Resources with single or no language.
 
-**3.2. Target**s
+**3.2. Target**
 As targets, we only support Specific Resources.
 
 We support  Fragment Selectors, XPath Selectors and Text Position Selectors. We also let this selector be refined by one selector. This second selector can be one of the listed types.
