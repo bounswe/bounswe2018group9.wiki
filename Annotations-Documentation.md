@@ -1,9 +1,9 @@
 # 1. Data Model
-
+ 
 Our annotation data model is composed of many data schemas. 
 
-** 1.1. Annotation Data Model **
-** Fields: **
+**1.1. Annotation Data Model**
+**Fields:**
 1. '@context':
 * Type: String
 * Required: True
@@ -19,8 +19,8 @@ Our annotation data model is composed of many data schemas.
 * Type: [SpecificResourceSchema]
 * Required: True
 
-** 1.2. BodySchema Data Schema **
-** Fields: **
+**1.2. BodySchema Data Schema**
+**Fields:**
 1. 'format':
 * Type: String
 * Required: False
