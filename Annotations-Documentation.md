@@ -2,7 +2,7 @@
  
 Our annotation data model is composed of many data schemas. 
 
-**1.1. Annotation Data Model**
+**1.1. Annotation Data Model**//
 **Fields:**
 1. '@context':
 * Type: String
