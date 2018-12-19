@@ -49,11 +49,14 @@
 * Frontend doesn't show the followers and followed users.
 
 ## Deadlines
-
-* Ümit Yolcu - Annotation Pages & Annotation Container - 25.12.2018
-* Nazmican Çalık - Code Review & Refactor in Backend & Media Endpoints Refactor - 23.12.2018
-* Nazmican Çalık - Feed Content Redesign - 28.12.2018
-* Yusuf Kalaycı - Attendance Endpoints Tests & Fix - 25.12.2018
-* Oğuz Kaan Yüksel - Location frontend finalization & Backend Frontend Integration  - 21.12.2018
-* Serkan Özel - Solve the bug on the signin page design & Annotation Backend Connection - 21.12.2018
-* İlyas Demirkıran - Profile Page Finalization - 28.12.2018
+|    ID    | Who | What | Deadline |
+| :------: | :-: | :--: | :------: |
+| **4.1.** | Galip Ümit Yolcu | Annotation Pages | Tuesday 25 December |
+| **4.1.** | Galip Ümit Yolcu | Annotation Protocol Research and Implementation | Tuesday 25 December |
+| **4.2.** | Nazmican Çalık | Review and refactor Media endpoints | Sunday 23 December |
+| **4.3.** | Nazmican Çalık | Review and refactor Annotations endpoints | Sunday 23 December |
+| **4.4.** | Nazmican Çalık | Feed content redesign | Friday 28 December |
+| **4.5.** | Yusuf Kalaycı | Attendance endpoints tests and fix | Tuesday 25 December |
+| **4.6.** | Serkan Özel | Solve bug in sign in page | Friday 21 December |
+| **4.7.** | Serkan Özel | Annotation Backend connection | Saturday 22 December |
+| **4.8.** | İlyas Demirkıran | Profile page finalisation | Friday 28 December |
