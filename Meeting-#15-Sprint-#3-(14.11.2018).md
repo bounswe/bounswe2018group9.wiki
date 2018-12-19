@@ -4,7 +4,14 @@
 * Date: 14.11.2018
 * Time: 16:00 - 17:15
 
-## 2.Attendees
+## 2. Attendees
+* Didem Öngü
+* Nazmican Çalık
+* Gökhan Tekel
+* Yusuf Kalaycı
+* Kemal Tulum
+* Galip Ümit Yolcu
+* Oğuz Kaan Yüksel
 
 ## 3. Agenda
 
