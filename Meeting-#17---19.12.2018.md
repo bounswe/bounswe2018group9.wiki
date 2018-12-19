@@ -51,7 +51,7 @@
 ## Deadlines
 |    ID    | Who | What | Deadline |
 | :------: | :-: | :--: | :------: |
-| **4.1.** | Galip Ümit Yolcu | Annotation Pages | Tuesday 25 December |
+| **4.1.** | Galip Ümit Yolcu | Annotation server endpoints specification and refactor | Tuesday 25 December |
 | **4.2.** | Galip Ümit Yolcu | Annotation Protocol Research and Implementation | Tuesday 25 December |
 | **4.3.** | Nazmican Çalık | Review and refactor Media endpoints | Sunday 23 December |
 | **4.4.** | Nazmican Çalık | Review and refactor Annotations endpoints | Sunday 23 December |
