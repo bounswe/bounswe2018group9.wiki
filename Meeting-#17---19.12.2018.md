@@ -1,4 +1,19 @@
 # Meeting Notes
+
+## Details
+
+* Location: BM
+* Date: 19.12.2018
+* Time 16:10 - 17:20
+
+### Attendees 
+
+* Yusuf Kalaycı
+* Ümit Yolcu
+* Serkan Özel
+* Oğuz Kaan Yüksel
+* Nazmican Çalık
+
 ## Agenda
 
 * Annotation endpoint conventions
@@ -10,14 +25,6 @@
 * Location Frontend Interface
 * Feed Material Change
 * Missing Frontend Features are discussed.
-
-## Attendees 
-
-* Yusuf Kalaycı
-* Ümit Yolcu
-* Serkan Özel
-* Oğuz Kaan Yüksel
-* Nazmican Çalık
 
 ## Discussion
 
