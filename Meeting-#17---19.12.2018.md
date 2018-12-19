@@ -52,11 +52,13 @@
 |    ID    | Who | What | Deadline |
 | :------: | :-: | :--: | :------: |
 | **4.1.** | Galip Ümit Yolcu | Annotation Pages | Tuesday 25 December |
-| **4.1.** | Galip Ümit Yolcu | Annotation Protocol Research and Implementation | Tuesday 25 December |
-| **4.2.** | Nazmican Çalık | Review and refactor Media endpoints | Sunday 23 December |
-| **4.3.** | Nazmican Çalık | Review and refactor Annotations endpoints | Sunday 23 December |
-| **4.4.** | Nazmican Çalık | Feed content redesign | Friday 28 December |
-| **4.5.** | Yusuf Kalaycı | Attendance endpoints tests and fix | Tuesday 25 December |
-| **4.6.** | Serkan Özel | Solve bug in sign in page | Friday 21 December |
-| **4.7.** | Serkan Özel | Annotation Backend connection | Saturday 22 December |
-| **4.8.** | İlyas Demirkıran | Profile page finalisation | Friday 28 December |
+| **4.2.** | Galip Ümit Yolcu | Annotation Protocol Research and Implementation | Tuesday 25 December |
+| **4.3.** | Nazmican Çalık | Review and refactor Media endpoints | Sunday 23 December |
+| **4.4.** | Nazmican Çalık | Review and refactor Annotations endpoints | Sunday 23 December |
+| **4.5.** | Nazmican Çalık | Feed content redesign | Friday 28 December |
+| **4.6.** | Yusuf Kalaycı | Attendance endpoints tests and fix | Tuesday 25 December |
+| **4.7.** | Serkan Özel | Solve bug in sign in page | Friday 21 December |
+| **4.8.** | Serkan Özel | Annotation Backend connection | Saturday 22 December |
+| **4.9.** | İlyas Demirkıran | Profile page finalization | Friday 28 December |
+| **4.10.** | Oğuz Kaan Yüksel | Location frontend finalization | Friday 21 December |
+| **4.11.** | Oğuz Kaan Yüksel | Backend Frontend Integration | Friday 21 December |
