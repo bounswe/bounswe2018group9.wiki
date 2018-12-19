@@ -32,7 +32,7 @@
 * Last sections of the W3 Web Annotations Data Model document has to be inspected again. Protocol document should be read to shed light on questions about annotation servers.
 * Attendance endpoints finalization is discussed. They will be tested and fixed if necessary.
 * Location search interface will be finalized.
-* Currently, we have different update endpoints for each media point. This is not good practice. Media endpoint implementations will be refactored. 
+* Currently, we have different update endpoints for each media point. This is not good practice. Media endpoints will be refactored. 
 * Feed is decided to include some comments
 * We need to fix trivial bugs and implement trivial functionalities before the last presentation! We have made a list of some of these:
 
