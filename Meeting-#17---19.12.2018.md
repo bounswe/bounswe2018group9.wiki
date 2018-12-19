@@ -29,9 +29,10 @@
 ## Discussion
 
 * We had a confusion about how to create, store and serve annotation id's. We came to a consensus. 
-* Last parts of W3 Web Annotations Data Model document has to be inspected again. Protocol document should be read to shed light on questions about annotation servers.
+* Last sections of the W3 Web Annotations Data Model document has to be inspected again. Protocol document should be read to shed light on questions about annotation servers.
 * Attendance endpoints finalization is discussed. They will be tested and fixed if necessary.
-* Location search interface will be finalized. 
+* Location search interface will be finalized.
+* Media endpoint implementations will be refactored. 
 * Feed is decided to include some comments
 * We need to fix trivial bugs and implement trivial functionalities before the last presentation! We have made a list of some of these:
 
