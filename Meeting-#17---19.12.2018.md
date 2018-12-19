@@ -4,7 +4,7 @@
 
 * Location: BM
 * Date: 19.12.2018
-* Time 16:10 - 17:20
+* Time 16:10 - 17:30
 
 ### Attendees 
 
@@ -28,12 +28,12 @@
 
 ## Discussion
 
-* Annotation id's are decided. 
-* Annotations w3 protocols had to be read again.
-* Attendance endpoints finalization discussed decided on tests & fix.
-* Location search interface has to be finalized. 
+* We had a confusion about how to create, store and serve annotation id's. We came to a consensus. 
+* Last parts of W3 Web Annotations Data Model document has to be inspected again. Protocol document should be read to shed light on questions about annotation servers.
+* Attendance endpoints finalization is discussed. They will be tested and fixed if necessary.
+* Location search interface will be finalized. 
 * Feed is decided to include some comments
-* Bug fixing about the project is discussed.
+* We need to fix trivial bugs and implement trivial functionalities before the last presentation! We have made a list of some of these:
 
 ### Missing Features In the Frontend
 
@@ -46,7 +46,7 @@
 * Vote Buttons are not working
 * Comments button is not working
 * Follow/Unfollow is not working
-* Frontend doesn't show the followers and followed users.
+* Frontend doesn't show the followers and followed users or number of followers or followed users.
 
 ## Deadlines
 |    ID    | Who | What | Deadline |
