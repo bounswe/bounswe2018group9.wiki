@@ -20,7 +20,7 @@
 * Search Parameters Finalization 
 * Attendance Endpoints Finalization
 * Media Endpoints Finalization
-* Frontend - Backend Sync
+* Frontend - Backend Synchronisation
 * Meeting Documents Refinement
 * Location Frontend Interface
 * Feed Material Change
