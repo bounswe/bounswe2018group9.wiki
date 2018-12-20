@@ -35,10 +35,10 @@
 | **4.19.** | Galip Ümit Yolcu | Annotation CRUD | High | Tuesday 18 December |
 | **4.20.** | Galip Ümit Yolcu | Annotation Validation | High | Tuesday 18 December |
 | **4.21.** | Galip Ümit Yolcu | Annotation Document | Medium | Tuesday 18 December |
-| **4.22.** | Oğuz Kaan Yüksel | Annotations selector selection for frontend | Tuesday 18 December |
-| **4.23.** | Kemal Tulum | Annotorius | Tuesday 18 December |
-| **4.24.** | Serkan Özel | Frontend - Annotation-able Text Directive | Tuesday 18 December |
-| **4.25.** | Serkan Özel | Frontend - Annotation-able Image Directive | Tuesday 18 December |
+| **4.22.** | Oğuz Kaan Yüksel | Annotations selector selection for frontend | High | Tuesday 18 December |
+| **4.23.** | Kemal Tulum | Annotorius | High | Tuesday 18 December |
+| **4.24.** | Serkan Özel | Frontend - Annotation-able Text Directive | High | Tuesday 18 December |
+| **4.25.** | Serkan Özel | Frontend - Annotation-able Image Directive | High | Tuesday 18 December |
 | **4.26.** | - | User vote functionality | High | Tuesday 18 December |
 | **4.27.** | Backend Team | Event vote endpoint tests | High | Tuesday 18 December |
 | **4.28.** | Kemal Tulum  | Frontend Styling Interface | High | Tuesday 18 December |
