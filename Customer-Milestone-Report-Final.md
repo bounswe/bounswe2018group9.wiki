@@ -6,53 +6,30 @@ This is the final milestone of our project.
 Our implementations for this milestone as follows:
 
 ## Status of Deliverables
-|Deliverable|Status For Milestone 2|
+|Deliverable|Status For Final Milestone |
 | ------ | ------ |
-|DigitalOcean Deployment|Completed|
-|Circle CI Configuration|Completed|
-|Multimedia Usage|In progress|
-|Event Location|In progress|
-|Event Comments|Completed|
+|Multimedia Usage|Copleted|
+|Event Location|Completed|
 |Event Vote|Implemented|
-|Event Attendance|Completed|
-|Event Tags|Completed|
-|User Interests|Completed|
-|User Follow|Completed|
-|User Profile Page|Completed|
-|Text Annotation|In progress|
-|Mobile Version Initialization|In progress|
-|Searching|On progress|
-|Backend Transferring Heroku to DigitalOcean|Completed|
+|Text Annotation|Completed|
+|Mobile Version|Completed|
+|Searching|Completed|
 |Frontend Styling Development|Completed|
 
 
 ## Evaluation of the status of Deliverables
 
 #### Backend Structure
-In backend, we desire to have a concise as well as flexible architecture enabling creating models for abstraction of data and dividing the code into modules via controllers. The current architecture is, for now, sufficient for creating our event share platform, Actopus. Moreover, all the backend deliverables are successfully completed in previous milestone. For this milestone, we prepared structure that will help us to extend the code.  
+In backend, we desire to have a concise as well as flexible architecture enabling creating models for abstraction of data and dividing the code into modules via controllers. The current architecture is, for now, sufficient for creating our event share platform, Actopus. Moreover, all the backend deliverables are successfully completed in previous milestones(Milestone #1 and Milestone #2). For this final milestone, we finalized all structure that will help us to extend the code and try to fix all bugs in the backend side.  
 
-Attendance, follow and comment endpoints have been extensively tested for function and validation. Location, attendance, comment and vote data structures have been finalized.
+The whole endpoints have been extensively tested for function and validation. The data structures for all of them have been finalized.
 
 #### Frontend Structure
-In frontend, we designed a very comprehensive architecture in terms of performance issues that will arise in the near future, being scalable and modularity in the previous milestone. In this milestone we handled the frontend styling including event creation, event detail and feed pages. We also add new features such as profile page including a (settings page and a timeline page), public profile pages of users and being able to be followed (both at the early stages of development), searching events and users feature (again at the early stages of development). Events can be searched according to : 
-1. Time
-1. Content(keyword)
-1. Location
-1. Tags
-and selecting multiple filters (like time and location) will be included in the future development.
 
-Also in feed, we changed the structure completely and added comment posts(not events just comment). We allow users to see comments, votes, summary of events in feed.
-
-Coming to profile page, we allow users to add/change/delete their personal information on settings page. These information consist of name, birth date, e-mail, interests, nationality, city. On the other hand, the timeline page is just empty, there will be events that logged-in user has attended.
 ### User Experience
-Ceyda Beylice is our user in the milestone scanerio;
-* User can create event with image and with whole other necessary staff
-* User can make comment under the events
-* User can follow/unfollow other users
-* User can see the new cosy frontend styling
 
-### Digital Ocean Deployment via Circle CI
-We had deployed the project by hand in our Digital Ocean server. We wanted to use Circle CI for automatic testing and deployment. We generated SSH keys in order to have easier access to the server. We configured Circle CI to have different jobs for building, testing and deployment. We had problems with SSH keys and starting the server as a background service so that deployment can be completed. 
+
+
 
 ## Summary of Coding Work Done
 
@@ -60,15 +37,15 @@ We had deployed the project by hand in our Digital Ocean server. We wanted to us
 | Person | Coding Summary |
 | ------ | ------ |
 | Didem Öngü |FRONTEND- |
-| Kemal Tulum |Overall design of the frontend pages. The logic and the design of the pages of event-detail, event-card, event-create. Attendance, Voting, Commenting functionalities with their logic, interfaces, designs   |
-| Oğuz Kaan Yüksel |Configuration of continuous integration & continuous deployment, client data model initialization, mobile platform initialization, backend linting setup, refactor some of the backend code, frontend comment & event card interfaces, media interfaces|
+| Kemal Tulum |FRONTEND-  |
+| Oğuz Kaan Yüksel |FRONTEND-|
 | İlyas Demirkıran |FRONTEND-  |
-| Gökhan Tekel |Taking information about email service.Authentication Email,Sending user an email to update the password |
-| Özgür Akaoğlu |Documenting related endpoints for testing, and actual testing of attendance, vote and event related endpoints.  Reseraching express body validation for response's body validation.|
-| Ümit Yolcu |Circle CI configuration file and update script with ssh keys, User endpoints testing and documentation, Attendance endpoints testing and documentation, Media data model, attendance endpoints finalisation, configuration of backend for deployment on ports 80 and 3000|
-| Yusuf Kalaycı | BACKEND- Profile page user missing information updated(Birth,Nationality etc.),Location data model is created,Location Endpoints,Vote data model created,Vote Endpoints,Jwt Token Bug Resolved,User name field change done,Code review for the project done,Some part of Event Data Model testing done,Searching is not yet implemented but research infrastructures is done.    |
-| Nazmican Çalık |BACKEND- User Follow/Unfollow, Event Data model refactor (comments,vote model,attendance model) Subschemas are added. Tested event data model, resolved bugs. Search architecture |
-| Serkan Özel |FRONTEND- Profile page: settings(almost full page, backend linked), timeline(trivial page), public profile; Following: in public profile page; Searching: 4 options for event: Time, Location, Keyword, Tags(Backend not finished yet), User search by username(not linked yet)|
+| Gökhan Tekel |BACKEND- |
+| Özgür Akaoğlu |BACKEND-|
+| Ümit Yolcu |BACKEND-|
+| Yusuf Kalaycı |BACKEND- |
+| Nazmican Çalık |BACKEND- |
+| Serkan Özel |FRONTEND- |
 
 ## Requirements
 
@@ -545,6 +522,7 @@ We already learned from the Cmpe 352 Fundamentals Of Software Engineering that s
 >Actopus-- Culture,adrenalin and friendship project for web and android
 Our project plan is as follows: 
 [Click Here to See Project Plan](https://prod.teamgantt.com/gantt/schedule/?ids=1068242&public_keys=FEDRISmQt6FI&zoom=d100&font_size=12&estimated_hours=0&assigned_resources=1&percent_complete=1&documents=0&comments=0&col_width=355&menu_view=1&resource_filter=1&name_in_bar=0&name_next_to_bar=1&resource_names=1#user=&company=&custom=&date_filter=&hide_completed=false&color_filter=&ids=1068242)
+
 ## Code structure and Group Process
 **Teams, Workflow and General Overview** In the project we have two main teams. One for frontend and one for backend. 
 We have two types of meetings: 
