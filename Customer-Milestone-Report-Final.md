@@ -8,7 +8,7 @@ Our implementations for this milestone as follows:
 ## Status of Deliverables
 |Deliverable|Status For Final Milestone |
 | ------ | ------ |
-|Multimedia Usage|Copleted|
+|Multimedia Usage|Completed|
 |Event Location|Completed|
 |Event Vote|Implemented|
 |Text Annotation|Completed|
@@ -26,7 +26,9 @@ The whole endpoints have been extensively tested for function and validation. Th
 
 #### Frontend Structure
 
-### User Experience
+### User Scenerio
+
+The user which name was Ümit is alrady registered user. One day he want to go a concert and sign in the Actopus via actopus account.He thought that this site is user friendly and whenever I entered Actopus, I can easily reach whatever I want. Then he search the concerts using search bar at the the top of the web page.When he was searching he used the “concert” tag. Then he found searched concert all around the world using “concert” tag but he lives in Istanbul so he need to minimize the area. He clicked the “Search this area” button on the right hand side and look at the events in Istanbul. But there were lots of event. His aim was attending a Jazz concert. Then he found Jazz Concert which name was “Caz Konseri - Ali Taylan Cemgil ve Olgun Acar” which created by Murat Ahtapot. He looked the details of event , the place of the Jazz concert is very convenient for him because of the location. The event was in the Karaköy/Istanbul. He click the attend button. Then he remembered that he he promise his best friend Oğuz about going concert. He send the link of the event via WhatsApp. Oğuz was not registered user of Actopus platform. He tried to write comment in event but he could not. Then he also tried attend the event for clicking the “Attend” button. And failed again. After that he recognized that he should register. Oğuz saw the home page of Actopus and he thought that the logo of Actopus is very creative, he tought that the legs of the octopus on the logo represent the communication between people. Then he click register and sign up the platform. Whenever he sign up, he saw the event which Ümit’s shared link. Then he write comment and also click the “Attend” button.
 
 
 
