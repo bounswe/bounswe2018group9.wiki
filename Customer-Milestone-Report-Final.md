@@ -556,4 +556,20 @@ We are using several tools for different areas of our development process from c
     * Mongoose: Mongoose is the npm package that we use for database object relation model. Mongoose makes it easy for us to interact with the database collections. (Save,delete,find etc.)
     * Passport Js: We use passport to handle the authentication, passport is a middleware npm package that can be used with different auth strategies (facebook, local, twitter etc), which makes the auth scalable.
     * mLab: Mlab is a cloud database hosting service. We use it to speed up development and also it makes database easily maintainable.
+### Database Backup
+We used mlab cloud database hosting service in our project.It is easily maintainable. And after the final demo we backup our database and migration manual is like this:
+The terminal commands as follows for our database backup:
+* **The password is hiden beacuse of security policy.** 
+#### For the exporting database binary format is;
+* mongodump -h ds141813.mlab.com:41813 -d actopus2018 -u admin -p ........... -o ActopusDatabase/actopus2018 
+#### For the exporting annotation collection json format is;
+*  mongoexport -h ds141813.mlab.com:41813 -d actopus2018 -c annotations -u admin -p .......... -o annotations.json
+#### For the exporting user collection json format is;
+*  mongoexport -h ds141813.mlab.com:41813 -d actopus2018 -c users -u admin -p .......... -o users.json
+#### For the exporting event collection json format is;
+*  mongoexport -h ds141813.mlab.com:41813 -d actopus2018 -c events -u admin -p .......... -o events.json
+#### For the exporting vote collection json format is;
+*  mongoexport -h ds141813.mlab.com:41813 -d actopus2018 -c votess -u admin -p .......... -o votes.json
+
+
     
