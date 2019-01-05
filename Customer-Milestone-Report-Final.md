@@ -45,7 +45,7 @@ The user which name was Ümit is alrady registered user. One day he want to go a
 | Gökhan Tekel |BACKEND- |
 | Özgür Akaoğlu |BACKEND-|
 | Ümit Yolcu |BACKEND-|
-| Yusuf Kalaycı |BACKEND- |
+| Yusuf Kalaycı |Attendance Endpoints Get and Post methods Tests and Fixes,General Bug Fixes,Database backup migration from mLab,Postman Collection Share,General Code Review,Edit User Unowned Events,Search about Express Query Validation,General Documentation of Customer Milestone #2 and Final,Readme.md final version with badges and some functionalities,Final Milestone Presentation preperation(.pptx format), |
 | Nazmican Çalık |BACKEND- |
 | Serkan Özel |FRONTEND- |
 
