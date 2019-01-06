@@ -596,9 +596,19 @@ Users can search users and events by content by entering the search text to the 
 #### 6. Sign Out
 Users sign out by clicking the Sign Out button at the top-right corner.
 
+### System Manual
+#### Backend Setup
+In order to get backend working, you have to install _node_. You can consult their [website](https://nodejs.org/en/) for instructions on how to do this for different operating systems.
 
-# Annotations Document
-# 1. Data Model
+After this, navigate to the _backend_ folder in terminal and run _npm install_
+
+Finally, run _npm run start:prod_ to run the server on PORT 80 and _npm run start:dev_ to run it on PORT 3000.
+
+#### Frontend Setup
+ In order to get the frontend up on its feet, you first need to install _angular_. After this, you need to install _ionic_. 
+
+### Annotations Document
+#### 1. Data Model
  
 Our annotation data model is composed of many data schemas. 
 
@@ -661,7 +671,7 @@ For types discriminated with type:'XPathSelector' we have required field 'value'
 For types discriminated with type:'FragmentSelector' we have required field 'value' of type String and required field 'conformsTo' of type String with default value "http://www.w3.org/TR/media-frags/".
  
 
-# 2. Endpoints
+#### 2. Endpoints
 **2.1. POST /api/annotations**
 This endpoint is used for creating an annotation. Request body should be in accordance with the data model explained above.
 
@@ -677,7 +687,7 @@ This endpoint is used for updating an annotation with id=:id from the database. 
 **2.5. DELETE /api/annotations/:id**
 This endpoint is used for deleting an annotation with id=:di from the database.
 
-# 3. Supported Annotations
+#### 3. Supported Annotations
 **3.1. Body**
 We support annotations with no body. If there is a body, it should be an array of TextualBody objects or Image type External Web Resources. These types will be used to annotate objects with text and image respectively in our platform.
 
