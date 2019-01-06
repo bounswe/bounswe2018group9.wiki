@@ -18,5 +18,8 @@ From the first page, users can sign in by providing e-mail and password and then
 
 **4.4.** Users can report attendance information by clicking one of the attendance buttons in the event page.
 
-# 5. Sign Out
+# 5. Search
+Users can search users and events by content by entering the search text to the 'Search' bar at the top. Once a text is entered, the user is directed to the advanced search page. They can search by location, price and tags from this page.
+
+# 6. Sign Out
 Users sign out by clicking the Sign Out button at the top-right corner.
