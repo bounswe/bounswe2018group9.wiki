@@ -38,7 +38,7 @@ The user which name was Ümit is alrady registered user. One day he want to go a
 | ------ | ------ |------ |
 | Didem Öngü | Frontend |  |
 | Kemal Tulum | Frontend |  Mobile and desktop design with responsive toolbar. Search and advanced search functionalities with necessary pages added. Event attendace mechanism with new options.  Event voting mechanism. Event edit page. Profile page design. Timeline, adjustments in settings, public page new design|
-| Oğuz Kaan Yüksel | Frontend |  |
+| Oğuz Kaan Yüksel | Frontend | Native (Android & iOS) project setup/migration, Native Image/File Services (Web, Android, iOS), Backend Image Server, Frontend Upload Services, Frontend Data API Services, Backend Annotation Data Model, Frontend Routing (guest viewing, auto-redirecting, enable/disable for specific users), Frontend Feed Design (older), Frontend Feed Infinite Scroll, Frontend Advanced Search Page (newer), Frontend Fluid Image Component, Frontend Multi-Image Slider Component, Frontend Map Component (auto-complete, location selection etc.), Frontend Authentication Services, Frontend Authentication Interfaces, Frontend & Backend build scripts, CircleCI CI & CD pipelines |
 | İlyas Demirkıran | Frontend |  |
 | Serkan Özel | Frontend |  |
 | Gökhan Tekel | Backend |  |
@@ -595,4 +595,3 @@ Users can search users and events by content by entering the search text to the 
 
 # 6. Sign Out
 Users sign out by clicking the Sign Out button at the top-right corner.
-
