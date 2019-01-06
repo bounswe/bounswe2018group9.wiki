@@ -1,4 +1,5 @@
 |    Name    | Side | Contributed to |
+| :------: | :-: | :--: |
 | Nazmican Çalık | Backend |  |
 | Galip Ümit Yolcu | Backend |  |
 | Özgür Akaoğlu | Backend |  |
