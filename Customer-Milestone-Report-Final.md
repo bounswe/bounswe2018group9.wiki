@@ -36,18 +36,18 @@ The user which name was Ümit is alrady registered user. One day he want to go a
 ## Summary of Coding Work Done
 
 
-| Person | Coding Summary |
-| ------ | ------ |
-| Didem Öngü |FRONTEND- |
-| Kemal Tulum |FRONTEND-  |
-| Oğuz Kaan Yüksel |FRONTEND-|
-| İlyas Demirkıran |FRONTEND-  |
-| Gökhan Tekel |BACKEND- |
-| Özgür Akaoğlu |BACKEND-|
-| Ümit Yolcu | Event data model, Event endpoints, Media data model, Initial media endpoints, CircleCI integrataion, Annotation data model, Annotation endpoints, Search endpoints(bug fixes and code refactor) |
-| Yusuf Kalaycı |Attendance Endpoints Get and Post methods Tests and Fixes,General Bug Fixes,Database backup migration from mLab,Postman Collection Share,General Code Review,Edit User Unowned Events,Search about Express Query Validation,General Documentation of Customer Milestone #2 and Final,Readme.md final version with badges and some functionalities,Final Milestone Presentation preperation(.pptx format), |
-| Nazmican Çalık |BACKEND- |
-| Serkan Özel |FRONTEND- |
+| Person | Team | Coding Summary |
+| ------ | ------ |------ |
+| Didem Öngü | Frontend |  |
+| Kemal Tulum | Frontend |  |
+| Oğuz Kaan Yüksel | Frontend |  |
+| İlyas Demirkıran | Frontend |  |
+| Serkan Özel | Frontend |  |
+| Gökhan Tekel | Backend |  |
+| Özgür Akaoğlu | Backend |  |
+| Ümit Yolcu | Backend |Event data model, Event endpoints, Media data model, Initial media endpoints, CircleCI integrataion, Annotation data model, Annotation endpoints, Search endpoints(bug fixes and code refactor) |
+| Yusuf Kalaycı | Backend | Attendance Endpoints Get and Post methods Tests and Fixes,General Bug Fixes,Database backup migration from mLab,Postman Collection Share,General Code Review,Edit User Unowned Events,Search about Express Query Validation,General Documentation of Customer Milestone #2 and Final,Readme.md final version with badges and some functionalities,Final Milestone Presentation preperation(.pptx format), |
+| Nazmican Çalık | Backend |  |
 
 ## Requirements
 
