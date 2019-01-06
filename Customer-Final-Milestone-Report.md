@@ -45,7 +45,7 @@ The user which name was Ümit is alrady registered user. One day he want to go a
 | Özgür Akaoğlu | Backend |  |
 | Ümit Yolcu | Backend |Event data model, Event endpoints, Media data model, Initial media endpoints, CircleCI integrataion, Annotation data model, Annotation endpoints, Search endpoints(bug fixes and code refactor) |
 | Yusuf Kalaycı | Backend | User data model,User Endpoints,Attendance Endpoints Get and Post methods Tests and Fixes,General Bug Fixes,Database backup migration from mLab,Postman Collection Share,General Code Review,Edit User Unowned Events,Search about Express Query Validation,General Documentation of Customer Milestone #2 and Final,Readme.md final version with badges and some functionalities,Final Milestone Presentation preperation. |
-| Nazmican Çalık | Backend | Express Js Tutorial to Teammates, Initialization and Design of Backend Arhitecture, Authorization with JWT Tokens, Search Functionality, Feed & Recommendations Engine, Initial and Final versions of follow, vote, comment mechanisms, Event and User Data Models, Utility Endpoints, Comment Related Methods, Media Endpoints Review & Refactor, Annotation Data Model Review, Important Bug Fixes on Data Models and Endpoints, Finalization & Fix of All Endpoints |
+| Nazmican Çalık | Backend | Express Js Tutorial to Teammates, Initialization and Design of Backend Arhitecture, Authorization with JWT Tokens, Search Functionality, Feed & Recommendations Engine, Initial and Final versions of follow, vote, comment mechanisms, Event and User Data Models, Utility Endpoints, Comment Related Methods, Media Endpoints Review & Refactor, Annotation Data Model Review, Important Bug Fixes on Data Models and Endpoints, Finalization & Fix of All Endpoints, Heroku CD|
 
 ## Requirements
 
