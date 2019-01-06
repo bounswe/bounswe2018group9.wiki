@@ -6,6 +6,7 @@
 
 _[Click to skip timeline](https://github.com/bounswe/bounswe2018group9/wiki#link-index)._
 * **07.01.2019**, [Customer Milestone Report Final](https://github.com/bounswe/bounswe2018group9/wiki/Customer-Milestone-Report-Final) is now available.
+* **06.01.2019** [Coding work done by members in tabular format](https://github.com/bounswe/bounswe2018group9/wiki/Coding-Work-by-Members)
 * **19.12.2018**, [Meeting 17 is online.](https://github.com/bounswe/bounswe2018group9/wiki/Meeting-%2317---19.12.2018)
 * **14.12.2018**, [Supported Annotation Types](https://github.com/bounswe/bounswe2018group9/wiki/Supported-Annotation-Types) document is up.
 * **05.12.2018**, [Customer Milestone Report #2](https://github.com/bounswe/bounswe2018group9/wiki/Customer-Milestone-Report-2) is now available.
