@@ -34,12 +34,10 @@ The user which name was Ümit is alrady registered user. One day he want to go a
 
 
 ## Summary of Coding Work Done
-
-
 | Person | Team | Coding Summary |
 | ------ | ------ |------ |
 | Didem Öngü | Frontend |  |
-| Kemal Tulum | Frontend |  |
+| Kemal Tulum | Frontend |  Mobile and desktop design with responsive toolbar. Search and advanced search functionalities with necessary pages added. Event attendace mechanism with new options.  Event voting mechanism. Event edit page. Profile page design. Timeline, adjustments in settings, public page new design|
 | Oğuz Kaan Yüksel | Frontend |  |
 | İlyas Demirkıran | Frontend |  |
 | Serkan Özel | Frontend |  |
