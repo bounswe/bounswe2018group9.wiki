@@ -68,10 +68,13 @@ This endpoint is used for creating an annotation. Request body should be in acco
 **2.2. GET /api/annotations/:id**
 This endpoint is used for reading an annotation with id=:id from the database.
 
-**2.3. PUT /api/annotations/:id**
+**2.3. GET /api/annotations**
+This endpoint is used for getting only the annotations associated with one resouce. A query parameter 'url' is expected, it is the url of the resource we want to get the annotations of.
+
+**2.4. PUT /api/annotations/:id**
 This endpoint is used for updating an annotation with id=:id from the database. Request body should be in accordance with the data model explained above.
 
-**2.4. DELETE /api/annotations/:id**
+**2.5. DELETE /api/annotations/:id**
 This endpoint is used for deleting an annotation with id=:di from the database.
 
 # 3. Supported Annotations
@@ -85,13 +88,8 @@ As targets, we only support Specific Resources.
 
 We support  Fragment Selectors, XPath Selectors and Text Position Selectors. We also let this selector be refined by one selector. This second selector can be one of the listed types.
 
-# 4. Example Use Cases
-In Actopus, we currently support Annotations on fields of events(artists, date, location, description, photos) and certain fields of users(not yet clear but does not matter much for the purposes of this document).
-
 Here are extra restrictions on how we plan to use annotations: 
 * There will be exactly 1 target per annotation.
 * The target's IRI('source' field) will be the URL to the web page of the object the user is annotating. For an event, for example, it will be http:/..../events/:eventid
 * The target's selector will be of type XPathSelector and will select the annotated part of the object(description, images, artists, location).
 * The selector that refines the target's selector will be a Text Position selector or a Fragment selector that acts on text or image.
-
-EXAMPLE REQUEST-RESPONSE PAIRS WILL BE ADDED
