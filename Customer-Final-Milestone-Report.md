@@ -928,9 +928,65 @@ After this, navigate to the _backend_ folder in terminal and run _npm install_
 Finally, run _npm run start:prod_ to run the server on PORT 80 and _npm run start:dev_ to run it on PORT 3000.
 
 #### Frontend Setup
- In order to get the frontend up on its feet, you first need to install _angular_. After this, you need to install _ionic_. After this, in the frontend directory, you need to run _npm install_.
+ 
+#### Actopus Frontend Project
+Actopus frontend contains the website and cross platform mobile application. The project is mainly dependent on Ionic and Angular.
 
-In order to build the project, run _npm run build:prod_
+#### Quickstart
+
+1. You should have `npm` and `node` installed.
+
+2. You should change your directory and install dependencies
+
+```
+cd frontend
+npm install
+```
+
+3. You should install Ionic CLI which is an extended version of Angular CLI for easy development
+
+```
+npm install -g ionic@latest
+```
+
+4. Serve the web application for continuous development
+
+
+```
+ionic serve
+```
+
+5. Serve the android application for development
+
+```
+ionic cordova run android
+```
+
+#### Building
+
+1. You can build the web development version of the project running
+
+```
+ionic build
+```
+
+2. You can build the web production version of the project running
+
+```
+ionic build --prod --aot
+```
+
+3. You can build the android development version of the project running
+
+```
+ionic cordova build android
+```
+
+4. You can build the android production version of the project running
+
+```
+ionic cordova build android --prod --release
+```
 
 ### Annotations Document
 #### 1. Data Model
