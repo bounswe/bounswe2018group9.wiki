@@ -520,9 +520,332 @@ We already learned from the Cmpe 352 Fundamentals Of Software Engineering that s
 
 ## Project Plan
 >Actopus-- Culture,adrenalin and friendship project for web and android
-Our project plan is as follows: 
-[Click Here to See Project Plan](https://prod.teamgantt.com/gantt/schedule/?ids=1068242&public_keys=FEDRISmQt6FI&zoom=d100&font_size=12&estimated_hours=0&assigned_resources=1&percent_complete=1&documents=0&comments=0&col_width=355&menu_view=1&resource_filter=1&name_in_bar=0&name_next_to_bar=1&resource_names=1#user=&company=&custom=&date_filter=&hide_completed=false&color_filter=&ids=1068242)
 
+<br>
+1. Meetings <br>
+(First Semester) Weekly Meetings <br>
+1.0. Milestone 1 - Kickoff Meeting Feb 7, 2018 - Feb 7, 2018 <br>
+1.1. Meeting Feb 6, 2018 - Feb 6, 2018 <br>
+1.2. Meeting Feb 12, 2018 - Feb 12, 2018 <br>
+1.3. Meeting Feb 19, 2018 - Feb 19, 2018   <br>
+1.3.1. Meeting Feb 23, 2018 - Feb 23, 2018 <br>
+1.4. Meeting Feb 26, 2018 - Feb 26, 2018 <br>
+1.5. Meeting Mar 5, 2018 - Mar 5, 2018 <br>
+1.6. Meeting Mar 12, 2018 - Mar 12, 2018 <br>
+1.7. Meeting Mar 19, 2018 - Mar 19, 2018   <br>
+1.8 Meeting Mar 26, 2018 - Mar 26, 2018   <br>
+1.9 Meeting Apr 2, 2018 - Apr 2, 2018   <br>
+<br>
+
+<br>
+Sprint Meetings <br>
+1.10 Meeting - Warmup  <br>
+Oct 3, 2018 - Oct 3, 2018 <br>
+<br>
+1.11 Meeting #11 - Work Breakdown  <br>
+Oct 8, 2018-Oct 8, 2018 <br>
+  <br>
+1.12 Meeting #12 - Sprint #1  <br>
+Oct 10, 2018-Oct 10, 2018 <br>
+    <br>
+1.13 Meeting #13 - Sprint #2  <br>
+Oct 17, 2018-Oct 17, 2018 <br>
+    <br>
+1.14 Meeting #14 - Sprint #3  <br>
+Oct 24, 2018-Oct 24, 2018 <br>
+    <br>
+1.15 Meeting #15 - Sprint #4  <br>
+Oct 31, 2018-Oct 31, 2018 <br>
+    <br>
+1.16 Meeting #16 - Sprint #5  <br>
+Nov 7, 2018-Nov 7, 2018 <br>
+    <br>
+1.17 Meeting #17 - Sprint #6  <br>
+Nov 14, 2018-Nov 14, 2018 <br>
+    <br>
+1.18 Meeting #18 - Sprint #7  <br>
+Nov 21, 2018-Nov 21, 2018 <br>
+    <br>
+1.19 Meeting #19 - Sprint #8  <br>
+Nov 28, 2018-Nov 28, 2018 <br>
+    <br>
+1.20 Meeting #20 - Sprint #9  <br>
+Dec 5, 2018-Dec 5, 2018 <br>
+    <br>
+1.21. Meeting #21 - Sprint #10  <br>
+Dec 12, 2018-Dec 12, 2018 <br>
+
+<br>
+2. Initialization <br>
+2.1. Learning & Research  <br>
+2.1.1. Repository Research  <br>
+Feb 6, 2018-Feb 9, 2018 <br>
+2.1.2. Git Learning  <br>
+Feb 6, 2018-Feb 10, 2018  <br>
+2.2. Setup Repository  <br>
+2.2.1. Labels  <br>
+Feb 6, 2018-Feb 7, 2018 <br>
+2.2.2. README.md <br>
+Feb 6, 2018-Feb 8, 2018  <br>
+2.2.3. Issue Formating  <br>
+Feb 6, 2018-Feb 9, 2018 <br>
+2.2.4. Wiki Design  <br>
+Feb 6, 2018-Feb 10, 2018 <br>
+2.3. Guides  <br>
+2.3.1. Contribution Guide  <br>
+Feb 13, 2018-Feb 20, 2018 <br>
+2.3.2. Git Guide <br>
+Mar 5, 2018-Mar 11, 2018  <br>
+2.4. Milestone 2 - Repository Setup <br>
+Feb 11, 2018-Feb 11, 2018 <br>
+2.5. Warmup <br>
+2.5.1. Re-focus on Project  <br>
+Sep 20, 2018-Oct 7, 2018 <br>
+2.5.2. Division of Roles <br>
+Sep 25, 2018-Oct 9, 2018 <br>
+2.5.3. Decide Technology Stack <br>
+Sep 25, 2018-Oct 9, 2018 <br>
+2.5.4. Re-form Communication <br>
+Oct 1, 2018-Oct 9, 2018 <br>
+
+<br>
+3. Planning <br>
+3.1. Initial Plan <br>
+3.1.1. Communication Plan <br>
+Feb 13, 2018-Feb 18, 2018 <br>
+3.1.2. High Level Project Plan <br>
+Feb 20, 2018-Feb 25, 2018 <br>
+3.2. Revision <br>
+3.2.1. Review Project Flow <br>
+Feb 27, 2018-Mar 2, 2018 <br>
+3.2.2. Prepare Document <br>
+Feb 27, 2018-Mar 3, 2018 <br>
+3.3. Milestone 3 - Planning <br>
+Mar 4, 2018-Mar 4, 2018  <br>
+3.4. Implementation Plan <br>
+3.4.1. Work Breakdown <br>
+Oct 3, 2018-Oct 8, 2018 <br>
+3.4.2. High Level Project Plan9  <br>
+Oct 9, 2018-Oct 13, 2018 <br>
+
+<br>
+4. Analysis <br>
+4.1 Requirements Analysis <br>
+4.1.1. Requirements Elicitation <br>
+4.1.1.1. Glossary <br>
+Feb 13, 2018-Feb 15, 2018   <br>
+4.1.1.2. User Requirements <br>
+Feb 13, 2018-Feb 17, 2018  <br>
+4.1.1.3. System Requirements <br>
+Feb 13, 2018-Feb 17, 2018   <br>
+4.1.1.4. Nonfunctional Requirements <br>
+Feb 13, 2018-Feb 17, 2018   <br>
+4.1.1.5. Customer Meeting #1 <br>
+Feb 15, 2018-Feb 15, 2018  <br>
+4.1.1.6. Requirements - First Draft <br>
+Feb 18, 2018-Feb 18, 2018  <br>
+4.1.2. Final Draft <br>
+4.1.2.1 Glossary <br>
+Feb 20, 2018-Feb 24, 2018 <br>
+4.1.2.2. User Requirements <br>
+Feb 20, 2018-Feb 24, 2018 <br>
+4.1.2.3. System Requirements <br>
+Feb 20, 2018-Feb 24, 2018 <br>
+4.1.2.4. Nonfunctional Requirements <br>
+Feb 20, 2018-Feb 24, 2018 <br>
+4.1.3. Milestone 4 - Requirements Analysis <br>
+Feb 25, 2018-Feb 25, 2018 <br>
+4.2. User Personas & Scenarios <br>
+4.2.1. Personas <br>
+4.2.1.1. Determine Personas <br>
+Feb 26, 2018-Feb 26, 2018 <br>
+4.2.1.2. Muhittin - Persona <br>
+Feb 27, 2018-Mar 1, 2018 <br>
+4.2.1.3. Ceyda - Persona <br>
+Feb 27, 2018-Mar 1, 2018 <br>
+4.2.1.4. Şeyda - Persona <br>
+Feb 27, 2018-Mar 1, 2018  <br>
+4.2.2. Scenarios <br>
+4.2.2.1. Muhittin - Scenario <br>
+Mar 5, 2018-Mar 5, 2018 <br>
+4.2.2.2. Ceyda - Scenario <br>
+Mar 5, 2018-Mar 5, 2018    <br>
+4.2.2.3. Şeyda - Scenario <br>
+Mar 5, 2018-Mar 5, 2018 <br>
+4.3. Mockups <br>
+4.3.1. Web - Draft <br>
+4.3.1.1. Home Page <br>
+Feb 27, 2018-Mar 2, 2018 <br>
+  <br>
+4.3.1.2. Profile Page <br>
+Feb 27, 2018-Mar 2, 2018 <br>
+  <br>
+4.3.1.3. Settings Page <br>
+Feb 27, 2018-Mar 2, 2018 <br>
+  <br>
+4.3.1.4. Event Page <br>
+Feb 27, 2018-Mar 2, 2018 <br>
+  <br>
+4.3.1.5. Feed Page <br>
+Feb 27, 2018-Mar 2, 2018 <br>
+  <br>
+4.3.1.6. Search Page <br>
+Feb 27, 2018-Mar 2, 2018 <br>
+  <br>
+4.3.1.7. Web Mockup Draft <br>
+Mar 4, 2018-Mar 4, 2018 <br>
+  <br>
+4.3.2. Mobile - Draft <br>
+4.3.2.1. Home Page <br>
+Feb 27, 2018-Mar 2, 2018 <br>
+ <br>
+4.3.2.2. Profile Page <br>
+Feb 27, 2018-Mar 2, 2018 <br>
+ <br>
+4.3.2.3. Settings Page <br>
+Feb 27, 2018-Mar 2, 2018 <br>
+ <br>
+4.3.2.4. Event Page <br>
+Feb 27, 2018-Mar 2, 2018 <br>
+ <br>
+4.3.2.5. Feed Page <br>
+Feb 27, 2018-Mar 2, 2018 <br>
+ <br>
+4.3.2.6. Search Page <br>
+Feb 27, 2018-Mar 2, 2018 <br>
+ <br>
+4.3.2.7. Mobile Mockup Draft <br>
+Mar 4, 2018-Mar 4, 2018 <br>
+ <br>
+4.3.3. Web <br>
+4.3.3.1. Home Page <br>
+Mar 5, 2018-Mar 10, 2018 <br>
+  <br>
+4.3.3.2. Profile Page <br>
+Mar 5, 2018-Mar 10, 2018 <br>
+  <br>
+4.3.3.3. Settings Page <br>
+Mar 5, 2018-Mar 10, 2018 <br>
+  <br>
+4.3.3.4. Event Page <br>
+Mar 5, 2018-Mar 10, 2018 <br>
+  <br>
+4.3.3.5. Feed Page <br>
+Mar 5, 2018-Mar 10, 2018 <br>
+  <br>
+4.3.3.6. Search Page <br>
+Mar 5, 2018-Mar 10, 2018 <br>
+  <br>
+4.3.4. Mobile <br>
+4.3.4.1. Home Page <br>
+Mar 5, 2018-Mar 10, 2018 <br>
+ <br>
+4.3.4.2. Profile Page <br>
+Mar 5, 2018-Mar 10, 2018 <br>
+Galip Ümit Yolcu <br>
+4.3.4.3. Settings Page <br>
+Mar 5, 2018-Mar 10, 2018 <br>
+ <br>
+4.3.4.4. Event Page <br>
+Mar 5, 2018-Mar 10, 2018 <br>
+   <br>
+4.3.4.5. Feed Page <br>
+Mar 5, 2018-Mar 10, 2018 <br>
+ <br>
+4.3.4.6. Search Page <br>
+Mar 5, 2018-Mar 10, 2018 <br>
+ <br>
+4.3.4.7. Messaging Page <br>
+Mar 5, 2018-Mar 10, 2018 <br>
+ <br>
+4.3.4.8. Trending Page <br>
+Mar 5, 2018-Mar 10, 2018 <br>
+   <br>
+4.3.4.9. Create Event Page <br>
+Mar 5, 2018-Mar 10, 2018 <br>
+ <br>
+4.3.4.10. Pick Interests Page <br>
+Mar 5, 2018-Mar 10, 2018 <br>
+ <br>
+4.3.4.11. Sign Up Page <br>
+Mar 5, 2018-Mar 10, 2018 <br>
+ <br>
+4.3.4.12 Sign In Page <br>
+Mar 5, 2018-Mar 10, 2018 <br>
+ <br>
+4.4. Milestone 5 - User - View Analysis <br>
+Mar 11, 2018-Mar 11, 2018 <br>
+  <br>
+4.5. Requirements Specification5  <br>
+Oct 9, 2018-Oct 16, 2018 <br>
+  ,  <br>
+4.6. Milestone 11 - Project Setup <br>
+Oct 17, 2018-Oct 17, 2018 <br>
+  <br>
+4.7. User Stories9  <br>
+4.7.1. Auth Stories <br>
+Oct 6, 2018-Oct 9, 2018 <br>
+   <br>
+4.7.2. Event Stories8  <br>
+Oct 13, 2018-Oct 16, 2018 <br>
+
+<br>
+5. Design <br>
+ <br>
+5.1. Architecture <br>
+5.1.1. Architecture Outline <br>
+Mar 13, 2018-Mar 18, 2018 <br>
+  <br>
+5.1.2. Class Specifics <br>
+Mar 14, 2018-Mar 19, 2018 <br>
+  <br>
+5.1.3. Use Case Diagram <br>
+Mar 15, 2018-Mar 18, 2018 <br>
+  <br>
+5.1.4. Class Diagram <br>
+Mar 20, 2018-Mar 24, 2018 <br>
+  <br>
+5.2. Sequence Diagrams <br>
+5.2.1.1. Sign In <br>
+Mar 21, 2018-Mar 25, 2018 <br>
+ <br>
+5.2.1.2. Sign Up <br>
+Mar 21, 2018-Mar 25, 2018 <br>
+ <br>
+5.2.1.3. Create Event <br>
+Mar 21, 2018-Mar 25, 2018 <br>
+ <br>
+5.2.1.4. Edit Event <br>
+Mar 21, 2018-Mar 25, 2018 <br>
+ <br>
+5.2.1.5. Edit Activity Preferences <br>
+Mar 21, 2018-Mar 25, 2018 <br>
+ <br>
+5.2.1.6. Show/Hide Event <br>
+Mar 21, 2018-Mar 25, 2018 <br>
+ <br>
+5.2.1.7. Post Comment on Event <br>
+Mar 21, 2018-Mar 25, 2018 <br>
+ <br>
+5.2.1.8. Vote Event <br>
+Mar 21, 2018-Mar 25, 2018 <br>
+ <br>
+5.2.1.9. Search <br>
+Mar 21, 2018-Mar 25, 2018 <br>
+ <br>
+5.2.1.10. Trending Page <br>
+Mar 21, 2018-Mar 25, 2018 <br>
+ <br>
+5.3 Milestone 7 - System DesignMar 26, 2018-Mar 26, 2018 <br>
+  <br>
+5.4. Data Model Design5  <br>
+Oct 9, 2018-Oct 13, 2018 <br>
+ <br>
+5.5. Database Design5  <br>
+Oct 9, 2018-Oct 20, 2018 <br>
+ <br>
+5.6. System Architecture Design2  <br>
+Oct 3, 2018-Oct 20, 2018 <br>
 ## Code structure and Group Process
 **Teams, Workflow and General Overview** In the project we have two main teams. One for frontend and one for backend. 
 We have two types of meetings: 
