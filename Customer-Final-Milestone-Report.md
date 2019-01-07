@@ -928,8 +928,6 @@ After this, navigate to the _backend_ folder in terminal and run _npm install_
 Finally, run _npm run start:prod_ to run the server on PORT 80 and _npm run start:dev_ to run it on PORT 3000.
 
 #### Frontend Setup
- 
-#### Actopus Frontend Project
 Actopus frontend contains the website and cross platform mobile application. The project is mainly dependent on Ionic and Angular.
 
 #### Quickstart
