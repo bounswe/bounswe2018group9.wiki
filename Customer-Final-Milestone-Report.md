@@ -928,7 +928,9 @@ After this, navigate to the _backend_ folder in terminal and run _npm install_
 Finally, run _npm run start:prod_ to run the server on PORT 80 and _npm run start:dev_ to run it on PORT 3000.
 
 #### Frontend Setup
- In order to get the frontend up on its feet, you first need to install _angular_. After this, you need to install _ionic_. 
+ In order to get the frontend up on its feet, you first need to install _angular_. After this, you need to install _ionic_. After this, in the frontend directory, you need to run _npm install_.
+
+In order to build the project, run _npm run build:prod_
 
 ### Annotations Document
 #### 1. Data Model
